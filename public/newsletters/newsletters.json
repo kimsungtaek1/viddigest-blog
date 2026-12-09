@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T18:41:30Z",
+  "generatedAt": "2026-12-09T11:37:21Z",
   "categoryOrder": [
     "종합·해설",
     "자기계발",
@@ -26,9 +26,9 @@
         "자기계발"
       ],
       "itemCount": 8,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
       "lastSuccessAt": "2026-12-08T18:41:30Z",
-      "error": ""
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "venturesquare-business",
@@ -44,8 +44,8 @@
         "사업"
       ],
       "itemCount": 6,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
-      "lastSuccessAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
+      "lastSuccessAt": "2026-12-09T11:37:21Z",
       "error": ""
     },
     {
@@ -62,8 +62,8 @@
         "법률"
       ],
       "itemCount": 6,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
-      "lastSuccessAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
+      "lastSuccessAt": "2026-12-09T11:37:21Z",
       "error": ""
     },
     {
@@ -80,8 +80,8 @@
         "컴퓨터 사이언스"
       ],
       "itemCount": 8,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
-      "lastSuccessAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
+      "lastSuccessAt": "2026-12-09T11:37:21Z",
       "error": ""
     },
     {
@@ -98,8 +98,8 @@
         "양자컴퓨터"
       ],
       "itemCount": 8,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
-      "lastSuccessAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
+      "lastSuccessAt": "2026-12-09T11:37:21Z",
       "error": ""
     },
     {
@@ -116,8 +116,8 @@
         "제약"
       ],
       "itemCount": 8,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
-      "lastSuccessAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
+      "lastSuccessAt": "2026-12-09T11:37:21Z",
       "error": ""
     },
     {
@@ -134,8 +134,8 @@
         "AI"
       ],
       "itemCount": 6,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
-      "lastSuccessAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
+      "lastSuccessAt": "2026-12-09T11:37:21Z",
       "error": ""
     },
     {
@@ -149,11 +149,13 @@
       "priority": 72,
       "featured": false,
       "categories": [
-        "AI"
+        "사업",
+        "AI",
+        "제약"
       ],
       "itemCount": 6,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
-      "lastSuccessAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
+      "lastSuccessAt": "2026-12-09T11:37:21Z",
       "error": ""
     },
     {
@@ -170,8 +172,8 @@
         "컴퓨터 사이언스"
       ],
       "itemCount": 6,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
-      "lastSuccessAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
+      "lastSuccessAt": "2026-12-09T11:37:21Z",
       "error": ""
     },
     {
@@ -188,8 +190,8 @@
         "AI"
       ],
       "itemCount": 8,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
-      "lastSuccessAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
+      "lastSuccessAt": "2026-12-09T11:37:21Z",
       "error": ""
     },
     {
@@ -206,8 +208,8 @@
         "사업"
       ],
       "itemCount": 8,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
-      "lastSuccessAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
+      "lastSuccessAt": "2026-12-09T11:37:21Z",
       "error": ""
     },
     {
@@ -224,8 +226,8 @@
         "컴퓨터 사이언스"
       ],
       "itemCount": 8,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
-      "lastSuccessAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
+      "lastSuccessAt": "2026-12-09T11:37:21Z",
       "error": ""
     },
     {
@@ -243,8 +245,8 @@
         "AI"
       ],
       "itemCount": 8,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
-      "lastSuccessAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
+      "lastSuccessAt": "2026-12-09T11:37:21Z",
       "error": ""
     },
     {
@@ -258,12 +260,14 @@
       "priority": 88,
       "featured": true,
       "categories": [
+        "사업",
         "컴퓨터 사이언스",
-        "AI"
+        "AI",
+        "제약"
       ],
       "itemCount": 8,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
-      "lastSuccessAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
+      "lastSuccessAt": "2026-12-09T11:37:21Z",
       "error": ""
     },
     {
@@ -281,9 +285,9 @@
         "AI"
       ],
       "itemCount": 3,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
       "lastSuccessAt": "2026-12-08T18:41:30Z",
-      "error": ""
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "chosun-economy",
@@ -296,13 +300,11 @@
       "priority": 66,
       "featured": true,
       "categories": [
-        "법률",
-        "컴퓨터 사이언스",
-        "AI"
+        "사업"
       ],
       "itemCount": 3,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
-      "lastSuccessAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
+      "lastSuccessAt": "2026-12-09T11:37:21Z",
       "error": ""
     },
     {
@@ -319,9 +321,9 @@
         "AI"
       ],
       "itemCount": 3,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
       "lastSuccessAt": "2026-12-08T18:41:30Z",
-      "error": ""
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "joongang-useful",
@@ -338,9 +340,9 @@
         "AI"
       ],
       "itemCount": 3,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
       "lastSuccessAt": "2026-12-08T18:41:30Z",
-      "error": ""
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "hankyung-all",
@@ -358,7 +360,7 @@
         "제약"
       ],
       "itemCount": 3,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
       "lastSuccessAt": "2026-12-07T08:27:54Z",
       "error": "HTTP Error 403: Forbidden"
     },
@@ -373,12 +375,11 @@
       "priority": 74,
       "featured": true,
       "categories": [
-        "사업",
-        "AI"
+        "사업"
       ],
       "itemCount": 3,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
-      "lastSuccessAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
+      "lastSuccessAt": "2026-12-09T11:37:21Z",
       "error": ""
     },
     {
@@ -397,8 +398,8 @@
         "AI"
       ],
       "itemCount": 5,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
-      "lastSuccessAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
+      "lastSuccessAt": "2026-12-09T11:37:21Z",
       "error": ""
     },
     {
@@ -416,8 +417,8 @@
         "사업"
       ],
       "itemCount": 5,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
-      "lastSuccessAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
+      "lastSuccessAt": "2026-12-09T11:37:21Z",
       "error": ""
     },
     {
@@ -431,11 +432,12 @@
       "priority": 82,
       "featured": false,
       "categories": [
-        "사업"
+        "사업",
+        "법률"
       ],
       "itemCount": 4,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
-      "lastSuccessAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
+      "lastSuccessAt": "2026-12-09T11:37:21Z",
       "error": ""
     },
     {
@@ -452,8 +454,8 @@
         "사업"
       ],
       "itemCount": 6,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
-      "lastSuccessAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
+      "lastSuccessAt": "2026-12-09T11:37:21Z",
       "error": ""
     },
     {
@@ -468,13 +470,12 @@
       "featured": false,
       "categories": [
         "사업",
-        "법률",
         "컴퓨터 사이언스",
         "AI"
       ],
       "itemCount": 5,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
-      "lastSuccessAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
+      "lastSuccessAt": "2026-12-09T11:37:21Z",
       "error": ""
     },
     {
@@ -489,12 +490,11 @@
       "featured": false,
       "categories": [
         "사업",
-        "법률",
         "AI"
       ],
       "itemCount": 4,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
-      "lastSuccessAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
+      "lastSuccessAt": "2026-12-09T11:37:21Z",
       "error": ""
     },
     {
@@ -508,12 +508,13 @@
       "priority": 66,
       "featured": false,
       "categories": [
-        "자기계발",
+        "사업",
+        "컴퓨터 사이언스",
         "AI"
       ],
       "itemCount": 5,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
-      "lastSuccessAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
+      "lastSuccessAt": "2026-12-09T11:37:21Z",
       "error": ""
     },
     {
@@ -527,13 +528,13 @@
       "priority": 60,
       "featured": false,
       "categories": [
+        "자기계발",
         "사업",
-        "법률",
         "AI"
       ],
       "itemCount": 4,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
-      "lastSuccessAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
+      "lastSuccessAt": "2026-12-09T11:37:21Z",
       "error": ""
     },
     {
@@ -547,11 +548,12 @@
       "priority": 62,
       "featured": false,
       "categories": [
+        "법률",
         "AI"
       ],
       "itemCount": 4,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
-      "lastSuccessAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
+      "lastSuccessAt": "2026-12-09T11:37:21Z",
       "error": ""
     },
     {
@@ -566,11 +568,11 @@
       "featured": false,
       "categories": [
         "사업",
-        "컴퓨터 사이언스"
+        "AI"
       ],
       "itemCount": 4,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
-      "lastSuccessAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
+      "lastSuccessAt": "2026-12-09T11:37:21Z",
       "error": ""
     },
     {
@@ -587,7 +589,7 @@
         "컴퓨터 사이언스"
       ],
       "itemCount": 5,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
       "lastSuccessAt": "2026-08-20T01:54:08Z",
       "error": "syntax error: line 1, column 0"
     },
@@ -606,8 +608,8 @@
         "제약"
       ],
       "itemCount": 4,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
-      "lastSuccessAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
+      "lastSuccessAt": "2026-12-09T11:37:21Z",
       "error": ""
     },
     {
@@ -622,12 +624,11 @@
       "featured": false,
       "categories": [
         "사업",
-        "AI",
-        "제약"
+        "AI"
       ],
       "itemCount": 4,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
-      "lastSuccessAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
+      "lastSuccessAt": "2026-12-09T11:37:21Z",
       "error": ""
     },
     {
@@ -644,8 +645,8 @@
         "사업"
       ],
       "itemCount": 5,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
-      "lastSuccessAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
+      "lastSuccessAt": "2026-12-09T11:37:21Z",
       "error": ""
     },
     {
@@ -662,154 +663,1220 @@
         "사업"
       ],
       "itemCount": 5,
-      "lastCheckedAt": "2026-12-08T18:41:30Z",
-      "lastSuccessAt": "2026-12-08T18:41:30Z",
+      "lastCheckedAt": "2026-12-09T11:37:21Z",
+      "lastSuccessAt": "2026-12-09T11:37:21Z",
       "error": ""
     }
   ],
   "items": [
     {
-      "id": "3299760412441171c69dec05",
-      "feedId": "bloter",
-      "source": "블로터",
-      "category": "사업",
-      "language": "ko",
-      "title": "트럼프, 젠슨 황 복귀 당일 엔비디아 관련 투자로 대규모 평가이익",
-      "url": "https://www.bloter.net/news/articleView.html?idxno=680779",
-      "publishedAt": "2026-12-09T03:29:59Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 0,
-      "summary": ""
-    },
-    {
-      "id": "65ddbfd84b797dd84ff39698",
-      "feedId": "techm",
-      "source": "테크M",
-      "category": "사업",
-      "language": "ko",
-      "title": "현대카드에 예탁결제원까지...구멍 난 금융 보안에 불안 가중",
-      "url": "https://www.techm.kr/news/articleView.html?idxno=158173",
-      "publishedAt": "2026-12-09T00:49:30Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 0,
-      "summary": ""
-    },
-    {
-      "id": "fda38533dd3d8f1fde24a9d3",
-      "feedId": "digitaltoday",
-      "source": "디지털투데이",
-      "category": "사업",
-      "language": "ko",
-      "title": "비트코인, 2027년 3분기 바닥 찍나…코인엑스 창업자 \"2만~3만달러 예상\"",
-      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721383",
-      "publishedAt": "2026-12-09T00:02:00Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 0,
-      "summary": ""
-    },
-    {
-      "id": "2561feafd5a18454cf0e6083",
-      "feedId": "bloter",
-      "source": "블로터",
-      "category": "AI",
-      "language": "ko",
-      "title": "이탈리아어 몰라도 대화 술술…베일 벗은 삼성 AI 글라스 [현장+]",
-      "url": "https://www.bloter.net/news/articleView.html?idxno=680767",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 2,
-      "summary": ""
-    },
-    {
-      "id": "fcb30cac910b56c80737d2cb",
-      "feedId": "mk-economy",
-      "source": "매일경제",
-      "category": "사업",
-      "language": "ko",
-      "title": "\"韓경제 K자형 양극화 극심…물가안정 확신때까지 긴축\"",
-      "url": "https://www.mk.co.kr/news/economy/12229355",
-      "publishedAt": "2026-12-08T22:55:58Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 0,
-      "summary": ""
-    },
-    {
-      "id": "34fcae579583348301545554",
+      "id": "894c64f41271dd285fbd4df9",
       "feedId": "digitaltoday",
       "source": "디지털투데이",
       "category": "AI",
       "language": "ko",
-      "title": "방미통위, AI·디지털윤리 5대 핵심가치 선포",
-      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721542",
-      "publishedAt": "2026-12-08T21:43:48Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 2,
+      "title": "AI, 결국 자동차 값도 올렸다…2027년 신차 비용 40만원↑",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721716",
+      "publishedAt": "2026-12-09T20:30:00Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 0,
       "summary": ""
     },
     {
-      "id": "a0cf65a16282ae5ae23e6536",
+      "id": "68cc260b86b644505f270baf",
       "feedId": "digitaltoday",
       "source": "디지털투데이",
-      "category": "AI",
+      "category": "사업",
       "language": "ko",
-      "title": "메타, AI 에이전트 '뮤즈' 애플 카플레이에 탑재...챗GPT·제미나이·클로드와 경쟁",
-      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721557",
-      "publishedAt": "2026-12-08T21:42:02Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 3,
-      "summary": ""
-    },
-    {
-      "id": "3baee42be8a073edbc120f09",
-      "feedId": "digitaltoday",
-      "source": "디지털투데이",
-      "category": "법률",
-      "language": "ko",
-      "title": "에이아이딥, 저작권 보호 크롤링 솔루션 개발...불법 사이트 구조 분석해 크롤러 자동 생성",
-      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721555",
-      "publishedAt": "2026-12-08T21:29:21Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 5,
-      "summary": ""
-    },
-    {
-      "id": "bc086e61f743419e75ace2d3",
-      "feedId": "bloter",
-      "source": "블로터",
-      "category": "컴퓨터 사이언스",
-      "language": "ko",
-      "title": "현대카드, 해킹에 개인정보 80만건 유출…비로그인 페이지에 '구멍'",
-      "url": "https://www.bloter.net/news/articleView.html?idxno=680766",
-      "publishedAt": "2026-12-08T20:58:33Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 4,
-      "summary": ""
-    },
-    {
-      "id": "bd670227885c32d84cb31f4a",
-      "feedId": "medipana",
-      "source": "메디파나뉴스",
-      "category": "제약",
-      "language": "ko",
-      "title": "한미약품, 항암 신약 연구 영역 확대…차세대 모달리티 발표",
-      "url": "https://www.medipana.com/news/articleView.html?idxno=423672",
-      "publishedAt": "2026-12-08T20:31:10Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
+      "title": "에테나, 테더서 전략적 투자 유치...USDT 대출 사업 본격화",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721803",
+      "publishedAt": "2026-12-09T20:21:47Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
       "feedPosition": 1,
       "summary": ""
     },
     {
-      "id": "fb8a2fcf06240cd927ca735e",
+      "id": "64863a322bec9e8234b51986",
+      "feedId": "digitaltoday",
+      "source": "디지털투데이",
+      "category": "자기계발",
+      "language": "ko",
+      "title": "잡코리아, 솔로 직장인 위한 '사외연애 송년회' 연다",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721802",
+      "publishedAt": "2026-12-09T20:16:19Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 2,
+      "summary": ""
+    },
+    {
+      "id": "3f314b36ca6e6ba23d394982",
+      "feedId": "digitaltoday",
+      "source": "디지털투데이",
+      "category": "사업",
+      "language": "ko",
+      "title": "솔라나 기반 예측시장 프로토, 500만달러 투자 유치...\"칼시·폴리마켓과 달라\"",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721801",
+      "publishedAt": "2026-12-09T20:09:56Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 3,
+      "summary": ""
+    },
+    {
+      "id": "3cf62bf24c04dbbc3d89c148",
       "feedId": "bloter",
       "source": "블로터",
+      "category": "사업",
+      "language": "ko",
+      "title": "보안 투자 3년 새 2.4배 늘렸는데…SOOP, 숲토어 털린 까닭은",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=680892",
+      "publishedAt": "2026-12-09T19:03:25Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 2,
+      "summary": ""
+    },
+    {
+      "id": "8ce724b2fb134073bd335018",
+      "feedId": "medipana",
+      "source": "메디파나뉴스",
+      "category": "AI",
+      "language": "ko",
+      "title": "AI 시대에도 '인간 중심'…심평원 노사 인권보호 선언",
+      "url": "https://www.medipana.com/news/articleView.html?idxno=423820",
+      "publishedAt": "2026-12-09T18:21:52Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 1,
+      "summary": ""
+    },
+    {
+      "id": "513198ecc88ceb8fbcf48467",
+      "feedId": "koreanbar-law",
+      "source": "법조신문",
       "category": "법률",
       "language": "ko",
-      "title": "법 개정 없이 게임 규제 푼다…정부, 경품·등급분류 등 9개 과제 손질",
-      "url": "https://www.bloter.net/news/articleView.html?idxno=680760",
-      "publishedAt": "2026-12-08T18:24:53Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
+      "title": "변협 북한이탈주민법률지원위 “여명학교 건립, 학생들 교육받을 권리 걸린 문제”",
+      "url": "https://news.koreanbar.or.kr/news/articleView.html?idxno=36402",
+      "publishedAt": "2026-12-09T18:17:50Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 0,
+      "summary": "대한변호사협회 북한이탈주민법률지원위원회(위원장 문강석)는 9일 성명을 통해 서울 강서구 옛 염강초등학교 부지에 들어설 여명학교 교사(校舍) 건립을 둘러싼 일부 주민의 반대와 관련해 “오해와 편견에 밀려 학교 건립이 늦어지거나 무산된다면, 학생들은 출신 배경을 이유로 교육의 기회를 잃게 된다”며 “이는 헌법과 법률이 보장하는 교육받을 권리와 평등권을 침해하는 결과가 될 것”이라고 밝혔다.여명학교는 탈북 배경 청소년을 대상으로 교육을 실시하는 대안학교로, 2004년 개교 이래 22년 동안 자기 건물 없이 임대 공간을 전전해 왔다. 그러"
+    },
+    {
+      "id": "c27be17c51301f74c13aac6a",
+      "feedId": "techm",
+      "source": "테크M",
+      "category": "AI",
+      "language": "ko",
+      "title": "\"국방 시장 잡아라\"...지상군 방산전시회에 AI·장비 기업 집결",
+      "url": "https://www.techm.kr/news/articleView.html?idxno=158209",
+      "publishedAt": "2026-12-09T17:55:01Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 4,
+      "summary": ""
+    },
+    {
+      "id": "d88e29681159d66a7a208bca",
+      "feedId": "techm",
+      "source": "테크M",
+      "category": "사업",
+      "language": "ko",
+      "title": "[테크M 이슈] 마지막도 '역대 최대 실적'...퇴장하는 이정헌, 넥슨에 글로벌 DNA 심은 초격차 경영자",
+      "url": "https://www.techm.kr/news/articleView.html?idxno=158213",
+      "publishedAt": "2026-12-09T17:53:07Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 5,
+      "summary": ""
+    },
+    {
+      "id": "24e0d6c148ed92ecadb5c22b",
+      "feedId": "koreanbar-law",
+      "source": "법조신문",
+      "category": "법률",
+      "language": "ko",
+      "title": "부산변회, 개정 형사소송법 실무 강의… “증거 확보 권한·절차도 살펴야”",
+      "url": "https://news.koreanbar.or.kr/news/articleView.html?idxno=36403",
+      "publishedAt": "2026-12-09T17:51:20Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 1,
+      "summary": "부산지방변호사회(회장 김용민) 지난 3일 부산에 있는 변호사회관 대회의실에서 이성일 건국대 법학전문대학원 교수를 초청해 ‘개정 형사소송법 관련 변호사 실무 강의’를 개최했다고 9일 밝혔다. 강의는 오후 2시와 4시 두 차례에 걸쳐 각각 2시간씩 진행됐다.이 교수는 ‘새로운 형사사법체계의 이해와 변호인의 대응’을 주제로 보완수사·재수사 요구의 절차와 기간, 불송치 결정에 대한 이의신청, 수사기록 열람·등사, 수사 과정에서의 권리구제 절차 등을 설명했다.압수·수색·검증 과정의 영상녹화와 피의자신문 녹음, 검사의 사실관계 확인 절차, 재"
+    },
+    {
+      "id": "db95244e2a3bc8e4f4470d9d",
+      "feedId": "koreanbar-law",
+      "source": "법조신문",
+      "category": "법률",
+      "language": "ko",
+      "title": "‘주의 법무법인’ 추진 둘러싼 갈등… 조순열 회장 상대 대륜 고소·고발 3건 모두 불송치",
+      "url": "https://news.koreanbar.or.kr/news/articleView.html?idxno=36404",
+      "publishedAt": "2026-12-09T17:50:29Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 2,
+      "summary": "일부 네트워크·광고주도형 법무법인의 부적절한 수임 관행을 개선하려는 서울지방변호사회의 움직임을 둘러싸고 법무법인 대륜이 조순열 서울변회장을 상대로 제기한 고소·고발 3건이 모두 불송치됐다.서울지방변호사회(회장 조순열)는 법무법인 대륜(대표변호사 김국일)이 조순열 회장을 상대로 제기한 고소·고발 3건에 대해 경찰이 모두 불송치 결정했다고 9일 밝혔다. 경찰은 3건 가운데 2건은 ‘혐의없음’으로, 1건은 ‘각하’로 판단했다.사건의 발단은 서울변회가 일부 네트워크·광고주도형 법무법인의 부적절한 업무행태를 개선하기 위해 추진한 ‘주의 법무"
+    },
+    {
+      "id": "bdc5bc5d34ae1d3870f6f9d4",
+      "feedId": "bloter",
+      "source": "블로터",
+      "category": "AI",
+      "language": "ko",
+      "title": "[AI데이터센터 해부]④엘리스, 3300억 투자…GPU 수요 확보 관건",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=680885",
+      "publishedAt": "2026-12-09T17:45:21Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 9,
+      "summary": ""
+    },
+    {
+      "id": "d5e6586fdd5a6fd94971b0a3",
+      "feedId": "bloter",
+      "source": "블로터",
+      "category": "컴퓨터 사이언스",
+      "language": "ko",
+      "title": "페이코 덮친 해킹, 한게임은 안전할까…NHN, 계열사 전수조사",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=680817",
+      "publishedAt": "2026-12-09T17:41:31Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 10,
+      "summary": ""
+    },
+    {
+      "id": "8915bd710083d783b2ce21ba",
+      "feedId": "techm",
+      "source": "테크M",
+      "category": "AI",
+      "language": "ko",
+      "title": "[테크M 피플] '기술'의 강대현, AI 시대 넥슨 이끌 새 리더십 낙점...'데이터 경영'으로 핵심IP 부흥 주역",
+      "url": "https://www.techm.kr/news/articleView.html?idxno=158214",
+      "publishedAt": "2026-12-09T17:41:10Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 6,
+      "summary": ""
+    },
+    {
+      "id": "1ea7d5019d6f0c52964ec901",
+      "feedId": "mk-economy",
+      "source": "매일경제",
+      "category": "사업",
+      "language": "ko",
+      "title": "기업銀 자회사와 합쳐 … KDB생명 매각 돌파구",
+      "url": "https://www.mk.co.kr/news/economy/12230216",
+      "publishedAt": "2026-12-09T17:38:27Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 6,
+      "summary": ""
+    },
+    {
+      "id": "87b8dd4c3105a274d9c17804",
+      "feedId": "hitnews",
+      "source": "히트뉴스",
+      "category": "사업",
+      "language": "ko",
+      "title": "한미약품 \"북경한미 경영진 이해상충 확인...지배구조 개편\"",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81544",
+      "publishedAt": "2026-12-09T17:38:21Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 2,
+      "summary": ""
+    },
+    {
+      "id": "a746daf3479ab441f2b257b3",
+      "feedId": "mk-economy",
+      "source": "매일경제",
+      "category": "사업",
+      "language": "ko",
+      "title": "\"16조 기업투자\" … 충청·영남 메가프로젝트도 속도",
+      "url": "https://www.mk.co.kr/news/economy/12230120",
+      "publishedAt": "2026-12-09T17:19:39Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 11,
+      "summary": ""
+    },
+    {
+      "id": "c4e549e73050e9fe338cbef0",
+      "feedId": "bloter",
+      "source": "블로터",
+      "category": "AI",
+      "language": "ko",
+      "title": "삼성, SKT·KT와 피지컬 AI 실증…김우준 \"SW 기지국으로 6G 선도\"",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=680872",
+      "publishedAt": "2026-12-09T17:17:22Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 12,
+      "summary": ""
+    },
+    {
+      "id": "56018c0e0a03b947d221d349",
+      "feedId": "medipana",
+      "source": "메디파나뉴스",
+      "category": "사업",
+      "language": "ko",
+      "title": "연구에서 기술 사업화까지…이화의료원의 '개방형 혁신'",
+      "url": "https://www.medipana.com/news/articleView.html?idxno=423796",
+      "publishedAt": "2026-12-09T16:53:57Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 25,
+      "summary": ""
+    },
+    {
+      "id": "38ccb5b3f8fe5c1cf5bbe434",
+      "feedId": "bloter",
+      "source": "블로터",
+      "category": "사업",
+      "language": "ko",
+      "title": "\"기업 고객 사수\" 이재용 命에…달라진 M&A 전략",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=680827",
+      "publishedAt": "2026-12-09T16:50:28Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 14,
+      "summary": ""
+    },
+    {
+      "id": "5774b5fe4994531954194b34",
+      "feedId": "medipana",
+      "source": "메디파나뉴스",
+      "category": "AI",
+      "language": "ko",
+      "title": "진료·연구·AI 혁신…연세의료원 '초격차경영혁신' 대상",
+      "url": "https://www.medipana.com/news/articleView.html?idxno=423793",
+      "publishedAt": "2026-12-09T16:49:33Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 28,
+      "summary": ""
+    },
+    {
+      "id": "303a304eeb6b9ac17af55839",
+      "feedId": "it-chosun",
+      "source": "IT조선",
+      "category": "AI",
+      "language": "ko",
+      "title": "200㎞ 밖 로봇과 가위바위보…AI 품은 6G [현장]",
+      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002987",
+      "publishedAt": "2026-12-09T16:48:34Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 9,
+      "summary": ""
+    },
+    {
+      "id": "933683ae93e359d788edee58",
+      "feedId": "medipana",
+      "source": "메디파나뉴스",
+      "category": "사업",
+      "language": "ko",
+      "title": "한미약품, 북경한미 특별감사결과 공개…경영투명성 개선 추진",
+      "url": "https://www.medipana.com/news/articleView.html?idxno=423788",
+      "publishedAt": "2026-12-09T16:42:32Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 34,
+      "summary": ""
+    },
+    {
+      "id": "78944d809b560c4e02f2d9af",
+      "feedId": "hitnews",
+      "source": "히트뉴스",
+      "category": "사업",
+      "language": "ko",
+      "title": "TG-C에 1000억 더 투자… 티슈진 \"성공할 임상만 할 것\"",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81541",
+      "publishedAt": "2026-12-09T16:40:45Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 4,
+      "summary": ""
+    },
+    {
+      "id": "3c077964e61f078ac86ccb49",
+      "feedId": "it-chosun",
+      "source": "IT조선",
+      "category": "AI",
+      "language": "ko",
+      "title": "에스투더블유 ‘아트라’, AI 에이전트 3종으로 모의해킹 자동화",
+      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002977",
+      "publishedAt": "2026-12-09T16:38:57Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 10,
+      "summary": ""
+    },
+    {
+      "id": "e6b71d348b542d6f74b323b7",
+      "feedId": "pharmnews",
+      "source": "팜뉴스",
+      "category": "제약",
+      "language": "ko",
+      "title": "휴온스, 바르는 일반의약품 '루미에쥬 피디알엔 크림' 전국 약국 출시",
+      "url": "https://www.pharmnews.com/news/articleView.html?idxno=308807",
+      "publishedAt": "2026-12-09T16:36:13Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 0,
+      "summary": "[팜뉴스=김응민 기자] 휴온스(대표 송수영)는 폴리디옥시리보뉴클레오티드(PDRN)에 히알루론산(HA)과 덱스판테놀을 더한 일반의약품 '루미에쥬 피디알엔 크림'을 전국 약국에 출시했다고 9일 밝혔다.'루미에쥬 피디알엔 크림'은 휴온스가 직접 생산한 PDRN 원료를 사용해 제조한 일반의약품이다. 허가된 효능·효과는 '피부 및 결합조직의 영양부족 또는 영양부족으로 인한 궤양이 생기기 쉬운 질환 상처, 영양보급'이다.피부에 바르는 크림 제형으로, 10g 단일 용량으로 출시됐다. 제품은 휴온스가 생산하고 전국 약국 공급과 영업은 보령컨슈머헬"
+    },
+    {
+      "id": "23ebb6dd5a69b5e79b2d04aa",
+      "feedId": "techm",
+      "source": "테크M",
+      "category": "AI",
+      "language": "ko",
+      "title": "[6G 비전 페스트] 에릭슨 \"5G SA, 6G 토대...AI-RAN 시범망 구축\"",
+      "url": "https://www.techm.kr/news/articleView.html?idxno=158210",
+      "publishedAt": "2026-12-09T16:33:43Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 9,
+      "summary": ""
+    },
+    {
+      "id": "3462db94f1b9a20ae456ded7",
+      "feedId": "pharmnews",
+      "source": "팜뉴스",
+      "category": "제약",
+      "language": "ko",
+      "title": "코오롱티슈진 \"TG-C 임상 3상 미공개 정보 유출 없었다\"",
+      "url": "https://www.pharmnews.com/news/articleView.html?idxno=308806",
+      "publishedAt": "2026-12-09T16:08:37Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 1,
+      "summary": "[팜뉴스=김응민 기자] 코오롱티슈진이 지난 7월 세포유전자 치료제 'TG-C'의 미국 임상 3상 결과 공시를 앞두고 불거졌던 미공개 정보 유출 의혹과 관련해 외부 독립기관의 감사 결과 '외부 전달 사실이 확인되지 않았다'고 밝혔다.김정인 코오롱티슈진 CFO는 9일 열린 기자간담회에서 내부 정보 통제와 관련한 외부 독립감사 결과를 공식 발표했다.이날 발표에 따르면 코오롱티슈진은 미공개 정보 외부 유출 의혹의 사실관계를 규명하기 위해 외부 독립기관인 법무법인 태평양에 조사를 의뢰했다. 법무법인 태평양은 지난 8월 말부터 11월까지 코오"
+    },
+    {
+      "id": "12bbf1e2147019eb64e16c1f",
+      "feedId": "it-chosun",
+      "source": "IT조선",
+      "category": "AI",
+      "language": "ko",
+      "title": "과기정통부·엔비디아, AI 기지국 연구·실증 거점 구축",
+      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002838",
+      "publishedAt": "2026-12-09T16:00:00Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 15,
+      "summary": ""
+    },
+    {
+      "id": "93095cc6c677a9321cec8e46",
+      "feedId": "pharmnews",
+      "source": "팜뉴스",
+      "category": "제약",
+      "language": "ko",
+      "title": "한국약제학회, '2026년 국제학술대회' 성료…14개국서 연구자 800명 참석",
+      "url": "https://www.pharmnews.com/news/articleView.html?idxno=308805",
+      "publishedAt": "2026-12-09T15:59:22Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 2,
+      "summary": "[팜뉴스=김응민 기자] 한국약제학회(Korean Society of Pharmaceutical Sciences and Technology·KSPST)는 지난 2일부터 4일까지 인천 송도컨벤시아 프리미어볼룸에서 '2026년 한국약제학회 총회 및 국제학술대회(2026 Annual Meeting and International Conference of the Korean Society of Pharmaceutical Sciences and Technology)'를 열었다고 9일 밝혔다.이번 국제 학술 대회는 'Advancing Pharm"
+    },
+    {
+      "id": "7e773d4c8feec8227d8d0b1b",
+      "feedId": "mk-economy",
+      "source": "매일경제",
+      "category": "사업",
+      "language": "ko",
+      "title": "20조 예보기금 3배로 키우나…금융사별 예보료율 격차 확대 추진",
+      "url": "https://www.mk.co.kr/news/economy/12229955",
+      "publishedAt": "2026-12-09T15:37:54Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 15,
+      "summary": ""
+    },
+    {
+      "id": "b27e0c096c7f4f91905e88f0",
+      "feedId": "it-chosun",
+      "source": "IT조선",
+      "category": "사업",
+      "language": "ko",
+      "title": "우리은행, 해외사업 수익성 악화에… 글로벌 영업망 재편",
+      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002976",
+      "publishedAt": "2026-12-09T15:21:34Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 16,
+      "summary": ""
+    },
+    {
+      "id": "7a327f2444003897d90a539d",
+      "feedId": "hitnews",
+      "source": "히트뉴스",
+      "category": "제약",
+      "language": "ko",
+      "title": "대화제약, 가족친화인증 획득… \"남성 직원 3명 중 1명 육아휴직\"",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81535",
+      "publishedAt": "2026-12-09T15:20:43Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
       "feedPosition": 7,
       "summary": ""
+    },
+    {
+      "id": "9d3f576908428f4bfb4a4fda",
+      "feedId": "pharmnews",
+      "source": "팜뉴스",
+      "category": "제약",
+      "language": "ko",
+      "title": "동화약품, '비타비' 성수 팝업 진행",
+      "url": "https://www.pharmnews.com/news/articleView.html?idxno=308798",
+      "publishedAt": "2026-12-09T15:12:45Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 4,
+      "summary": "[팜뉴스=함준규 기자] 동화약품(대표이사 윤인호·유준하)은 지난 4일부터 3일간 서울 성수동에서 '트러블 상비템, 비타비' 팝업 행사를 진행했다고 9일 밝혔다. 이번 행사는 소비자들이 동화약품의 '비타비 크림'과 '비타비 스팟 겔'을 직접 체험할 수 있도록 마련됐다.동화약품은 브랜드 컬러를 적용한 트럭을 중심으로 팝업 공간을 꾸몄다. 방문객들은 뾰루지·붉은기, 피부 요철, 민감성 건성 피부 등 피부 고민을 공유하는 '오늘의 트러블 고민' 투표에 참여하고, 체험존에서 두 제품의 제형과 사용감을 직접 확인했다.이와 함께 제품 관련 퀴즈"
+    },
+    {
+      "id": "6a8fdb5062bf1af739c68d88",
+      "feedId": "hitnews",
+      "source": "히트뉴스",
+      "category": "제약",
+      "language": "ko",
+      "title": "대웅제약, 이중항체 항암제 개발 착수…미국 카이뮨과 협력",
+      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81532",
+      "publishedAt": "2026-12-09T14:25:43Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 9,
+      "summary": ""
+    },
+    {
+      "id": "bbe5be4374e6cb9e35eaf8d6",
+      "feedId": "pharmnews",
+      "source": "팜뉴스",
+      "category": "제약",
+      "language": "ko",
+      "title": "대웅제약, 美 카이뮨과 이중항체 항암제 'QYM2' 공동 개발",
+      "url": "https://www.pharmnews.com/news/articleView.html?idxno=308801",
+      "publishedAt": "2026-12-09T14:25:03Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 5,
+      "summary": "[팜뉴스=김응민 기자] 대웅제약(대표 박성수·이창재)은 미국 바이오 기업 카이뮨(Qymune Inc.·대표 오재학)과 이중항체 항암 T 세포 인게이저(T-cell engager·TCE) 'QYM2'의 공동 개발 및 옵션 계약을 체결했다고 9일 밝혔다.대웅제약은 이번 협력으로 최근 임상 1상에 진입한 TEAD 저해제 등 표적항암 신약 파이프라인에 바이오의약품 기반의 면역항암 모달리티를 더하게 됐다. 이를 통해 TCE 분야로 연구개발 영역을 넓혀 항암 신약 파이프라인을 다각화할 계획이다.TCE는 암세포와 면역세포인 T 세포를 연결해 T"
+    },
+    {
+      "id": "8419f1a4253b10b6b9f2b695",
+      "feedId": "pharmnews",
+      "source": "팜뉴스",
+      "category": "제약",
+      "language": "ko",
+      "title": "휴온스, 가족친화인증 최고등급 '선도기업' 선정...12년 연속 자격 유지",
+      "url": "https://www.pharmnews.com/news/articleView.html?idxno=308794",
+      "publishedAt": "2026-12-09T14:09:38Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 6,
+      "summary": "[팜뉴스=함준규 기자] 휴온스(대표 송수영)는 성평등가족부가 주관하는 '2026년 가족친화인증' 심사에서 최고등급인 '가족친화인증 선도기업'으로 선정됐다고 9일 밝혔다.가족친화인증은 자녀 출산 및 양육 지원, 유연근무제도 운영, 가족친화 직장문화 조성 등 가족친화제도를 모범적으로 운영하는 기업과 공공기관에 부여하는 인증이다. '선도기업'은 12년 이상 연속으로 인증을 유지하고 가족친화경영 성과가 우수한 기업에 부여된다.휴온스는 지난 2015년 최초 인증을 획득한 이후 12년 연속 가족친화기업 자격을 유지했다. 회사는 출산·육아 지원"
+    },
+    {
+      "id": "7f3c527bce063284a5184081",
+      "feedId": "pharmnews",
+      "source": "팜뉴스",
+      "category": "제약",
+      "language": "ko",
+      "title": "보건산업진흥원, 국내 제약바이오사 해외 진출 지원",
+      "url": "https://www.pharmnews.com/news/articleView.html?idxno=308793",
+      "publishedAt": "2026-12-09T14:09:05Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 7,
+      "summary": "[팜뉴스=함준규 기자] 한국보건산업진흥원(원장 고상백, 이하 진흥원)은 국내 제약바이오 기업의 해외 진출과 인허가 대응 지원을 위해 해외제약전문가 강연 영상 2편과 기고문 31편을 공개했다고 9일 밝혔다.이번에 공개한 강연 영상에는 미국 식품의약국(FDA) 심사관 2명의 강연이 담겼다. 제조·품질관리(CMC) 분야와 의약품 제조 및 품질관리기준(GMP) 분야 심사관이 각각 첨단 치료제 개발 시 고려할 규제 고려사항과 생물의약품 제조시설 실사 대응을 다뤘다.먼저 CMC 분야 심사관 모 헤이다란(Mo Heidaran)은 환자 체내에서"
+    },
+    {
+      "id": "bc224ccc996c656c0bbfa242",
+      "feedId": "pharmnews",
+      "source": "팜뉴스",
+      "category": "제약",
+      "language": "ko",
+      "title": "현대약품, '미프지미소정' 국내 품목 허가 획득",
+      "url": "https://www.pharmnews.com/news/articleView.html?idxno=308791",
+      "publishedAt": "2026-12-09T13:18:33Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 8,
+      "summary": "[팜뉴스=김응민 기자] 현대약품(대표 이상준)은 식품의약품안전처로부터 '미프지미소정(Mifegymiso)'의 국내 품목 허가를 받았다고 9일 밝혔다.미프지미소정은 미페프리스톤(200mg 1정)과 미소프로스톨(200μg 4정·총 800μg)으로 구성된 콤비팩(Combipack) 형태의 전문의약품이다. 그동안 해당 성분의 의약품이 국내 허가 없이 온라인 등을 통해 음성적으로 유통되면서 품질과 출처를 확인할 수 없는 약물에 노출되고, 부작용 발생 시에도 적절한 의료적 조치를 받기 어렵다는 지적이 제기돼 왔다.피임과 임신 중 입덧 관리,"
+    },
+    {
+      "id": "6b59680df07b49ea6257b74a",
+      "feedId": "yozm-it",
+      "source": "요즘IT",
+      "category": "AI",
+      "language": "ko",
+      "title": "클로드 MCP vs 직접 만든 에이전트, AI 영상 제작 비교",
+      "url": "https://yozm.wishket.com/magazine/detail/4080",
+      "publishedAt": "",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 0,
+      "summary": "1년 전만 해도 Sora 2, Veo 3.1, Kling 2.5로 10초짜리 영상을 만드는 것 자체가 놀라웠다면, 지금은 캐릭터와 감정까지 일관되게 연출할 수 있을 만큼 달라졌습니다. 기획부터 편집까지 따로 돌리던 도구들을 안티그래비티로 직접 엮은 AI 에이전트와 클로드에 힉스필드·클링·수노를 MCP로 연결하는 방식, 이 두 가지로 뮤직비디오와 숏드라마를 직접 만들어 비용과 쓰임새를 비교해 봤습니다. 두 방식의 차이는 영상 품질보다 어떤 콘텐츠를 반복해서 만드느냐에서 갈렸고, 마지막까지 남는 질문은 도구가 아니라 이야기의 힘이었습니다."
+    },
+    {
+      "id": "738cf03f167d0c33e95aa132",
+      "feedId": "yozm-it",
+      "source": "요즘IT",
+      "category": "AI",
+      "language": "ko",
+      "title": "클로드 코드로 토스 미니앱을 혼자 출시하며 놓친 4가지",
+      "url": "https://yozm.wishket.com/magazine/detail/4079",
+      "publishedAt": "",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 1,
+      "summary": "혼자 기억력 게임을 만들어 출시하면서, 기획과 구현부터 스토어 아이콘, 광고성 푸시 카피까지 만드는 일은 대부분 클로드 코드(Claude Code)에 맡겼습니다. 그런데 출시 전후로 네 번 걸려 넘어졌습니다. 테스트 환경에서 실행되지 않던 광고 코드, 심사가 문제 삼은 출시 산출물, 콘솔이 세지 못하는 지표, 너무 작은 표본에서 나온 0%까지. 넷 다 실행되지 않으니 문제없다고 넘긴 자리였다는 공통점이 있었습니다. 1인 개발자가 토스 미니앱과 Play 스토어에 게임을 출시하며 AI와 역할을 나눈 과정을 정리했습니다."
+    },
+    {
+      "id": "6ef38bc6a67fa9e912c92232",
+      "feedId": "yozm-it",
+      "source": "요즘IT",
+      "category": "AI",
+      "language": "ko",
+      "title": "HeyGen·클로바더빙, 무료로 사흘 만에 만든 AI 연사 영상",
+      "url": "https://yozm.wishket.com/magazine/detail/4078",
+      "publishedAt": "",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 2,
+      "summary": "3분짜리 발표 영상을 사흘 동안 틈틈이 11시간 들여 만들었습니다. 무료 플랜만 써서 돈은 한 푼도 안 들었고요. 얼굴은 좀 어색해도 되지만 목소리는 영상 내내 들린다는 기준 하나로, ElevenLabs 대신 한국어 억양이 자연스러운 클로바더빙을, LatentSync 대신 회사 노트북에서도 돌아가는 HeyGen을 골랐습니다. 눈대중으로 놓았던 아바타 클립을 파형으로 다시 맞춰서 입 모양과 목소리 차이를 0.47초에서 0.1초 안으로 줄인 과정까지 정리했습니다."
+    },
+    {
+      "id": "7b25a80780234ac5423b23f3",
+      "feedId": "chosun-economy",
+      "source": "조선일보",
+      "category": "사업",
+      "language": "ko",
+      "title": "금융 당국, ‘회계기준 위반’ 휴민로보틱스 등 5곳 제재",
+      "url": "https://www.chosun.com/economy/stock-finance/2026/12/09/MZTGKNJQGYZDSZRXGRTDQZBYME",
+      "publishedAt": "2026-12-09T11:18:26Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 0,
+      "summary": ""
+    },
+    {
+      "id": "e1641b1f2c6d155ee44c102d",
+      "feedId": "koreanbar-law",
+      "source": "법조신문",
+      "category": "법률",
+      "language": "ko",
+      "title": "중수청, 변호사 등 4·5급 경력채용… 변협, 임용 기반 마련에 역할",
+      "url": "https://news.koreanbar.or.kr/news/articleView.html?idxno=36397",
+      "publishedAt": "2026-12-09T11:13:40Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 4,
+      "summary": "중대범죄수사청(중수청)이 변호사 자격자를 포함한 4·5급 수사관 채용에 나섰다. 대한변호사협회는 변호사 자격자의 중수청 4·5급 임용 체계를 마련하는 데 기여한 것으로 알려졌다.중대범죄수사청(중수청)이 국가공무원 채용시스템을 통해 변호사 자격을 갖춘 인력을 포함한 전문가를 4·5급 수사관으로 채용한다. 원서 마감은 10일이다.이번 채용에서는 총 18개 직위(군)에서 4급 수사관 75명, 5급 수사관 125명, 총 200명을 뽑는다. 4급 수사관은 △수사정보 5명 △경제범죄수사 24명 △반부패수사 19명 △과학수사 10명 △수사심의"
+    },
+    {
+      "id": "2899bd5262566f49615e2e5a",
+      "feedId": "etnews-ai",
+      "source": "전자신문 AI",
+      "category": "AI",
+      "language": "ko",
+      "title": "아크릴 “AI 주권, 운영 역량이 관건”…'GPU 인프라 주권' 전략 공개",
+      "url": "https://www.etnews.com/20261209000495",
+      "publishedAt": "2026-12-09T10:21:08Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 0,
+      "summary": "아크릴이 인공지능(AI) 에이전트 확산에 따른 그래픽처리장치(GPU) 수요 변화에 대응해 AI 인프라 확보를 넘어 연산 자원의 활용률을 극대화하는 'GPU 인프라 주권' 전략을 제시했다. 박외진 아크릴 대표는 9일 서울 강남구 GS타워에서 열린 연례 콘퍼런스 '아크릴 넥스트 2026'에서 “AI 인프라 소유보다 더 중요한 것은 운영”이라며 “AI 강국이 되려면 GPU를 많이 갖는 것도 중요하지만 보유한 GPU를 잘 활용할 줄 알아야 한다”고 강"
+    },
+    {
+      "id": "2e0a6b897215a8c8cc2df2d1",
+      "feedId": "etnews-ai",
+      "source": "전자신문 AI",
+      "category": "사업",
+      "language": "ko",
+      "title": "강남구, 덴마크 오덴세 대표단과 로봇 클러스터 협력 논의",
+      "url": "https://www.etnews.com/20261209000494",
+      "publishedAt": "2026-12-09T10:19:35Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 1,
+      "summary": "서울 강남구가 덴마크 오덴세시와 로봇산업 육성 및 클러스터 조성을 위한 협력 방안을 모색했다. 김현기 강남구청장은 9일 서울 강남구 '강남 로봇플러스 테스트필드'에서 피터 라백 율 덴마크 오덴세 시장과 로봇산업 육성 전략과 양 도시 간 교류·협력 방안을 논의했다. 대표단에는 쇠렌 엘머 크리스텐센 오덴세 로보틱스 대표, 엔리코 크로그 이베르센 온로봇 대표 등 11명이 참여했다. 오덴세시에는 덴마크 국가 로봇 산업 클러스터인 '오덴세 로보틱스' 본"
+    },
+    {
+      "id": "1ad0be20d804a7d972015395",
+      "feedId": "venturesquare-business",
+      "source": "벤처스퀘어",
+      "category": "사업",
+      "language": "ko",
+      "title": "업스테이지, GPU 한 장으로 글로벌 AI 모델과 성능 경쟁…‘솔라 미니 4.5’ 공개",
+      "url": "https://www.venturesquare.net/1135493",
+      "publishedAt": "2026-12-09T10:10:43Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 0,
+      "summary": "업스테이지의 파운데이션 모델 ‘솔라 미니 4.5’가 아티피셜 애널리시스의 인텔리전스 인덱스에서 24.45점을 기록하며 알리바바의 최신 모델 ‘큐원4-35B’에 근접한 평가 성능을 확보했다. 독자 아키텍처인 솔라 델타 어텐션과 전문가혼합 구조를 적용해 GPU 한 장으로 ... The post 업스테이지, GPU 한 장으로 글로벌 AI 모델과 성능 경쟁…‘솔라 미니 4.5’ 공개 appeared first on 벤처스퀘어 ."
+    },
+    {
+      "id": "7a190ad643184cb8d860ebcc",
+      "feedId": "koreanbar-law",
+      "source": "법조신문",
+      "category": "법률",
+      "language": "ko",
+      "title": "민간 사업장 징계절차 ‘변호사 동석권’ 공개변론… 조희대 “최소한 해고에 있어서는 판례 바뀌어야”",
+      "url": "https://news.koreanbar.or.kr/news/articleView.html?idxno=36399",
+      "publishedAt": "2026-12-09T10:09:35Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 5,
+      "summary": "학교법인이나 사기업이 소속 근로자를 징계할 때 근로자가 선임한 변호사의 동석을 허용해야 하는지를 두고 대법원 전원합의체가 공개변론을 열었다. 근로자 측은 해고 등 중징계가 예상되는 경우 실질적인 방어권을 보장하려면 변호사 조력이 필요하다고 주장했다. 사용자 측은 현행법에 동석을 의무화할 근거가 없고, 변호사 참여가 징계조사 목적을 해칠 수 있다고 맞섰다.조희대 대법원장은 해고가 근로자와 가족에게 미치는 영향을 언급하며, 적어도 해고가 예상되는 징계절차에서는 변호사 동석을 허용할 필요가 있지 않느냐고 짚었다. 취업규칙 등에 규정되지"
+    },
+    {
+      "id": "2e0d7577ebb6dce7b8b09a2f",
+      "feedId": "venturesquare-business",
+      "source": "벤처스퀘어",
+      "category": "사업",
+      "language": "ko",
+      "title": "제네시스네스트, 일·가정 양립 지원하는 조직문화 구축…가족친화기업 인증 획득",
+      "url": "https://www.venturesquare.net/1135462",
+      "publishedAt": "2026-12-09T09:52:51Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 3,
+      "summary": "AI 전문 소프트웨어 개발 기업 제네시스네스트가 성평등가족부의 가족친화기업 인증을 신규 획득했다. 시차출퇴근제와 육아휴직, 육아기 근로시간 단축, 가족 건강검진 지원 등 임직원의 일·가정 양립을 위한 제도 운영 성과를 인정받았다. 인증 유효기간은 2029년 11월 30... The post 제네시스네스트, 일·가정 양립 지원하는 조직문화 구축…가족친화기업 인증 획득 appeared first on 벤처스퀘어 ."
+    },
+    {
+      "id": "b86cdaf7ea8ecbb55a3d497b",
+      "feedId": "venturesquare-business",
+      "source": "벤처스퀘어",
+      "category": "사업",
+      "language": "ko",
+      "title": "NC AI, 현대로템·HD현대중공업·대한항공과 국방 AI 동맹…육·해·공 통합 플랫폼 개발",
+      "url": "https://www.venturesquare.net/1135451",
+      "publishedAt": "2026-12-09T09:42:07Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 4,
+      "summary": "NC AI가 현대로템, HD현대중공업, 대한항공과 ‘다영역 무인체계 AI 얼라이언스’를 출범하고 전략적 업무협약을 체결했다. 4사는 NC AI의 독자 AI 파운데이션 모델 ‘배키(VAETKI)’와 각 기업의 육·해·공 방산 기술을 결합한 통합 플랫폼 개발을 추진한다. ... The post NC AI, 현대로템·HD현대중공업·대한항공과 국방 AI 동맹…육·해·공 통합 플랫폼 개발 appeared first on 벤처스퀘어 ."
+    },
+    {
+      "id": "f00f9a8a5646c44530b59594",
+      "feedId": "inews24-it",
+      "source": "아이뉴스24 IT",
+      "category": "AI",
+      "language": "ko",
+      "title": "올해 구글 韓 뉴스 검색어 1위는 민생지원금⋯종합 1위는 AI '제미나이'",
+      "url": "https://www.inews24.com/view/2035728",
+      "publishedAt": "2026-12-09T09:40:47Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 1,
+      "summary": ""
+    },
+    {
+      "id": "52d62e06a87301946e6dec11",
+      "feedId": "inews24-it",
+      "source": "아이뉴스24 IT",
+      "category": "AI",
+      "language": "ko",
+      "title": "에스넷시스템, GPU 운영·AI 비용 관리 등 7대 사업 제시(종합)",
+      "url": "https://www.inews24.com/view/2035738",
+      "publishedAt": "2026-12-09T09:40:35Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 2,
+      "summary": ""
+    },
+    {
+      "id": "71a8ba58a99329ed03cde59b",
+      "feedId": "geeknews",
+      "source": "GeekNews",
+      "category": "AI",
+      "language": "ko",
+      "title": "암호 해독 관련 이용 정책과 사이버 안전장치 업데이트",
+      "url": "https://news.hada.io/topic?id=38666",
+      "publishedAt": "2026-12-09T09:37:06Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 0,
+      "summary": "Anthropic이 실제 시스템에서 널리 쓰이는 암호를 깨는 방법의 발전을 막기 위해 Claude 이용 정책과 사이버 안전장치 를 강화함 변경된 정책은 Claude로 새롭거나 개선된 암호 해독 방법 을 개발하거나, 암호의 안전성이 의존하는 수학 문제를 푸는 행위를 금지함 확대된 안전장치는 Claude Opus 5.5, Fable 5.2, Mythos 5.2 에 적용 중이며, Opus 세션의 0.006% 미만 에 영향을 줄 것으로 예상됨 앱에 암호화를 추가하거나 암호 구현의 버그를 찾아 수정하는 작업은 제한 대상이 아님 다만 새로운 암호 설계와 관련 수학 연구 처럼…"
+    },
+    {
+      "id": "b9ac99f94fed6a2cea827221",
+      "feedId": "chosun-economy",
+      "source": "조선일보",
+      "category": "사업",
+      "language": "ko",
+      "title": "2035년까지 딥테크 유니콘 50개 육성… 7대 기술 분야 창업 지원",
+      "url": "https://www.chosun.com/economy/science/2026/12/09/MU3TMYRVGRSWCMLCMIZGGYZUGQ",
+      "publishedAt": "2026-12-09T09:34:37Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 6,
+      "summary": ""
+    },
+    {
+      "id": "cc5c54d2076d58c5acdd6c34",
+      "feedId": "geeknews",
+      "source": "GeekNews",
+      "category": "컴퓨터 사이언스",
+      "language": "ko",
+      "title": "Cloudflare CLI (cf) 1.0 정식 출시",
+      "url": "https://news.hada.io/topic?id=38665",
+      "publishedAt": "2026-12-09T09:34:06Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 1,
+      "summary": "Cloudflare CLI( cf ) 1.0 이 정식 출시됐으며, 신규 및 기존 Cloudflare 프로젝트 모두에 권장되는 기본 CLI가 됨 Cloudflare API 스키마에서 생성한 2,900개 이상의 명령 을 제공하며, JSON 출력과 표준 오류 분리, 요청 미리보기로 대화형 작업과 셸 파이프라인, 코딩 에이전트를 함께 지원함 cloudflare.config.ts 를 통해 설정을 TypeScript로 작성하고 검증할 수 있으며, Worker 타입 연동과 모드별 분기로 설정 중복을 줄일 수 있음 Vite 8과 Rolldown 기반 개발 환경을 통합하고, 표준…"
+    },
+    {
+      "id": "a4187ec95a9fbaa818f73537",
+      "feedId": "venturesquare-business",
+      "source": "벤처스퀘어",
+      "category": "사업",
+      "language": "ko",
+      "title": "AWS, AI 에이전트의 자율성에 수학적 검증 더하다…‘AWS 그린라이트’ 공개",
+      "url": "https://www.venturesquare.net/1135435",
+      "publishedAt": "2026-12-09T09:33:11Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 5,
+      "summary": "AWS가 ‘AWS 리인벤트 2026’에서 자동 추론 기반 AI 에이전트 통제 서비스 ‘AWS 그린라이트’를 프리뷰로 공개했다. 기업의 업무 정책과 보안 지침을 수학적으로 검증할 수 있는 규칙으로 변환하고, 에이전트 외부의 독립적인 규칙 집행 엔진을 통해 허용 범위를 벗... The post AWS, AI 에이전트의 자율성에 수학적 검증 더하다…‘AWS 그린라이트’ 공개 appeared first on 벤처스퀘어 ."
+    },
+    {
+      "id": "f11d1e3645cfc2f60ad560e3",
+      "feedId": "byline-network",
+      "source": "바이라인네트워크",
+      "category": "컴퓨터 사이언스",
+      "language": "ko",
+      "title": "무신사는 왜 뷰티 사업을 키울 때마다 올리브영을 소환할까",
+      "url": "https://byline.network/2026/12/09_29818273",
+      "publishedAt": "2026-12-09T09:30:06Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 0,
+      "summary": "패션 플랫폼 무신사가 또다시 올리브영을 공개적으로 비판하고 나섰습니다. 올리브영이 무신사의 오프라인 뷰티 매장에 화장품 브랜드가 입점하는 것을 방해하고 있다는 주장입니다. 2년 전에도 비슷한 일이 있었습니다. 당시 무신사는 첫 오프라인 뷰티 행사를 준비하는 과정에서 올리브영의 행사 방해 의혹을 제기했습니다. 공정거래위원회가 조사에 나섰지만, 해당 사건은 무혐의로 종결됐습니다. 두 사건의 공통점은 무신사가 오프라인 뷰티 사업을 확장하는 시점에 올리브영을 공개적으로 문제 삼았다는 점입니다. 2년 전에는 첫 오프라인 행사 개최를 앞두고, 이번에는 뷰티 전문 매장을…"
+    },
+    {
+      "id": "8ae95d511a06ed1790b7c350",
+      "feedId": "venturesquare-business",
+      "source": "벤처스퀘어",
+      "category": "사업",
+      "language": "ko",
+      "title": "마크앤컴퍼니, 데이터로 발견한 올해의 스타트업 6개사…‘2026 혁신의숲 어워즈’ 성료",
+      "url": "https://www.venturesquare.net/1135424",
+      "publishedAt": "2026-12-09T09:25:54Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 6,
+      "summary": "마크앤컴퍼니가 9일 서울 코엑스에서 ‘2026 혁신의숲 어워즈’를 개최하고 올해의 성장 스타트업 6개사를 선정했다. 유어유니콘, 패러다임시프트, 르몽, 마인드로직, 로아이, 어메스가 각 부문 수상기업으로 이름을 올렸다. 이번 어워즈는 후보 기업 90개사의 실제 사업 지... The post 마크앤컴퍼니, 데이터로 발견한 올해의 스타트업 6개사…‘2026 혁신의숲 어워즈’ 성료 appeared first on 벤처스퀘어 ."
+    },
+    {
+      "id": "770ddae8112b282082d9d834",
+      "feedId": "ai-times-korea",
+      "source": "AI타임스",
+      "category": "AI",
+      "language": "ko",
+      "title": "AI 코딩 에이전트, 작업 1%에서 전체 오류 비용의 20% 발생",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218250",
+      "publishedAt": "2026-12-09T09:21:58Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 0,
+      "summary": "AI 코딩 에이전트가 일으키는 오류 비용의 상당 부분이 극소수 작업에 집중된다는 연구 결과가 나왔다. AI 모델의 성능이 향상돼 일상적인 실수가 줄더라도 드물게 발생하는 대형 사고로 전체 피해 규모는 오히려 커질 수 있다는 지적이다.AI 안전성 평가기관 아폴로 리서치는 8일(현지시간) 공식 블로그를 통해 지난해 5월부터 올해 8월까지 내부 코딩 에이전트 사용 사례 2만5400건을 분석한 결과를 공개했다.오류 비용이 가장 큰 상위 10%의 작업 세션이 전체 추정 오류 비용의 57%를 차지했다. 상위 1%인 약 250건에서 전체 비용의"
+    },
+    {
+      "id": "7afde666ada1efb4fa28d29d",
+      "feedId": "chosun-economy",
+      "source": "조선일보",
+      "category": "사업",
+      "language": "ko",
+      "title": "‘모두의 창업’ 2만명 선발…창업도시 4곳서 10곳으로",
+      "url": "https://www.chosun.com/economy/smb-venture/2026/12/09/MNSDGM3FGM4DAM3CHA3TGMBXMM",
+      "publishedAt": "2026-12-09T09:17:38Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 8,
+      "summary": ""
+    },
+    {
+      "id": "de9328c33cd36f69ce7c5815",
+      "feedId": "venturesquare-business",
+      "source": "벤처스퀘어",
+      "category": "사업",
+      "language": "ko",
+      "title": "밀리의서재, 독자 투표로 발견한 올해의 책…창립 10주년 ‘2026 밀리 어워즈’ 성료",
+      "url": "https://www.venturesquare.net/1135410",
+      "publishedAt": "2026-12-09T09:16:35Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 8,
+      "summary": "kt 밀리의서재가 지난 8일 서울 신라호텔에서 ‘2026 밀리 어워즈’를 개최하고 회원 투표를 통해 올해의 책과 분야별 수상작을 선정했다. 올해의 책에는 김혜영 작가의 《빵충 사육 준수 사항》이, 올해의 오디오북에는 헤르만 헤세의 《싯다르타》가 선정됐다. 올해 신설한 ... The post 밀리의서재, 독자 투표로 발견한 올해의 책…창립 10주년 ‘2026 밀리 어워즈’ 성료 appeared first on 벤처스퀘어 ."
+    },
+    {
+      "id": "70e761d3789a560027c763e3",
+      "feedId": "ai-times-korea",
+      "source": "AI타임스",
+      "category": "AI",
+      "language": "ko",
+      "title": "오픈웨이트 '키미 K3.1 프로', 사이버 공격 능력서 '미소스 5'와 대등",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218247",
+      "publishedAt": "2026-12-09T09:13:14Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 1,
+      "summary": "문샷 AI의 오픈웨이트 모델 \\'키미 K3.1 프로\\'가 사이버 공격 능력 평가에서 앤트로픽의 폐쇄형 모델 \\'클로드 미소스 5\\'와 대등한 성능을 보였다. 미국 AI 기업들이 위험성을 이유로 모델 접근을 제한하더라도 불과 몇개월 뒤에는 비슷한 능력을 갖춘 오픈웨이트 모델이 등장할 수 있다는 연구 결과다.영국 AI 보안연구소(AISI)는 8일(현지시간) 공식 블로그를 통해 키미 K3.1 프로가 자체 개발한 3개 모의 사이버 공격 환경에서 미소스 5와 비슷한 성능을 기록했다고 밝혔다. 지난 10월 출시한 키미 K3.1 프로는 약 2주 뒤인"
+    },
+    {
+      "id": "19b054340c58c9dc99b0d0bf",
+      "feedId": "ai-times-korea",
+      "source": "AI타임스",
+      "category": "AI",
+      "language": "ko",
+      "title": "AI 토큰 사용량 1년 새 25배 증가...에이전트가 79% 차지",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218259",
+      "publishedAt": "2026-12-09T09:05:25Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 2,
+      "summary": "AI 모델 중개 플랫폼 오픈라우터의 연간 토큰 사용량이 1년 만에 25배 증가한 것으로 나타났다. AI 에이전트가 토큰 소비의 약 80%를 차지하며 성장을 주도했으며, 저렴한 중국산 오픈웨이트 모델의 이용이 늘면서 토큰당 비용은 급격하게 낮아졌다.오픈라우터는 8일(현지시간) \\'2026년 AI 현황(State of AI 2026)\\' 보고서를 공개했다. 지난해 12월부터 올해 11월까지 플랫폼에서 처리한 3130조개의 토큰과 2090억건의 요청을 분석한 결과다.전체 토큰 사용량은 전년 127조개에서 약 25배 늘었으며, 이용 금액은 약"
+    },
+    {
+      "id": "348b3f2c9b09a1c4007c71ae",
+      "feedId": "etnews-ai",
+      "source": "전자신문 AI",
+      "category": "AI",
+      "language": "ko",
+      "title": "배경훈 부총리 “AI 보안 예산 확대…내년 정보보호 전환점 삼을 것”",
+      "url": "https://www.etnews.com/20261209000283",
+      "publishedAt": "2026-12-09T09:00:00Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 4,
+      "summary": "정부가 인공지능(AI) 보안 분야 예산을 대폭 확대하고 정보보호 인프라 확충과 핵심 인재 양성에 역량을 집중한다. AI 기술 발전에 따른 사이버 위협에 대응하는 동시에 국내 정보보호산업의 경쟁력을 높여 AI 보안 주권을 확립한다는 구상이다. 배경훈 부총리 겸 과학기술정보통신부 장관은 9일 서울 양재 엘타워에서 열린 '2026 정보보호 산업인의 밤'에서 “내년 한 해를 대한민국 정보보호의 새로운 전환점으로 삼고자 한다”고 밝혔다. 이어 “지금까지"
+    },
+    {
+      "id": "044b3e7097503850e70a0951",
+      "feedId": "etnews-ai",
+      "source": "전자신문 AI",
+      "category": "사업",
+      "language": "ko",
+      "title": "[2026 대한민국 모바일서비스 대상] 한줌 '한키(HANKEY)', 스마트 도어락·공용함 제어 부문 대상",
+      "url": "https://www.etnews.com/20261208000379",
+      "publishedAt": "2026-12-09T09:00:00Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 7,
+      "summary": "스마트안전제어 전문기업 한줌(대표 최경식)의 사물인터넷(IoT) 원터치 제어 앱 '한키(HANKEY)'가 '2026 대한민국 모바일서비스 대상'에서 스마트 도어락·공용함 제어 부문 대상을 받았다. 한키는 IoT 장치와 인증서버를 이동통신망으로 연결해 양방향 일회용 비밀번호(OTP) 인증을 자동 처리하는 스마트안전제어(Keyless) 솔루션이다. 사용자가 별도 OTP 값을 입력하거나 추가 통신망을 연계할 필요 없이 앱 원터치만으로 스마트도어락과"
+    },
+    {
+      "id": "bdb84187227777e4f880a2ab",
+      "feedId": "etnews-ai",
+      "source": "전자신문 AI",
+      "category": "제약",
+      "language": "ko",
+      "title": "[2026 대한민국 모바일서비스 대상] 오뚜기 '오밸런스', 영양진단 앱 부문 대상",
+      "url": "https://www.etnews.com/20261208000375",
+      "publishedAt": "2026-12-09T09:00:00Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 9,
+      "summary": "오뚜기의 개인 맞춤형 영양 정보 제공 플랫폼 '오밸런스(O'balance)'가 '2026 대한민국 모바일서비스 대상'에서 셀프 영양진단 앱 부문 대상을 받았다. 오밸런스는 오뚜기(Otoki)와 균형(Balance)의 의미를 결합한 이름처럼 사용자가 정확한 영양 정보를 확인하고 균형 잡힌 식생활을 실천할 수 있도록 개발된 플랫폼이다. 식품의약품안전처의 식품영양성분 통합 데이터베이스(K-FIND)와 농촌진흥청 국가표준식품성분 DB를 연동해 일상 식"
+    },
+    {
+      "id": "c30805eed9fecca10a2a8f9f",
+      "feedId": "etnews-ai",
+      "source": "전자신문 AI",
+      "category": "사업",
+      "language": "ko",
+      "title": "[2026 대한민국 모바일서비스 대상] 수원특례시 '새빛톡톡', 시정참여 플랫폼 대상",
+      "url": "https://www.etnews.com/20261208000374",
+      "publishedAt": "2026-12-09T09:00:00Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 10,
+      "summary": "수원특례시 모바일 시정참여 플랫폼 '새빛톡톡'이 '2026 대한민국 모바일서비스 대상'에서 공공서비스 분야 모바일 시정참여 플랫폼 부문 대상을 수상했다. 2023년 7월 정식 출시된 새빛톡톡은 시민제안·토론, 설문·투표, 각종 사업 신청·접수와 '수원새빛돌봄' 등 생활밀착형 행정서비스를 하나의 앱에서 지원하는 플랫폼이다. 시민참여 활동에 따라 적립한 마일리지를 지역화폐·온누리상품권으로 전환하거나 기부할 수 있도록 설계해 시민들의 시정참여를 지역"
+    },
+    {
+      "id": "7eb9b114d1952dc0646f0182",
+      "feedId": "ai-times-korea",
+      "source": "AI타임스",
+      "category": "AI",
+      "language": "ko",
+      "title": "셍슈 AI, 실시간 AI 아바타·영상 편집 모델 '비두 S3' 공개",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218268",
+      "publishedAt": "2026-12-09T08:43:59Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 3,
+      "summary": "중국 셍슈 AI(ShengShu AI)가 사용자의 음성과 지시에 실시간으로 반응하는 AI 아바타와 영상 편집 모델을 오픈웨이트로 공개했다. 영상 생성 AI가 완성된 결과물을 제작하는 도구에서 사용자와 실시간으로 상호작용하는 도구로 진화하고 있다.셍슈 AI는 7일(현지시간) 칭화대학교와 공동 개발한 차세대 영상 생성 모델 \\'비두 S3(Vidu S3)\\'의 가중치와 실행 코드를 공개했다.비두 S3는 실시간 영상 생성과 편집을 지원하는 모델군이다. 셍슈 AI는 기술 보고서를 통해 소비자용 GPU를 활용한 1080p 해상도의 실시간 영상 생"
+    },
+    {
+      "id": "d51ad17b357e25dea9442b83",
+      "feedId": "inews24-it",
+      "source": "아이뉴스24 IT",
+      "category": "법률",
+      "language": "ko",
+      "title": "美, 中 공장 규제·현지 투자 압박⋯삼성·SK 깊어지는 고민[종합]",
+      "url": "https://www.inews24.com/view/2035666",
+      "publishedAt": "2026-12-09T08:40:10Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 4,
+      "summary": ""
+    },
+    {
+      "id": "cc9fda213ad7487787084a9b",
+      "feedId": "inews24-it",
+      "source": "아이뉴스24 IT",
+      "category": "AI",
+      "language": "ko",
+      "title": "박효대 에스넷그룹 회장, \"AI 관련 수주 1600억원 넘어⋯GPU 구축 넘어 운영까지\"",
+      "url": "https://www.inews24.com/view/2035719",
+      "publishedAt": "2026-12-09T08:38:30Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 5,
+      "summary": ""
+    },
+    {
+      "id": "d0cd8da65ac9589859cd4598",
+      "feedId": "naver-d2",
+      "source": "NAVER D2",
+      "category": "컴퓨터 사이언스",
+      "language": "ko",
+      "title": "Kubernetes에서 HBase WAL 저장소 고르기",
+      "url": "https://d2.naver.com/helloworld/0483461",
+      "publishedAt": "2026-12-09T08:24:06Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 0,
+      "summary": "이 글은 HBase를 Kubernetes에서 실행하기 위해 WAL(Write-Ahead Log) 저장소가 갖춰야 할 네 가지 조건을 정리하고, 이 조건으로 HDFS(Hadoop Distributed File System)와 JuiceFS를 비교해 WAL을 어디에 저장할지 정한 과정을 다룹니다. 결론은 HFile을 JuiceFS에, WAL을 WAL 전용 소규모 HDFS에 저장하는 구성입니다. AIDA(Advanced Interface for Data & AI)는 네이버의 사내 통합 데이터 플랫폼입니다. YARN(Yet Another Resource…"
+    },
+    {
+      "id": "4746fa5573b16009e16093b5",
+      "feedId": "ai-times-korea",
+      "source": "AI타임스",
+      "category": "AI",
+      "language": "ko",
+      "title": "구글, AI 에이전트 집단 자율 관리 실험...스스로 부정행위 감시·퇴출",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218256",
+      "publishedAt": "2026-12-09T08:15:47Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 4,
+      "summary": "구글 딥마인드가 AI 에이전트 집단이 인간의 직접적인 개입 없이 서로의 부정행위를 감시하고 규칙을 어긴 에이전트를 퇴출할 수 있다는 연구 결과를 공개했다. 수많은 AI 에이전트가 동시에 활동하는 시대에 인간의 감독 부담을 줄일 수 있는 새로운 관리 방식을 제시한 것이다.구글 딥마인드 연구진은 4일(현지시간) AI 에이전트 100개의 자율 관리 능력을 실험한 논문 \\'AI 에이전트는 스스로 통치할 수 있다(AI Agents Can Self-Govern)\\'를 온라인 아카이브에 공개했다.연구진은 \\'제미나이 4 하이드로젠\\'과 \\'제미나이 4"
+    },
+    {
+      "id": "5f53a3f075a18e5e43de03ff",
+      "feedId": "ai-times-korea",
+      "source": "AI타임스",
+      "category": "AI",
+      "language": "ko",
+      "title": "중국 AI 칩 밀수 경로, 동남아서 유럽으로 이동",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218272",
+      "publishedAt": "2026-12-09T08:15:00Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 5,
+      "summary": "미국의 중국 반도체 수출 통제가 강화되면서 중국 AI 칩 밀수업자들이 유럽으로 조달 경로를 옮기고 있다. 그러나 새로운 경로로 확보할 수 있는 물량도 제한적이어서 중국 AI 업계의 반도체 공급난은 갈수록 심각해지고 있다.파이낸셜타임스(FT)는 8일(현지시간) 중국 밀수업자들이 최근 영국과 프랑스, 독일, 덴마크 등 유럽 국가를 엔비디아 AI 칩의 새로운 조달 거점으로 활용하고 있다고 보도했다.이는 미국이 동남아시아를 통한 중국의 불법 반도체 조달을 집중적으로 단속한 데 따른 것이다. 특히 싱가포르의 메가스피드를 둘러싼 엔비디아 칩"
+    },
+    {
+      "id": "18961b6dd141bc37132c19a5",
+      "feedId": "byline-network",
+      "source": "바이라인네트워크",
+      "category": "컴퓨터 사이언스",
+      "language": "ko",
+      "title": "박효대 에스넷그룹 회장 “AI·AX 사업 활발, 올 3분기까지 1600억 수주…통합 사업 가속화”",
+      "url": "https://byline.network/2026/12/9-535",
+      "publishedAt": "2026-12-09T07:52:42Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 2,
+      "summary": "에스넷그룹이 기업 고객을 대상으로 인공지능(AI) 도입과 확장, 효과적인 AI 전환(AX) 전략을 공유하는 고객 초청 행사를 열었다. 9일 오후 서울 서초구 JW 메리어트 호텔 서울에서 고객, 파트너사 관계자 등 230명을 초청해 ‘AI 비전 나이트(VISION NIGHT) 2026’을 개최했다. 이번 행사는 에스넷시스템과 인성정보가 처음 함께 준비해 연 고객 행사로, 기존 IT 인프라 활용부터 추가 투자 검토까지 단계별 AI 도입 방안을 제시하기 위해 마련했다."
+    },
+    {
+      "id": "f428738c0e60d7ae4097c0ca",
+      "feedId": "zdnet-korea",
+      "source": "ZDNet Korea",
+      "category": "사업",
+      "language": "ko",
+      "title": "[기고] 미래 수산업의 새로운 설계도, 스마트 해상양식",
+      "url": "https://zdnet.co.kr/view?no=20261209161009",
+      "publishedAt": "2026-12-09T07:11:55Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 5,
+      "summary": ""
+    },
+    {
+      "id": "cd46e4f466d97825d1e33706",
+      "feedId": "naver-d2",
+      "source": "NAVER D2",
+      "category": "컴퓨터 사이언스",
+      "language": "ko",
+      "title": "한 몸에서 이웃으로: Cilium에서 분리해 eBPF 다시 만든 n3r Egress Gateway",
+      "url": "https://d2.naver.com/helloworld/1793962",
+      "publishedAt": "2026-12-09T06:55:36Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 1,
+      "summary": "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ ​ 발표 내용 네이버 컨테이너 플랫폼 n3r의 Egress Gateway는 원래 Cilium 포크 안에 들어 있었습니다. Cilium 버전을 올릴 때마다 수정한 코드의 diff를 전부 검토해야 했고, 장애가 나면 Cilium 문제인지 우리 코드 문제인지 가르기 어려웠으며, eBPF verifier의 instruction 한계 때문에 기능을 넣기도 힘들었습니다. 그래서 Cilium은 CNI로 그대로 두고, 그 옆에 독립된 eBPF…"
+    },
+    {
+      "id": "ae62619d160858170b4780aa",
+      "feedId": "zdnet-korea",
+      "source": "ZDNet Korea",
+      "category": "컴퓨터 사이언스",
+      "language": "ko",
+      "title": "[ZD SW 투데이] NHN클라우드, '컴업 2026' 참여",
+      "url": "https://zdnet.co.kr/view?no=20261209154946",
+      "publishedAt": "2026-12-09T06:51:32Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 11,
+      "summary": ""
+    },
+    {
+      "id": "be97e7740b035e1c2b18215c",
+      "feedId": "zdnet-korea",
+      "source": "ZDNet Korea",
+      "category": "AI",
+      "language": "ko",
+      "title": "박효대 에스넷그룹 회장 \"올해 AI 수주 1600억\"…내년 '풀스택 AI' 본격화",
+      "url": "https://zdnet.co.kr/view?no=20261209154446",
+      "publishedAt": "2026-12-09T06:45:57Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 13,
+      "summary": ""
+    },
+    {
+      "id": "1bb114a4ee93f07b9fd90548",
+      "feedId": "zdnet-korea",
+      "source": "ZDNet Korea",
+      "category": "AI",
+      "language": "ko",
+      "title": "KAI, 무기체계에 국산 AI 반도체 넣는다…수퍼게이트·가온칩스와 협력",
+      "url": "https://zdnet.co.kr/view?no=20261209154050",
+      "publishedAt": "2026-12-09T06:40:50Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 14,
+      "summary": ""
+    },
+    {
+      "id": "dc9430f4cab9433d37930927",
+      "feedId": "zdnet-korea",
+      "source": "ZDNet Korea",
+      "category": "AI",
+      "language": "ko",
+      "title": "파수AI, 문서 보안에 PQC 적용 앞당겨",
+      "url": "https://zdnet.co.kr/view?no=20261209153244",
+      "publishedAt": "2026-12-09T06:32:44Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 15,
+      "summary": ""
+    },
+    {
+      "id": "a5e18a653b618dd4de73b1b5",
+      "feedId": "geeknews",
+      "source": "GeekNews",
+      "category": "컴퓨터 사이언스",
+      "language": "ko",
+      "title": "Anneal - Lean 4로 Rust 프로그램을 형식 검증하는 도구",
+      "url": "https://news.hada.io/topic?id=38659",
+      "publishedAt": "2026-12-09T06:32:21Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 3,
+      "summary": "Anneal 은 프로그램, 의도한 동작의 명세, 명세를 충족한다는 증명을 함께 검증하고, 무엇이 증명됐고 무엇을 가정했으며 무엇이 올바르지 않은지 사람이 읽을 수 있는 검증 기록으로 남김 Rust 타입 검사만으로 보장하지 못하는 unsafe 코드의 안전성 과 메모리 안전성을 넘어서는 개발자 정의 계약까지 기계적으로 검증하는 것이 목표임 Lean 4 에서 증명 생성과 검사를 분리하고, 신뢰해야 하는 코드를 작고 감사 가능한 신뢰 컴퓨팅 기반(TCB) 으로 제한하는 구조를 채택함 lean-miri 와 MiniRust 를 기준으로 한 형식 증명, 실제 rustc 와 …"
+    },
+    {
+      "id": "ae10d4dda314105a476db5cf",
+      "feedId": "byline-network",
+      "source": "바이라인네트워크",
+      "category": "컴퓨터 사이언스",
+      "language": "ko",
+      "title": "AI 시대, 공격자는 빠르고 광범위하게 ‘보안 사각지대’ 노린다",
+      "url": "https://byline.network/2026/12/9-534",
+      "publishedAt": "2026-12-09T06:29:34Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 3,
+      "summary": "인공지능(AI)으로 사이버 공격 속도가 빨라지고 있지만, 실제 침해사고 현장에서 공격자가 파고드는 곳은 여전히 기업의 보안관리 사각지대라는 분석이 나왔다. 이현진 플레인비트 팀장은 9일 서울 강남구 포스코타워 역삼에서 열린 ‘2026년 하반기 침해사고 정보공유 세미나’에서 “공격자들은 계정정보나 웹 취약점을 악용해 접근권한을 확보하고, 이후 정상 계정이나 정상 서비스를 공격에 활용하는 사례가 많았다”고 설명했다."
+    },
+    {
+      "id": "1f7d566c8acbe1d90bfe3b9a",
+      "feedId": "geeknews",
+      "source": "GeekNews",
+      "category": "컴퓨터 사이언스",
+      "language": "ko",
+      "title": "Australia Post 해킹, 고객 500만 명 데이터에 무단 접근 발생",
+      "url": "https://news.hada.io/topic?id=38655",
+      "publishedAt": "2026-12-09T05:36:35Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 6,
+      "summary": "Australia Post 에서 고객 약 500만 명 과 전현직 직원 33만 5,000명의 데이터에 무단 접근이 발생함 고객의 이름, 주소, 이메일 주소 가 접근 대상에 포함됐으며, 직원 데이터에는 연락처와 생년월일, 일부 급여 정보 등이 포함됐을 수 있음 회사에 따르면 은행 및 신용카드 정보 와 납세자 번호, 여권, 운전면허증 같은 신원 확인 정보는 접근 대상 데이터에 포함되지 않음 회사는 금요일에 해킹을 확인하고 화요일 밤 공개했으며, 확산을 차단했고 운영과 상품 및 서비스에는 영향이 없다 고 밝힘 연방 야당은 공개까지 나흘이 걸린 이유 를 …"
+    },
+    {
+      "id": "b5e571664c8c7381de07f92f",
+      "feedId": "geeknews",
+      "source": "GeekNews",
+      "category": "제약",
+      "language": "ko",
+      "title": "Zig, C, Rust, Go: 어떤 작업에 어떤 언어를 쓸까",
+      "url": "https://news.hada.io/topic?id=38653",
+      "publishedAt": "2026-12-09T05:02:15Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 8,
+      "summary": "언어 선택은 기존 프로젝트, 하드웨어 제약, 보안 요구, 유지보수 기간 에 따라 달라짐. Zig를 자주 선택하더라도 모든 작업의 답으로 삼지는 않음 C 는 기존 C 프로젝트에 코드를 추가하거나 대상 하드웨어가 C 컴파일러만 제공할 때 선택함. 언어 변화가 느려 오랫동안 손대지 않을 프로그램에도 고려함 Rust 는 신뢰할 수 없는 입력을 처리하고 메모리 버그가 보안 문제로 이어질 때 선택함. 가비지 컬렉터 없이도 해제 후 사용을 컴파일 시점에 막는 보장이 빌림 검사기의 추가 부담을 감수할 이유가 됨 Go 는 네트워크 서비스와 복잡한 …"
+    },
+    {
+      "id": "da281be5418e56214b380ced",
+      "feedId": "geeknews",
+      "source": "GeekNews",
+      "category": "사업",
+      "language": "ko",
+      "title": "GameStop, 매입가보다 낮은 가격에 비트코인 포지션 전량 정리",
+      "url": "https://news.hada.io/topic?id=38652",
+      "publishedAt": "2026-12-09T04:32:51Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 9,
+      "summary": "GameStop 이 2026년 8~10월 분기에 비트코인 매각과 옵션 결제로 보유분을 모두 처분하며, 5억 달러($500m) 규모의 투자 를 2년도 안 돼 종료함 약 3,858개를 3억 2,870만 달러 에 매각했으며, 역산한 평균 매각가는 개당 약 8만 5,200달러로 매입가보다 거의 20% 낮음 나머지 약 864개는 커버드콜 옵션 결제 를 위해 인도했으며, 이 거래에서는 현금 수입이 발생하지 않음 해당 분기에 옵션 계약 손실과 디지털 자산 관련 이익을 각각 기록했지만, 이 회계 수치만으로는 최초 투자 전체 수익률 을 확정할 수 없음 이번 공시로 잔여 비트코인 …"
+    },
+    {
+      "id": "c82e9d22f91ff5fdd3d9e837",
+      "feedId": "geeknews",
+      "source": "GeekNews",
+      "category": "컴퓨터 사이언스",
+      "language": "ko",
+      "title": "한국어권 Vim 사용자 모임 VIMRC 2026 발표자료 공유",
+      "url": "https://news.hada.io/topic?id=38649",
+      "publishedAt": "2026-12-09T03:21:36Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 11,
+      "summary": "한국어권 Vim 사용자 커뮤니티 vim.kr이 2026년 12월 5일 래블업 오피스에서 연 VIMRC 2026의 발표 영상 6편 올해 주제는 \"Vim 주변의 생태계 / CLI 특집\"으로, 터미널·셸·CLI 도구·코딩 에이전트를 다룸 재생목록: https://www.youtube.com/playlist?list=PLaXpx2Jn5O1g 채널: https://www.youtube.com/@vim-kr GitHits로 모범사례 리서치하기 - @kecan0406 에이전트에게 웹 검색을 시키면 반복 호출로 시간과 컨텍스트가 소모되고, 버전이 맞지 않는 문서 위주의 결과가…"
+    },
+    {
+      "id": "9bb6752f44ea6b497c092f8b",
+      "feedId": "geeknews",
+      "source": "GeekNews",
+      "category": "컴퓨터 사이언스",
+      "language": "ko",
+      "title": "오래 다니고 싶은 22살 개발자의 네 번째 회사",
+      "url": "https://news.hada.io/topic?id=38648",
+      "publishedAt": "2026-12-09T03:16:23Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 12,
+      "summary": "열아홉에 첫 회사에 들어갔을 때는 한 회사에 10년 넘게 다니고 싶었습니다. 스물두 살인 지금은 네 번째 회사의 첫 출근을 기다리고 있어요. 새 회사를 앞두고 그동안의 일을 돌아봤습니다. 고객사 DB를 옮기다 새벽에 퇴근한 일, 연구원들이 실제로 쓰는 도구를 만든 일, 마케팅 영상을 찍고 댓글에 답하다 다시 코드를 쓰게 된 일을 담았습니다. 재밌었던 경험과 함께, 일이 안 풀릴 때 다른 사람에게서 이유를 먼저 찾았던 제 모습도 돌아봤어요. 지금이라면 첫 회사에 더 오래 남았을 것 같다는 생각이 들더라고요. 회사를 옮긴 뒤에 …"
+    },
+    {
+      "id": "44c8189841ed6e6dad8d959a",
+      "feedId": "uppity-moneyletter",
+      "source": "어피티 머니레터",
+      "category": "사업",
+      "language": "ko",
+      "title": "💰AI가 찾은 암호의 빈틈, 비트코인은 괜찮을까?",
+      "url": "https://uppity.co.kr/%f0%9f%92%b0ai%ea%b0%80-%ec%b0%be%ec%9d%80-%ec%95%94%ed%98%b8%ec%9d%98-%eb%b9%88%ed%8b%88-%eb%b9%84%ed%8a%b8%ec%bd%94%ec%9d%b8%ec%9d%80-%ea%b4%9c%ec%b0%ae%ec%9d%84%ea%b9%8c",
+      "publishedAt": "2026-12-09T01:18:16Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 0,
+      "summary": ""
+    },
+    {
+      "id": "6efc7edd28c54c663bce7a24",
+      "feedId": "byline-network",
+      "source": "바이라인네트워크",
+      "category": "컴퓨터 사이언스",
+      "language": "ko",
+      "title": "[바스리] AI와 대화하며 만드는 결혼반지…르호사의 주얼리 혁신",
+      "url": "https://byline.network/2026/12/83904820348023",
+      "publishedAt": "2026-12-09T00:46:45Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 4,
+      "summary": "주얼리 산업에도 인공지능(AI)이 쓰이고 있다. 고객이 원하는 반지 모양을 간단히 스케치하고 보석의 종류와 세팅 방식을 글로 설명하면 AI가 디자인 시안을 만든다. 시안에서 마음에 들지 않는 부분은 챗봇과 대화하며 고칠 수 있다. 컴퓨터설계(CAD) 프로그램을 다룰 줄 몰라도 원하는 주얼리를 디자인하고, 실제로 만드는 데 얼마가 들지 가늠할 수 있게 된 것이다."
+    },
+    {
+      "id": "b72186eaa44c1a4244a3ea67",
+      "feedId": "quantumtimes",
+      "source": "양자신문",
+      "category": "양자컴퓨터",
+      "language": "ko",
+      "title": "쿠블리, 시리즈 A 투자 1억4000만 유로 확보…실리콘 양자컴퓨터 상용화 가속",
+      "url": "https://www.quantumtimes.net/news/articleView.html?idxno=57387",
+      "publishedAt": "2026-12-08T23:50:00Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 0,
+      "summary": "프랑스의 실리콘 기반 양자컴퓨터 개발 기업 쿠블리(Quobly)가 2500만 유로의 추가 투자를 유치하며 시리즈 A 투자 라운드의 총 조달 규모를 1억4000만 유로(약 1억5200만 달러)로 확대했다고 지난 8일(현지시간) 발표했다.이번 투자에는 이살트(ISALT), 에이엘씨 캐피탈(ALC Capital), 프랑스 국방혁신펀드(FID)가 참여했다. 이살트는 비피프랑스(Bpifrance), 실에스큐(SEALSQ), 에스티마이크로일렉트로닉스(STMicroelectronics)와 함께 전체 투자 라운드의 공동 주도 투자자로 합류했다.지"
+    },
+    {
+      "id": "c989507483668ed16ca3272e",
+      "feedId": "quantumtimes",
+      "source": "양자신문",
+      "category": "양자컴퓨터",
+      "language": "ko",
+      "title": "이퀄원 블루 프로젝트, 유럽 양자컴퓨팅 그랜드 챌린지 선정",
+      "url": "https://www.quantumtimes.net/news/articleView.html?idxno=57386",
+      "publishedAt": "2026-12-08T23:30:00Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 1,
+      "summary": "실리콘 기반 양자컴퓨팅 기술 개발 기업 이퀄원(Equal1)이 자사의 블루(BLUE) 프로젝트가 유럽 고성능컴퓨팅 공동사업단(EuroHPC)의 양자컴퓨팅 그랜드 챌린지(Quantum Computing Grand Challenge) 1단계 사업에 선정됐다고 지난달 30일(현지시간) 밝혔다.유럽 고성능컴퓨팅 공동사업단은 유럽 내 풀스택(Full-stack) 양자컴퓨팅 공급업체 16곳의 선정 결과를 발표했다. 이퀄원은 1단계 사업을 통해 4개월간 최대 30만 유로의 자금을 지원받을 수 있으며, 자체 기술의 성숙도를 높이고 상용화 전략을"
+    },
+    {
+      "id": "047a8d09ac95d19d53479dde",
+      "feedId": "quantumtimes",
+      "source": "양자신문",
+      "category": "양자컴퓨터",
+      "language": "ko",
+      "title": "디웨이브, 데이비슨 테크놀로지스 인수 계약 체결…미국 국방 사업 확대",
+      "url": "https://www.quantumtimes.net/news/articleView.html?idxno=57384",
+      "publishedAt": "2026-12-08T23:10:00Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 3,
+      "summary": "양자컴퓨팅 전문기업 디웨이브(D-Wave)이 미국 국방 및 항공우주 분야 기술 전문기업 데이비슨 테크놀로지스(Davidson Technologies)를 인수하기 위한 주식매매계약을 체결했다고 지난 8일(현지시간) 발표했다.이번 인수는 디웨이브의 공공부문 사업을 확대하고 국가안보 분야에서 양자컴퓨팅 응용 기술 개발을 가속화하기 위해 추진됐다. 양사는 미국 정부기관의 양자 기술 도입을 확대하고 국가 방어 역량 강화와 군사 임무 수행 인력 지원에 나설 계획이다.데이비슨은 지난 30년간 미국 국방부 와 항공우주 분야 고객을 대상으로 첨단"
+    },
+    {
+      "id": "9b890305fc423cbb32a1c416",
+      "feedId": "quantumtimes",
+      "source": "양자신문",
+      "category": "양자컴퓨터",
+      "language": "ko",
+      "title": "스패로우 퀀텀, 싱가포르 양자기술센터와 양자점 기반 양자 네트워크 공동 연구",
+      "url": "https://www.quantumtimes.net/news/articleView.html?idxno=57383",
+      "publishedAt": "2026-12-08T23:00:00Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 4,
+      "summary": "광자 기반 양자컴퓨팅 기업 스패로우 퀀텀(Sparrow Quantum)이 지난 3일(현지시간) 싱가포르 양자기술센터(CQT)와 양자통신 및 양자 네트워크 공동 연구를 위한 양해각서(MoU)를 체결했다. 양측은 이날 싱가포르 국립대학교(NUS) 연구시설에 양자점 기반 주문형 단일광자 광원 설치를 완료했다고 발표했다.해당 장비는 스패로우 퀀텀이 아시아 지역에 처음으로 설치한 자사 단일광자 광원 시스템이다. 싱가포르 국립대학교 알렉산더 링(Alexander Ling) 교수와 연구팀은 이를 활용해 실험실 외부 환경에서 주문형 양자 광원의"
     },
     {
       "id": "c80b2f683485f3bae0d32cac",
@@ -821,124 +1888,33 @@
       "url": "https://news.koreanbar.or.kr/news/articleView.html?idxno=36398",
       "publishedAt": "2026-12-08T18:18:31Z",
       "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 0,
+      "feedPosition": 6,
       "summary": "최정현(사시 44회) 변호사가 제24대 인천지방변호사회장 선거에서 당선하면서 연임에 성공했다.8일 인천지방변호사회에 따르면, 7일 인천에 있는 변호사회관 5층 대회의실에서 열린 ‘제24대 회장·부회장 정기선거’에서 최정현 변호사가 김유명, 이원배, 조용주 변호사 등 다른 후보를 제치고 회장 연임에 성공했다. 인천변회 선거관리위원회는 구체적인 투표 수와 후보별 득표수는 비공개했다.임기는 내년 1월 정기총회부터 2년이다. 최 회장과 함께 인천변회를 이끌어갈 제1부회장에는 김미성(사시 50회) 변호사, 제2부회장에는 임은호(4사시 49회"
     },
     {
-      "id": "7b54b7469fc88b020ae38dca",
-      "feedId": "bloter",
-      "source": "블로터",
-      "category": "컴퓨터 사이언스",
-      "language": "ko",
-      "title": "전 산업 영역 해킹 파장 속 LGU+ 정상 가동…선제 보안 투자 주목",
-      "url": "https://www.bloter.net/news/articleView.html?idxno=680680",
-      "publishedAt": "2026-12-08T18:07:53Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 8,
-      "summary": ""
-    },
-    {
-      "id": "d7f9c01e1823d2cf34b4814a",
-      "feedId": "hitnews",
-      "source": "히트뉴스",
-      "category": "사업",
-      "language": "ko",
-      "title": "[HIT알공] 코아스템켐온, 350억 전환사채 발행 철회…경영지배인 해임",
-      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81502",
-      "publishedAt": "2026-12-08T18:05:23Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 1,
-      "summary": ""
-    },
-    {
-      "id": "b57d941782d70008e81815a1",
-      "feedId": "it-chosun",
-      "source": "IT조선",
-      "category": "사업",
-      "language": "ko",
-      "title": "앱에서 만나던 K팝 스타를 뉴욕에서… 디어유, 팬 사업 확대",
-      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002903",
-      "publishedAt": "2026-12-08T17:57:21Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
+      "id": "ef0fba710d4eb59539b46fdf",
+      "feedId": "openai-news",
+      "source": "OpenAI News",
+      "category": "AI",
+      "language": "en",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "publishedAt": "2026-12-08T18:00:00Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
       "feedPosition": 0,
-      "summary": ""
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
     },
     {
-      "id": "30d4eeb049c294815130b69d",
-      "feedId": "it-chosun",
-      "source": "IT조선",
-      "category": "컴퓨터 사이언스",
-      "language": "ko",
-      "title": "경찰, 삼성·NH證 해킹 피해 내사 착수… 외부 침입 경위 조사",
-      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002900",
-      "publishedAt": "2026-12-08T17:49:09Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 1,
-      "summary": ""
-    },
-    {
-      "id": "cfe8c1a9dc6a89b168b577b6",
-      "feedId": "it-chosun",
-      "source": "IT조선",
-      "category": "컴퓨터 사이언스",
-      "language": "ko",
-      "title": "美 데이터센터 ‘원인자 부담’…한국도 도입할까",
-      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002871",
-      "publishedAt": "2026-12-08T17:42:03Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 3,
-      "summary": ""
-    },
-    {
-      "id": "4b6d1bb742b07947842c84f0",
-      "feedId": "mk-economy",
-      "source": "매일경제",
+      "id": "195e9db8cd105d4f9cf551f6",
+      "feedId": "platum",
+      "source": "플래텀",
       "category": "사업",
       "language": "ko",
-      "title": "美 \"76억달러 추가 송금하라\"… G20 앞두고 대미투자 요구",
-      "url": "https://www.mk.co.kr/news/economy/12229156",
-      "publishedAt": "2026-12-08T17:41:50Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 2,
-      "summary": ""
-    },
-    {
-      "id": "e04b518b49c7f0def68373d0",
-      "feedId": "mk-economy",
-      "source": "매일경제",
-      "category": "AI",
-      "language": "ko",
-      "title": "AI發 전력난·재생에너지 한계 … 멀리 내다보고 원전 늘려야",
-      "url": "https://www.mk.co.kr/news/economy/12229133",
-      "publishedAt": "2026-12-08T17:41:24Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 5,
-      "summary": ""
-    },
-    {
-      "id": "35cb20917042e6fb64fdfee4",
-      "feedId": "it-chosun",
-      "source": "IT조선",
-      "category": "컴퓨터 사이언스",
-      "language": "ko",
-      "title": "메가존클라우드, 아티큘레이트 마스터 총판 계약 체결",
-      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002891",
-      "publishedAt": "2026-12-08T17:32:44Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 4,
-      "summary": ""
-    },
-    {
-      "id": "004c4e611124ae50abc56b51",
-      "feedId": "techm",
-      "source": "테크M",
-      "category": "AI",
-      "language": "ko",
-      "title": "[카드뉴스] 질문에 답하던 AI는 옛말...제조부터 유통·IT까지 달라지는 기업 경쟁력",
-      "url": "https://www.techm.kr/news/articleView.html?idxno=158171",
-      "publishedAt": "2026-12-08T17:31:21Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 3,
+      "title": "캔바, 12개 에이전트 하나로 합친 디자인 AI ‘Cora’ 공개",
+      "url": "https://platum.kr/archives/300508",
+      "publishedAt": "2026-12-08T18:00:00Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 0,
       "summary": ""
     },
     {
@@ -968,71 +1944,6 @@
       "summary": "The term “software factory” is getting very popular – even though nobody’s building fully autonomous “factories”. Software factories were tried decades before: will things be different this time?"
     },
     {
-      "id": "3489819b1089dc75f2356eb0",
-      "feedId": "geeknews",
-      "source": "GeekNews",
-      "category": "컴퓨터 사이언스",
-      "language": "ko",
-      "title": "Neural Deformable Optimizer: 천 시뮬레이션을 위한 학습 기반 반복 솔버",
-      "url": "https://news.hada.io/topic?id=38615",
-      "publishedAt": "2026-12-08T16:44:35Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 1,
-      "summary": "NeDO 는 암시적 Euler의 증분 포텐셜을 반복적으로 최소화하는 학습 기반 솔버로, 학습된 반복 연산 사이에 관통 방지 수치 기법을 결합함 교사 솔버나 시뮬레이션 데이터 없이 비지도 학습 하며, 증분 포텐셜 자체를 손실 함수로 사용함. 약 11만 개 파라미터로 구성되고 단일 일반 GPU에서 2시간 이내에 학습이 수렴함 연구진의 비교에서 같은 실행 시간에 VBD보다 100배, Newton보다 1만 배 낮은 잔차 에 도달했으며, 삼각형 약 4만 5,000개로 구성된 2겹 의상을 단일 일반 GPU에서 실시간보다 빠르게 시뮬레이션함 반복 횟수로 속도와 정 …"
-    },
-    {
-      "id": "dc6247ead35a7fd9b7b0a79d",
-      "feedId": "medipana",
-      "source": "메디파나뉴스",
-      "category": "사업",
-      "language": "ko",
-      "title": "메디팁·KBIOHealth, 22일 ADC 사업화 세미나",
-      "url": "https://www.medipana.com/news/articleView.html?idxno=423675",
-      "publishedAt": "2026-12-08T16:42:29Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 10,
-      "summary": ""
-    },
-    {
-      "id": "4f6bfb97d6048a8a75c644b0",
-      "feedId": "geeknews",
-      "source": "GeekNews",
-      "category": "AI",
-      "language": "ko",
-      "title": "Donald Knuth, 끝자락에서",
-      "url": "https://news.hada.io/topic?id=38614",
-      "publishedAt": "2026-12-08T16:41:35Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 2,
-      "summary": "Donald Knuth가 크리스마스 강연에서 LLM에 대한 초기 회의감부터 오류 제보와 연구 문제 해답을 받아들이기까지 자신의 경험을 돌아봄 AI를 활용한 책의 오류 제보가 급증 하면서, 오류당 2.56달러를 지급하던 보상 제도를 중단하고 기존 오류 처리에 매달리게 됨 LLM을 이용한 보고에는 오류뿐 아니라 장 끝에 남겨둔 향후 연구 문제의 해답 까지 별도 요청 없이 포함되기 시작함 Knuth는 오류를 고치는 일은 기꺼이 하겠지만, 사람들이 더 일찍 발견해 주었으면 좋았을 것 이라는 아쉬움을 드러냄 1962년부터 집필해 온 The Art of Compu …"
-    },
-    {
-      "id": "cede47e5430c4d90c2903f5f",
-      "feedId": "geeknews",
-      "source": "GeekNews",
-      "category": "컴퓨터 사이언스",
-      "language": "ko",
-      "title": "정부 기밀 유출로 유명한 War Thunder 포럼, 폐쇄 예정",
-      "url": "https://news.hada.io/topic?id=38613",
-      "publishedAt": "2026-12-08T16:38:35Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 3,
-      "summary": "War Thunder 공식 포럼이 12월 28일부터 읽기 전용으로 전환 되며, 2월 8일 이후 완전히 폐쇄 될 예정임 폐쇄 시 게시글, 댓글, 메시지를 포함한 모든 포럼 데이터가 삭제 되므로, 보관할 콘텐츠는 미리 저장해야 함 포럼 폐쇄는 Gaijin 계정, 게임 접속, 진행 상황, 게임 내 아이템 에는 영향을 주지 않음 커뮤니티 토론은 Discord 등 다른 플랫폼 에서 이어가며, 새 Discord에 기존 공식 포럼과 유사한 구조의 포럼을 구축할 계획임 운영진은 전용 포럼을 대신하는 더 빠른 소통 방식 이 확산된 점을 폐쇄 배경으로 들며, 다른 플랫폼에서도 …"
-    },
-    {
-      "id": "db4fb3ab13f7e3f114b37f2d",
-      "feedId": "pharmnews",
-      "source": "팜뉴스",
-      "category": "제약",
-      "language": "ko",
-      "title": "이형훈 보건복지부 제2차관 차녀",
-      "url": "https://www.pharmnews.com/news/articleView.html?idxno=308747",
-      "publishedAt": "2026-12-08T16:31:30Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 2,
-      "summary": "이형훈 보건복지부 제2차관의 차녀가 오는 12월 20일 오후 12시 30분 서울 더채플앳청담 3층 커티지홀에서 화촉을 밝힌다."
-    },
-    {
       "id": "0a9b6b69c16fc5f773d0279b",
       "feedId": "joongang-useful",
       "source": "중앙일보",
@@ -1043,110 +1954,6 @@
       "publishedAt": "2026-12-08T16:26:34Z",
       "collectedAt": "2026-12-08T18:41:30Z",
       "feedPosition": 85,
-      "summary": ""
-    },
-    {
-      "id": "8dcb13ff96507861b91f599a",
-      "feedId": "techm",
-      "source": "테크M",
-      "category": "법률",
-      "language": "ko",
-      "title": "경품 마케팅부터 게임물 등급분류까지...정부, 게임산업 옥죄는 '낡은 규제' 손본다",
-      "url": "https://www.techm.kr/news/articleView.html?idxno=158169",
-      "publishedAt": "2026-12-08T16:23:52Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 5,
-      "summary": ""
-    },
-    {
-      "id": "ce0393294aefa669b6ca2dbc",
-      "feedId": "hitnews",
-      "source": "히트뉴스",
-      "category": "제약",
-      "language": "ko",
-      "title": "[숏폼] 코오롱티슈진, 美 임상 3상 연이은 실패에 하한가",
-      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81480",
-      "publishedAt": "2026-12-08T16:16:49Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 8,
-      "summary": ""
-    },
-    {
-      "id": "05bf86ed80f2721bf5c83954",
-      "feedId": "pharmnews",
-      "source": "팜뉴스",
-      "category": "제약",
-      "language": "ko",
-      "title": "한미약품, 황상연 대표 사임…\"경영권 갈등과 무관, 조만간 차기 대표 결정\"",
-      "url": "https://www.pharmnews.com/news/articleView.html?idxno=308745",
-      "publishedAt": "2026-12-08T16:08:20Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 3,
-      "summary": "[팜뉴스=김응민 기자] 한미약품은 황상연 대표이사 사임 결정과 관련해 대표 개인의 일신상 문제이며, 경영권 갈등 상황과는 무관하다고 8일 밝혔다. 한미약품 측은 이번 사임 결정에 따라 차기 리더십 선임 작업에 착수했으며, 이른 시일 내 이사회를 열어 새로운 대표이사를 결정할 예정이다.한미약품은 황 대표의 사임 배경에 대해 \"이사회에서 황 대표의 최근 행보와 관련한 중대한 견해 차이가 발생했으며, 해임안 상정과 이사회 의결 과정에서 실체적·절차적 문제를 둘러싼 공방이 지속될 수 있었다\"며 \"표결 형식으로 대표이사 해임 결론이 도출될"
-    },
-    {
-      "id": "4017549ef421ec48437d142c",
-      "feedId": "hitnews",
-      "source": "히트뉴스",
-      "category": "제약",
-      "language": "ko",
-      "title": "대웅제약, 메나리니 손잡고 '엔블로' 아프리카 시장 공략",
-      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81481",
-      "publishedAt": "2026-12-08T16:06:38Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 9,
-      "summary": ""
-    },
-    {
-      "id": "5e9d69b4801b9631bb6be9f1",
-      "feedId": "chosun-economy",
-      "source": "조선일보",
-      "category": "컴퓨터 사이언스",
-      "language": "ko",
-      "title": "정부 부정 기류에… 삼성 평택 반도체 ‘전력난’ 우려",
-      "url": "https://www.chosun.com/economy/industry-company/2026/12/09/3KROG24EYBBSLCDKFUMBCILDH4",
-      "publishedAt": "2026-12-08T15:54:00Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 3,
-      "summary": ""
-    },
-    {
-      "id": "bc740ce0d72b6e2f47a1c5bc",
-      "feedId": "chosun-economy",
-      "source": "조선일보",
-      "category": "AI",
-      "language": "ko",
-      "title": "탈석탄 미룬 獨, 탈원전 접은 日… 주요국들, AI 시대 맞춰 정책 수정",
-      "url": "https://www.chosun.com/economy/economy_general/2026/12/09/BGBZZYBVFBCCZNNJ4RGCBVUQX4",
-      "publishedAt": "2026-12-08T15:47:00Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 4,
-      "summary": ""
-    },
-    {
-      "id": "d45163b344b4224c6d4764c8",
-      "feedId": "techm",
-      "source": "테크M",
-      "category": "AI",
-      "language": "ko",
-      "title": "AI 비서 일탈에 민간은 면책조항...'모두의 AI' 출시 앞두고 안전장치 '고심'",
-      "url": "https://www.techm.kr/news/articleView.html?idxno=158160",
-      "publishedAt": "2026-12-08T15:40:14Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 6,
-      "summary": ""
-    },
-    {
-      "id": "68b7f2d1e4246b16733a5ab1",
-      "feedId": "chosun-economy",
-      "source": "조선일보",
-      "category": "법률",
-      "language": "ko",
-      "title": "“노인 주거 인프라 태부족… 힘 모아 규제 해소할 것”",
-      "url": "https://www.chosun.com/economy/realty/2026/12/09/VF4EPP742VFR5IZSL5QHOYPY6Y",
-      "publishedAt": "2026-12-08T15:37:00Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 8,
       "summary": ""
     },
     {
@@ -1176,19 +1983,6 @@
       "summary": ""
     },
     {
-      "id": "e42b31e105a4fd8f199e47c3",
-      "feedId": "pharmnews",
-      "source": "팜뉴스",
-      "category": "제약",
-      "language": "ko",
-      "title": "대웅제약 '엔블로', 남아공·튀니지 수출 계약",
-      "url": "https://www.pharmnews.com/news/articleView.html?idxno=308736",
-      "publishedAt": "2026-12-08T15:25:53Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 4,
-      "summary": "[팜뉴스=홍효정 기자] 대웅제약(대표 박성수·이창재)은 이탈리아 제약사 메나리니 그룹(Menarini Group)과 당뇨병 치료제 '엔블로(성분명 이나보글리플로진)'의 아프리카 2개국 라이선스 계약을 체결했다고 8일 밝혔다. 계약 대상 국가는 남아프리카공화국과 튀니지로, 완제의약품 수출과 현지 유통·판매권 부여 조건이 포함됐다.대웅제약은 남아공과 튀니지에서 현지 인허가 절차를 진행해 내년 하반기 엔블로를 출시할 계획이다. 국제당뇨병연맹(IDF) 통계에 따르면 남아공 및 튀니지 양국의 당뇨병 치료제 시장은 2024년 기준 약 371만"
-    },
-    {
       "id": "dcd3b0b71b713097fb46951b",
       "feedId": "hani-useful",
       "source": "한겨레",
@@ -1202,32 +1996,6 @@
       "summary": ""
     },
     {
-      "id": "ddf25ed099d0fbab1dcca934",
-      "feedId": "pharmnews",
-      "source": "팜뉴스",
-      "category": "제약",
-      "language": "ko",
-      "title": "한미약품, 국제 암 학술대회서 항암 비임상 연구 3건 발표",
-      "url": "https://www.pharmnews.com/news/articleView.html?idxno=308739",
-      "publishedAt": "2026-12-08T15:15:30Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 6,
-      "summary": "[팜뉴스=김응민 기자] 한미약품은 지난달 18일부터 20일까지(현지 시간) 스페인 바르셀로나에서 열린 국제 암 학술대회 'EORTC-NCI-AACR Symposium 2026'에서 ▲EP300 선택적 분해제 ▲p53 메신저 리보핵산(mRNA) 항암 신약 후보물질 ▲STING mRNA 항암 신약 후보물질 등에 관한 비임상 연구 결과 3건을 포스터로 발표했다고 8일 밝혔다.EP300 선택적 분해제는 한미약품의 신규 모달리티인 '표적 단백질 분해(TPD)' 플랫폼 기술을 적용한 후보물질로, EP300 단백질에 의존하는 암세포나 CBP 유"
-    },
-    {
-      "id": "3c4a7638f8180fb2a1226c2e",
-      "feedId": "pharmnews",
-      "source": "팜뉴스",
-      "category": "제약",
-      "language": "ko",
-      "title": "일산병원, '제10차 관상동맥우회술 적정성평가' 1등급 획득",
-      "url": "https://www.pharmnews.com/news/articleView.html?idxno=308738",
-      "publishedAt": "2026-12-08T15:12:22Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 7,
-      "summary": "[팜뉴스=김응민 기자] 국민건강보험 일산병원(병원장 한창훈)은 건강보험심사평가원이 실시한 '제10차 관상동맥우회술 적정성평가'에서 1등급을 획득했다고 8일 밝혔다.이번 평가는 2023년 10월부터 지난해 9월까지 관상동맥우회술을 시행한 상급종합병원과 종합병원을 대상으로 수술 건수와 수술 방법, 퇴원 시 약물 처방, 수술 후 재수술률, 퇴원 후 재입원율 등 7개 지표를 종합해 산정됐다. 이 가운데 일산병원은 진료 과정을 평가하는 '내흉동맥을 이용한 관상동맥우회술률'과 '퇴원 시 항혈소판제 처방률' 두 지표에서 모두 100%를 기록했다"
-    },
-    {
       "id": "0fbc480fd9f2ddbcf01df266",
       "feedId": "byline-network",
       "source": "바이라인네트워크",
@@ -1237,34 +2005,8 @@
       "url": "https://byline.network/2026/12/8-565",
       "publishedAt": "2026-12-08T15:10:52Z",
       "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 0,
+      "feedPosition": 5,
       "summary": "락스타게임즈 ‘GTA6’가 글로벌 게임시장에 적지 않은 영향력을 행사하고 있다. 출시 이후 주요 인기 작품의 이용자수가 줄고 매출도 감소하는 등 흥행 여파가 곳곳에서 감지되고 있다. 글로벌 게임사들이 선제적인 할인 프로모션을 통해 매출 방어에 나섰지만 성과를 거둔 작품은 펄어비스 ‘붉은사막’ 등 일부에 그친 것으로 나타났다."
-    },
-    {
-      "id": "597f70a2d692e067deb2f615",
-      "feedId": "pharmnews",
-      "source": "팜뉴스",
-      "category": "제약",
-      "language": "ko",
-      "title": "일동제약, ETCㆍOTC부문 조직 개편 및 보직 발령",
-      "url": "https://www.pharmnews.com/news/articleView.html?idxno=308737",
-      "publishedAt": "2026-12-08T15:10:25Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 8,
-      "summary": "일동제약이 ETC부문과 OTC부문에 대한 조직 개편과 함께 관련 보직 인사를 단행했다고 8일 밝혔다.이번 조치는 전문의약품 분야를 맡은 ETC부문과 일반의약품 및 헬스케어 분야를 담당하는 OTC부문의 하위 조직을 영업 기능과 마케팅 기능으로 분류·재편하는 것이 골자다.두 부문이 개별적으로 갖추고 있던 영업 조직과 마케팅 조직을 기능과 역할에 따라 나누어 묶고, 신설된 총괄영업부문과 마케팅본부 아래 각각 위치하도록 편제를 조정했다.조직 개편에 따라 총괄영업부문은 △병원 △의원 △약국 분야의 각 영업본부와 ETC 및 OTC운영지원파트"
-    },
-    {
-      "id": "7b734cb873be6a490ce73582",
-      "feedId": "pharmnews",
-      "source": "팜뉴스",
-      "category": "제약",
-      "language": "ko",
-      "title": "'공공심야약국' 온라인 캠페인 클릭 수 7만 2608회 기록…목표치 조기 달성",
-      "url": "https://www.pharmnews.com/news/articleView.html?idxno=308733",
-      "publishedAt": "2026-12-08T15:05:48Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 10,
-      "summary": "[팜뉴스=김응민 기자] 대한약사회(회장 권영희)는 '공공심야약국' 이용 안내와 대국민 인지도 제고를 위해 온라인 홍보 캠페인을 진행하고 있다고 8일 밝혔다.이번 캠페인은 국민이 심야 시간대 갑작스럽게 의약품이 필요한 상황에서 공공심야약국을 쉽게 찾을 수 있도록 지난달 9일부터 이달 20일까지 총 6주간 주요 온라인 플랫폼을 중심으로 운영된다. 카카오·네이버 등 주요 포털의 모바일과 PC 환경에서 배너 광고와 검색 광고를 연계해 노출하는 방식이다.홍보 대상은 심야·주말 시간대 의약품 수요가 높은 ▲영유아·어린이 자녀를 둔 부모 ▲야근"
     },
     {
       "id": "365a76e6e6ad71de14fc027b",
@@ -1280,58 +2022,6 @@
       "summary": ""
     },
     {
-      "id": "c9e4323c28310e846816ae6e",
-      "feedId": "inews24-it",
-      "source": "아이뉴스24 IT",
-      "category": "AI",
-      "language": "ko",
-      "title": "\"우주 소설에 어울리는 음악 틀어줘\"⋯삼성 첫 AI 안경[써보니]",
-      "url": "https://www.inews24.com/view/2035262",
-      "publishedAt": "2026-12-08T15:00:00Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 1,
-      "summary": ""
-    },
-    {
-      "id": "bd75f695b17335cc1566f2f9",
-      "feedId": "inews24-it",
-      "source": "아이뉴스24 IT",
-      "category": "AI",
-      "language": "ko",
-      "title": "삼성전자, 첫 'AI 안경' 출시⋯실시간 통역에 회의 요약까지[현장]",
-      "url": "https://www.inews24.com/view/2035234",
-      "publishedAt": "2026-12-08T15:00:00Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 2,
-      "summary": ""
-    },
-    {
-      "id": "b56a07d5c233ecf87d83b248",
-      "feedId": "medipana",
-      "source": "메디파나뉴스",
-      "category": "제약",
-      "language": "ko",
-      "title": "대웅제약 '엔블로', 남아공·튀니지 진출…28개국 수출",
-      "url": "https://www.medipana.com/news/articleView.html?idxno=423663",
-      "publishedAt": "2026-12-08T14:45:55Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 19,
-      "summary": ""
-    },
-    {
-      "id": "8b4581a47635dec863fce354",
-      "feedId": "medipana",
-      "source": "메디파나뉴스",
-      "category": "AI",
-      "language": "ko",
-      "title": "수술실의 고민을 AI로 구현…전공의가 개발한 척추수술 플랫폼",
-      "url": "https://www.medipana.com/news/articleView.html?idxno=423662",
-      "publishedAt": "2026-12-08T14:37:40Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 20,
-      "summary": ""
-    },
-    {
       "id": "1e5e105448e6c7d117551e05",
       "feedId": "byline-network",
       "source": "바이라인네트워크",
@@ -1341,21 +2031,8 @@
       "url": "https://byline.network/2026/12/08_93817273",
       "publishedAt": "2026-12-08T14:36:36Z",
       "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 1,
+      "feedPosition": 6,
       "summary": "종합 마케팅 전문기업 인크로스가 지난 4일 발표한 ‘디지털 마케팅 트렌드 2027’ 보고서에서 주목한 건 AI입니다. AI가 마케팅 업무부터 소비자의 상품 탐색까지 관여하는 범위가 넓어지는 한편, 사람의 경험과 관점이 담긴 콘텐츠와 오프라인에서의 경험 또한 중요해질 것으로 봤습니다. 인크로스가 제시한 내년 디지털 마케팅 시장의 주요 키워드는 ▲AI 오퍼레이터 ▲콘텐츠 오리지널리티 ▲크리에이터 체크슈머 ▲온·오프라인 크로스오버 네 가지입니다."
-    },
-    {
-      "id": "9f475e2ec30b8ff5426ab9a1",
-      "feedId": "geeknews",
-      "source": "GeekNews",
-      "category": "컴퓨터 사이언스",
-      "language": "ko",
-      "title": "HashiCorp가 침해당함",
-      "url": "https://news.hada.io/topic?id=38611",
-      "publishedAt": "2026-12-08T14:31:49Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 5,
-      "summary": "HashiCorp 가 2026년 12월 5일 지속적 통합(CI) 시스템에서 잠재적으로 악의적인 활동을 발견하고 조사와 억제 조치에 착수함 조사 범위는 소프트웨어 빌드/서명/배포 자격 증명 에 대한 무단 접근 가능성과 이미 배포한 릴리스에 미쳤을 수 있는 영향을 포함함 현재까지 공개된 커뮤니티 및 엔터프라이즈 릴리스가 변조됐다는 증거는 확인하지 못했으며 , 조사와 검증은 계속 진행 중임 예방 차원에서 신규 소프트웨어 릴리스를 제한 하고, 영향을 받은 자격 증명을 식별해 교체하고 있음 사용자에게 활동 로그 점검, Terraform 의존성 버전 …"
     },
     {
       "id": "c404063d7992756435e11f3a",
@@ -1371,84 +2048,6 @@
       "summary": "Introducing the Management Prism: nine sentences that assess the skills, strategies, and outlook you need to be a great manager"
     },
     {
-      "id": "228191beda787870da499a7a",
-      "feedId": "pharmnews",
-      "source": "팜뉴스",
-      "category": "제약",
-      "language": "ko",
-      "title": "펜믹스, 가족친화인증 기업 선정...'일·가정 양립' 인정",
-      "url": "https://www.pharmnews.com/news/articleView.html?idxno=308729",
-      "publishedAt": "2026-12-08T14:20:00Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 11,
-      "summary": "직원의 일과 삶의 균형을 경영의 핵심 가치로 삼아온 펜믹스가 정부로부터 가족친화경영을 인정받았다. 페니실린 제제와 일반주사제 분야 의약품 위탁개발생산(CDMO) 전문기업 펜믹스는 성평등가족부가 주관하는 '2026년 가족친화인증 기업'에 선정됐다고 8일 밝혔다.가족친화인증은 근로자가 일과 가정생활을 무리 없이 병행할 수 있도록 관련 제도를 모범적으로 운영하는 기업과 공공기관에 정부가 부여하는 인증이다. 심사에서는 자녀 출산·양육 지원, 유연근무제 운영, 가족친화적 직장문화 조성 여부 등이 평가 대상이 된다.펜믹스는 임직원의 일과 삶의"
-    },
-    {
-      "id": "a720b402a576c5c00ad0c3b8",
-      "feedId": "byline-network",
-      "source": "바이라인네트워크",
-      "category": "컴퓨터 사이언스",
-      "language": "ko",
-      "title": "김형중 교수 “거래소 지배구조 재편 과정서 보안 리스크 커질 수 있어”",
-      "url": "https://byline.network/2026/12/1208-6",
-      "publishedAt": "2026-12-08T14:18:41Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 2,
-      "summary": "디지털자산거래소 대주주 지분 제한에 따른 지배구조 재편이 보안 관리의 공백을 초래할 수 있다는 지적이 나왔다. 지분 분산 과정에서 의사결정권자와 책임 소재가 불분명해지고, 신규 투자자 유입으로 외부 시스템과의 연결이 늘어나면 보안 위험도 커질 수 있다는 주장이다."
-    },
-    {
-      "id": "a28be96a0b558cee79564937",
-      "feedId": "hitnews",
-      "source": "히트뉴스",
-      "category": "제약",
-      "language": "ko",
-      "title": "지놈앤컴퍼니, 내달 JP모건 컨퍼런스서 '바이오텍 쇼케이스' 기업 발표",
-      "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81476",
-      "publishedAt": "2026-12-08T13:39:26Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 11,
-      "summary": ""
-    },
-    {
-      "id": "12f09fffe89614a9a4f85695",
-      "feedId": "venturesquare-business",
-      "source": "벤처스퀘어",
-      "category": "사업",
-      "language": "ko",
-      "title": "메타빌드, 국방 정보시스템에 AI 기반 운영체계 구축…방위사업청 162억원 규모 사업 수주",
-      "url": "https://www.venturesquare.net/1135186",
-      "publishedAt": "2026-12-08T13:23:57Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 0,
-      "summary": "AI·데이터 연계 플랫폼 전문기업 메타빌드가 방위사업청의 162억6800만원 규모 ‘통합 연계 고도화 구축 사업’을 수주했다. 자체 개발한 AI 연계통합플랫폼 MESIM AX와 AI플랫폼 LLaMON AX를 활용해 16개월간 정보시스템 연계 인프라를 개선한다. AI 기... The post 메타빌드, 국방 정보시스템에 AI 기반 운영체계 구축…방위사업청 162억원 규모 사업 수주 appeared first on 벤처스퀘어 ."
-    },
-    {
-      "id": "cf5e36c56491bfa6cd7737e8",
-      "feedId": "venturesquare-business",
-      "source": "벤처스퀘어",
-      "category": "사업",
-      "language": "ko",
-      "title": "싸이터, 선사·항만·조선소 랜섬웨어 공격 224% 급증…선박 운항 안전까지 위협한다",
-      "url": "https://www.venturesquare.net/1135174",
-      "publishedAt": "2026-12-08T13:21:06Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 1,
-      "summary": "해양 사이버보안 전문기업 싸이터가 ‘2027 해양 사이버 위협 백서’를 발간했다. 올해 1월 1일부터 11월 28일까지 선사·항만·조선소를 겨냥한 랜섬웨어 공격은 68건으로 전년 동기 대비 약 224% 증가했으며, 해양 산업 전체 사이버 사고에서 랜섬웨어가 차지하는 비... The post 싸이터, 선사·항만·조선소 랜섬웨어 공격 224% 급증…선박 운항 안전까지 위협한다 appeared first on 벤처스퀘어 ."
-    },
-    {
-      "id": "d818ed580b74f569ef81edb2",
-      "feedId": "venturesquare-business",
-      "source": "벤처스퀘어",
-      "category": "사업",
-      "language": "ko",
-      "title": "그레이박스 노티플라이, 문자메시지에 브랜드 경험을 더하다…RCS 출시로 11개 채널 통합",
-      "url": "https://www.venturesquare.net/1135171",
-      "publishedAt": "2026-12-08T13:18:45Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 2,
-      "summary": "CRM 마케팅 자동화 솔루션 노티플라이를 운영하는 그레이박스가 RCS 발송 기능을 출시하며 총 11개 메시징 채널을 지원한다. RCS는 휴대전화 기본 문자 앱에서 브랜드명과 로고, 이미지, 버튼 등을 활용해 기업의 브랜드 정보와 마케팅 콘텐츠를 전달할 수 있는 메시징 ... The post 그레이박스 노티플라이, 문자메시지에 브랜드 경험을 더하다…RCS 출시로 11개 채널 통합 appeared first on 벤처스퀘어 ."
-    },
-    {
       "id": "fcfab5c09c0a065ab723ee36",
       "feedId": "hani-useful",
       "source": "한겨레",
@@ -1462,45 +2061,6 @@
       "summary": ""
     },
     {
-      "id": "3bdf7e8317281dd66041b1c7",
-      "feedId": "venturesquare-business",
-      "source": "벤처스퀘어",
-      "category": "사업",
-      "language": "ko",
-      "title": "퍼브매틱, AI 타기팅과 광고 입찰을 하나의 인프라로…유료 광고 노출 3배 증가",
-      "url": "https://www.venturesquare.net/1135160",
-      "publishedAt": "2026-12-08T13:16:41Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 3,
-      "summary": "글로벌 애드테크 기업 퍼브매틱이 인파워드 AI 및 베드록 플랫폼과 협력해 광고 타기팅과 입찰 기능을 공급측 인프라에 통합했다. 큐레이션 광고 지면을 대상으로 진행한 비교 테스트에서 기존 DSP 연동 방식 대비 유료 광고 노출 수는 3배로 늘었으며 낙찰률은 74% 증가하... The post 퍼브매틱, AI 타기팅과 광고 입찰을 하나의 인프라로…유료 광고 노출 3배 증가 appeared first on 벤처스퀘어 ."
-    },
-    {
-      "id": "ee7e5c0a604da06fca69d7b7",
-      "feedId": "venturesquare-business",
-      "source": "벤처스퀘어",
-      "category": "사업",
-      "language": "ko",
-      "title": "해줌, 한국형 가상발전소 운영 기술 아세안에 공유…AI 기반 재생에너지 전환 협력 모색",
-      "url": "https://www.venturesquare.net/1135157",
-      "publishedAt": "2026-12-08T13:13:58Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 4,
-      "summary": "에너지 IT 기업 해줌이 동아시아정상회의(EAS) 에너지협력 프로그램을 통해 아세안 10개국 에너지 정책 담당자들에게 한국의 가상발전소 운영 기술을 소개했다. 자체 개발한 VPP 플랫폼 ‘해줌V’를 활용해 AI 기반 발전량 예측과 실시간 발전소 관리, 출력제어 대응 과... The post 해줌, 한국형 가상발전소 운영 기술 아세안에 공유…AI 기반 재생에너지 전환 협력 모색 appeared first on 벤처스퀘어 ."
-    },
-    {
-      "id": "fc7310573a19a2833c410415",
-      "feedId": "venturesquare-business",
-      "source": "벤처스퀘어",
-      "category": "사업",
-      "language": "ko",
-      "title": "비즈넵, 환급 조회 데이터로 본 2026년 자영업…숙박·음식점업 사업 정리 비중 37%",
-      "url": "https://www.venturesquare.net/1135141",
-      "publishedAt": "2026-12-08T13:07:32Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 6,
-      "summary": "비즈넵이 2026년 1~11월 개인사업자의 종합소득세 환급 조회 데이터를 분석한 결과, 폐업 사업자의 조회 건수는 31만8629건으로 전년 동기 대비 50.3% 증가했다. 숙박·음식점업의 폐업 사업자 조회 비중은 37.0%로 전년보다 11.5%p 상승해 분석 대상 업종... The post 비즈넵, 환급 조회 데이터로 본 2026년 자영업…숙박·음식점업 사업 정리 비중 37% appeared first on 벤처스퀘어 ."
-    },
-    {
       "id": "367267aa0e7cddfe655edfc5",
       "feedId": "joongang-useful",
       "source": "중앙일보",
@@ -1511,58 +2071,6 @@
       "publishedAt": "2026-12-08T12:40:22Z",
       "collectedAt": "2026-12-08T18:41:30Z",
       "feedPosition": 89,
-      "summary": ""
-    },
-    {
-      "id": "178961259a7be1d868d1744a",
-      "feedId": "zdnet-korea",
-      "source": "ZDNet Korea",
-      "category": "자기계발",
-      "language": "ko",
-      "title": "에노비, 기후변화 및 수자원 안보 부문 CDP 리더십 등급 획득",
-      "url": "https://zdnet.co.kr/view?no=20261208211013",
-      "publishedAt": "2026-12-08T12:10:13Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 1,
-      "summary": ""
-    },
-    {
-      "id": "98f5779009ce215144d44076",
-      "feedId": "zdnet-korea",
-      "source": "ZDNet Korea",
-      "category": "AI",
-      "language": "ko",
-      "title": "국가AI전략위, 문화·콘텐츠 AI 혁신 TF 출범",
-      "url": "https://zdnet.co.kr/view?no=20261208210420",
-      "publishedAt": "2026-12-08T12:04:20Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 4,
-      "summary": ""
-    },
-    {
-      "id": "4b439a8c852ce244ec6e763f",
-      "feedId": "geeknews",
-      "source": "GeekNews",
-      "category": "컴퓨터 사이언스",
-      "language": "ko",
-      "title": "모든 것을 문서화하라",
-      "url": "https://news.hada.io/topic?id=38604",
-      "publishedAt": "2026-12-08T12:02:43Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 7,
-      "summary": "브라우저부터 운영체제 커널까지 기술 스택 전체를 문서화 하고 각 하위 시스템에 통합해, 누구나 컴퓨터를 이해하고 원하는 대로 사용하거나 수정할 수 있어야 함 OpenBSD 는 명령어, 표준 라이브러리 함수, 설정 파일의 문서를 man 페이지로 일관되게 제공해, 사용자가 문서 위치부터 찾아야 하는 부담을 줄임 개발자의 규율에만 의존하지 않고 문서화를 코드만큼 중시하는 개발 과정 이 필요하며, 문서를 먼저 작성하는 문학적 프로그래밍은 문서 누락과 노후화를 드러내는 방법임 문서의 존재만큼 일관된 접근성과 상호 연결 이 중요하며 …"
-    },
-    {
-      "id": "d8b9ab1be8b5152e23783cfb",
-      "feedId": "zdnet-korea",
-      "source": "ZDNet Korea",
-      "category": "AI",
-      "language": "ko",
-      "title": "오픈AI, 총격 소송 기각 요청…\"챗GPT, 1,800번 넘게 거부\"",
-      "url": "https://zdnet.co.kr/view?no=20261208203103",
-      "publishedAt": "2026-12-08T11:31:03Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 6,
       "summary": ""
     },
     {
@@ -1579,45 +2087,6 @@
       "summary": ""
     },
     {
-      "id": "db0dde600693fcee6b76f507",
-      "feedId": "koreanbar-law",
-      "source": "법조신문",
-      "category": "법률",
-      "language": "ko",
-      "title": "변협, 9일 ‘변호사 비밀유지권’ 가이드라인 공청회",
-      "url": "https://news.koreanbar.or.kr/news/articleView.html?idxno=36395",
-      "publishedAt": "2026-12-08T11:07:27Z",
-      "collectedAt": "2026-12-08T02:13:45Z",
-      "feedPosition": 1,
-      "summary": "대한변호사협회(협회장 김정욱)는 9일 오전 10시 서울 여의도 국회의원회관 제8간담회의실에서 서영교·김용민·이건태 더불어민주당 의원과 함께 ‘변호사 비밀유지권(ACP) 가이드라인 공청회’를 연다.ACP 제도 도입을 골자로 한 개정 변호사법은 지난 1월 29일 국회 본회의를 통과해 내년 2월 20일 시행을 앞두고 있다. 하지만 비밀유지권이 적용되는 자료 범위와 권리 행사 절차 등 세부 기준이 충분히 정립되지 않아 제도 시행 이후 수사와 재판 과정에서 혼란이 생길 수 있다는 우려가 제기되고 있다. 변협은 지난 2월 ‘ACP 관련 가이드"
-    },
-    {
-      "id": "c3cd472631d62a2f64e3c3d4",
-      "feedId": "geeknews",
-      "source": "GeekNews",
-      "category": "AI",
-      "language": "ko",
-      "title": "어쩌면 병목은 암기가 될 수도 (Anki와 AI Agent)",
-      "url": "https://news.hada.io/topic?id=38603",
-      "publishedAt": "2026-12-08T10:42:01Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 8,
-      "summary": "Anki는 Active recall과 Spaced repetition 두 원리로 암기를 돕는 도구로, 생산성 도구 중에서도 역사가 긴 편임 AI가 있으니 암기가 덜 중요해질 것 같지만, 그 논리라면 검색이 가능해진 인터넷 등장 때 이미 줄었어야 함 AI 시대에 암기가 더 중요해지는 이유는 아는 것(레퍼런스)이 많을수록 일을 더 잘 맡길 수 있기 때문 AI가 지능을 제공해도, 그 지능에 일을 제대로 맡기려면 명령하는 사람이 많이 알아야 함 AI 덕에 실무자보다 매니저·사장 역할을 맡게 되는데, 이 역할은 모든 분야의 전문가일 필요는 없어도 잡학을 많이 아 …"
-    },
-    {
-      "id": "61dd041288a099600f5268e9",
-      "feedId": "geeknews",
-      "source": "GeekNews",
-      "category": "컴퓨터 사이언스",
-      "language": "ko",
-      "title": "10년 전, HN에 도움을 요청했다",
-      "url": "https://news.hada.io/topic?id=38601",
-      "publishedAt": "2026-12-08T10:31:58Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 9,
-      "summary": "소프트웨어공학 학위 취득 후 취업난을 겪으며 HN에 도움을 요청했던 개발자가, 10년 뒤 Staff Engineer 로 일하며 당시의 조언과 대화가 자신의 삶에 미친 영향을 돌아봄 당시 받은 조언은 일단 취업하고 의사를 만나라 는 것이었음. 250건 넘게 지원한 끝에 취업하고 생활을 회복했지만, 우울증까지 해소되지는 않았음 지난해에야 의료적 도움을 구해 ADHD와 경도 우울증 을 진단받고 둘 다 치료 중임. 과잉 진단에 관한 이야기를 접하며 검사를 받는 것조차 핑계를 찾는 일이라고 여겨왔음 현재 주니어 채용과 멘토링에 많은 시간을 쓰며 …"
-    },
-    {
       "id": "840f82b4a79f1e92e7723242",
       "feedId": "donga-useful",
       "source": "동아일보",
@@ -1628,32 +2097,6 @@
       "publishedAt": "2026-12-08T10:22:49Z",
       "collectedAt": "2026-12-08T18:41:30Z",
       "feedPosition": 2,
-      "summary": ""
-    },
-    {
-      "id": "01d45fd5d9f45033b54f34f0",
-      "feedId": "zdnet-korea",
-      "source": "ZDNet Korea",
-      "category": "AI",
-      "language": "ko",
-      "title": "텐센트 클라우드 엔터프라이즈, 소버린 AI 클라우드 플랫폼 구축 실무 가이드 발간",
-      "url": "https://zdnet.co.kr/view?no=20261208191025",
-      "publishedAt": "2026-12-08T10:10:25Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 10,
-      "summary": ""
-    },
-    {
-      "id": "59ce60bce1400ab63ce7717e",
-      "feedId": "zdnet-korea",
-      "source": "ZDNet Korea",
-      "category": "AI",
-      "language": "ko",
-      "title": "텐센트 클라우드 엔터프라이즈와 옴디아, 통신사 클라우드 및 AI 전환 백서 공동 발간",
-      "url": "https://zdnet.co.kr/view?no=20261208191014",
-      "publishedAt": "2026-12-08T10:10:14Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 11,
       "summary": ""
     },
     {
@@ -1670,173 +2113,43 @@
       "summary": ""
     },
     {
-      "id": "82890cfa11a89e18166a4dbc",
-      "feedId": "geeknews",
-      "source": "GeekNews",
-      "category": "AI",
+      "id": "17db43fd5e5264165871d7d8",
+      "feedId": "platum",
+      "source": "플래텀",
+      "category": "사업",
       "language": "ko",
-      "title": "첫 책을 만드는 데 사용한 기술 스택",
-      "url": "https://news.hada.io/topic?id=38600",
-      "publishedAt": "2026-12-08T10:03:53Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 10,
-      "summary": "첫 책 Refactoring English 는 기성 도구만으로 집필하려던 계획과 달리, 맞춤형 Markdown 컴파일러와 린터, 시각적 비교 도구, 폰트 생성 빌드 시스템까지 개발하며 완성함 Markdown → AsciiDoc → Asciidoctor 변환으로 익숙한 문법을 유지하면서 PDF, EPUB, HTML을 생성하고, 예시 상자와 페이지 나눔 처리를 자동화함 Nix와 AI 로 모든 판본의 빌드를 통합하고, 플러그인과 소스 패치를 적용했으며, PDF에서 누락되던 폰트 커닝도 빌드 단계에서 보정함 독자 피드백은 자유 형식 이메일보다 구조화된 설문 에서 훨씬…"
-    },
-    {
-      "id": "6d99bcafe4d3a5abed52c927",
-      "feedId": "etnews-ai",
-      "source": "전자신문 AI",
-      "category": "AI",
-      "language": "ko",
-      "title": "SAS, 데이터·AI 플랫폼 '바이야'로 기업 소버린 AI 도입 지원",
-      "url": "https://www.etnews.com/20261208000472",
-      "publishedAt": "2026-12-08T09:35:37Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
+      "title": "노타, 매개변수 30% 줄인 로봇 조작 AI 모델 공개…AAAI 2027에 논문 3편 채택",
+      "url": "https://platum.kr/archives/300527",
+      "publishedAt": "2026-12-08T09:26:42Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
       "feedPosition": 1,
-      "summary": "SAS가 데이터·인공지능(AI) 플랫폼 'SAS 바이야'로 국내 기업·기관의 소버린 AI 도입을 지원한다. AI 활용 확산에 발맞춰 기업이 데이터와 AI에 대한 자체 통제권을 보장한다. SAS는 최근 'IDC 마켓스케이프: 2026 아시아·태평양 소버린 AI 플랫폼 벤더 평가'에서 리더로 선정됐다고 8일 밝혔다. 거버넌스 내장 설계, 멀티 모델·에이전트 거버넌스, 유연한 운영 환경 등이 주효했다. 소버린 AI는 국가나 기업이 데이터와 AI를 스"
-    },
-    {
-      "id": "8d956030807d538a6c73412d",
-      "feedId": "byline-network",
-      "source": "바이라인네트워크",
-      "category": "컴퓨터 사이언스",
-      "language": "ko",
-      "title": "카카오 영업이익 1000억 빠지나…카카오모빌리티 연결 대상서 제외 전망",
-      "url": "https://byline.network/2026/12/08_291828873",
-      "publishedAt": "2026-12-08T09:32:19Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 3,
-      "summary": "연간 1000억원대 영업이익을 내는 카카오모빌리티가 카카오의 연결대상 회사에서 제외될 전망이다. 카카오의 연결 매출액과 영업이익 등 주요 재무지표에도 변화가 예상된다."
-    },
-    {
-      "id": "a60a4c55f5dd900498552cf1",
-      "feedId": "etnews-ai",
-      "source": "전자신문 AI",
-      "category": "AI",
-      "language": "ko",
-      "title": "노타, 국제 학술대회 'AAAI'에 로봇 AI 등 논문 3편 채택",
-      "url": "https://www.etnews.com/20261208000470",
-      "publishedAt": "2026-12-08T09:20:38Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 2,
-      "summary": "노타는 국제 인공지능(AI) 학술대회 'AAAI 2027'에 로봇 AI 관련 연구를 비롯해 연구진이 참여한 논문 3편이 채택됐다고 8일 밝혔다. 유럽법인 연구팀의 로봇 AI 연구는 'GSR-VLM' 워크숍에 채택됐다. 이미지 분석 기술과 실시간 영상 이해 연구를 다룬 논문 2편은 학회 메인 트랙에 채택됐다. 연구팀은 로봇의 공간 이해와 행동을 연결하는 AI 모델 '지오포즈액트'를 개발했다. 외부 카메라와 로봇 손목 카메라 영상을 활용해 물체와"
-    },
-    {
-      "id": "a651f31f63a284ed9203e419",
-      "feedId": "etnews-ai",
-      "source": "전자신문 AI",
-      "category": "AI",
-      "language": "ko",
-      "title": "씽크포비엘, 中 AI 신뢰성 협력 확대…선전 'AiDD' 참가",
-      "url": "https://www.etnews.com/20261208000469",
-      "publishedAt": "2026-12-08T09:14:57Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 3,
-      "summary": "씽크포비엘은 중국 선전시에서 열린 인공지능(AI) 서밋 'AI+연구개발 디지털 서밋(AiDD)'에 참여하고 현지 기업·기관과 협력하는 등 AI 신뢰성 협력을 확대한다고 8일 밝혔다. 박지환 씽크포비엘 대표는 AiDD에서 '피지컬 AI 시대, 누가 권한을 주었나'를 주제로 강연하며 피지컬 AI 시대에는 AI에 부여하는 행동 권한의 범위를 설정하는 것이 중요하다고 했다. 박 대표는 “행동에는 권한이 필요하고 신뢰에는 근거가 필요하다”며 “피디컬 A"
-    },
-    {
-      "id": "620b55745b1aeaeca37d1a3e",
-      "feedId": "etnews-ai",
-      "source": "전자신문 AI",
-      "category": "AI",
-      "language": "ko",
-      "title": "제논, 'AI 익스피리언스 데이'서 기업 AX 전략 제시한다",
-      "url": "https://www.etnews.com/20261208000466",
-      "publishedAt": "2026-12-08T09:10:44Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 4,
-      "summary": "제논은 'AI 익스피리언스 데이'에서 기업 인공지능(AI) 도입을 넘어 현업 정착부터 조직 전반의 확산까지 지원하는 AI 전환(AX) 전략을 제시한다고 8일 밝혔다. AI 익스피리언스 데이는 오는 23일 서울 서초구 양재 엘타워에서 열린다. 'GenAI, All the Way'를 주제로 AI 실행력을 기업 업무 체계에 정착시키고 비즈니스 성과로 연결하는 방안을 제시한다. 생성형 AI 플랫폼 '제노스', AI 에이전트 통합 플랫폼 '제나', 피지"
-    },
-    {
-      "id": "1ac598fc616d5489e0d05da2",
-      "feedId": "koreanbar-law",
-      "source": "법조신문",
-      "category": "법률",
-      "language": "ko",
-      "title": "김각연 변호사, 제58대 대구지방변호사회 회장 당선",
-      "url": "https://news.koreanbar.or.kr/news/articleView.html?idxno=36393",
-      "publishedAt": "2026-12-08T09:00:12Z",
-      "collectedAt": "2026-12-08T02:13:45Z",
-      "feedPosition": 3,
-      "summary": "8일 대구지방변호사회에 따르면 김각연(사시 34회) 변호사가 전날(7일) 제58대 대구지방변호사회 회장으로 당선했다. 임기는 내년 1월 1일부터 2028년 12월 31일까지 2년이다.김각연 신임 회장은 총 702명이 투표한 회장 선거에서 533표(75.93%)를 득표했다. 함께 출마한 김재기(군법무 13회) 변호사는 제1부회장, 장영수(사시 44회) 변호사는 제2부회장이 됐다.김각연 회장은 경북고와 서울대 법과대학을 졸업하고 1992년 사법시험에 합격했다. 대구지법·대구고법 판사, 창원지법 부장판사, 대구지법 의성지원장, 대구지법"
-    },
-    {
-      "id": "a9281db8fcc2687d3766a15b",
-      "feedId": "etnews-ai",
-      "source": "전자신문 AI",
-      "category": "AI",
-      "language": "ko",
-      "title": "빈 공간과 재능의 만남…오투플러스, '위쉐어링' 결제·정산·환불 기능 개발",
-      "url": "https://www.etnews.com/20261208000463",
-      "publishedAt": "2026-12-08T08:56:23Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 5,
-      "summary": "인공지능(AI) 기반 물류 스타트업 오투플러스(대표 김효곤)가 물류 플랫의 거래관리 기술을 도시자산 공유 서비스에 적용했다. 용인시산업진흥원은 오투플러스가 도시자산 공유 플랫폼 '위쉐어링(WeSharing)' 개발에 참여해 결제·정산·환불 기능을 구현했다고 8일 밝혔다. 물류 분야에서 쌓은 플랫폼 개발·운영 경험을 유휴공간과 시민의 재능을 연결하는 서비스로 확장한 것이다. 위쉐어링은 지역의 유휴공간과 시민이 보유한 재능을 필요한 사람에게 이어주"
-    },
-    {
-      "id": "1dd1e49090488255a0140639",
-      "feedId": "etnews-ai",
-      "source": "전자신문 AI",
-      "category": "AI",
-      "language": "ko",
-      "title": "어웰, AI 기반 예방의료 플랫폼 공개…“환자 일상과 병원 연결한다”",
-      "url": "https://www.etnews.com/20261208000457",
-      "publishedAt": "2026-12-08T08:42:59Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 6,
-      "summary": "어웰이 인공지능(AI) 기반 예방의료 플랫폼 'AI 마이 헬스케어 플랫폼'을 선보였다. 8일 어웰은 서울 강남 한 호텔에서 피부과·성형외과·치과·산부인과 등 병의원 원장 대상 설명회를 열고 'AI 마이 헬스케어 플랫폼'을 소개했다. 이날 어웰은 환자의 일상 건강관리와 의료기관을 연결하는 새로운 디지털 헬스케어 사업 비전을 제시했다. 김완 어웰 대표는 “의료서비스의 미래는 환자가 병원을 방문한 이후의 진료에만 머무르지 않고, 일상 속 건강 상태를"
-    },
-    {
-      "id": "3f1de0ac65d5d0c1c1f88291",
-      "feedId": "ai-times-korea",
-      "source": "AI타임스",
-      "category": "AI",
-      "language": "ko",
-      "title": "술레이먼 \"MS가 오픈AI·앤트로픽에 2~3개월 뒤처지는 것은 의도적\"",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218211",
-      "publishedAt": "2026-12-08T08:40:56Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 0,
-      "summary": "무스타파 술레이먼 마이크로소프트(MS) AI CEO가 자체 모델의 성능이 오픈AI와 앤트로픽의 최첨단 모델보다 2~3개월 뒤처진 것은 의도적인 전략이라고 밝혔다. 기술적 한계가 아니라 비용 효율을 고려한 결정이라는 주장이다. 최근 일부 분야에서 자체 모델이 최고 성능을 기록하는 등 기술 경쟁력에 대한 자신감도 드러냈다.술레이먼 CEO는 7일(현지시간) 포춘이 주최한 \\'브레인스톰 AI\\' 컨퍼런스에서 \\\"우리는 의도적으로 최첨단 모델보다 2개월, 어쩌면 3개월 정도 뒤처져 있다\\\"라며 \\\"최첨단 수준을 유지하는 데 드는 비용이 매우 크기 때"
-    },
-    {
-      "id": "f9ddc7a0b2a74c9ebdc1d622",
-      "feedId": "inews24-it",
-      "source": "아이뉴스24 IT",
-      "category": "AI",
-      "language": "ko",
-      "title": "홍범식 LGU+ 대표 \"AI가 더 많이 알수록 리더는 더 귀 기울여야\"",
-      "url": "https://www.inews24.com/view/2035244",
-      "publishedAt": "2026-12-08T08:32:13Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 4,
       "summary": ""
     },
     {
-      "id": "f5defd7119e7e61258eee098",
-      "feedId": "ai-times-korea",
-      "source": "AI타임스",
-      "category": "AI",
+      "id": "9271612112b9b64a20afc261",
+      "feedId": "platum",
+      "source": "플래텀",
+      "category": "사업",
       "language": "ko",
-      "title": "AI 연구 자동화 아직 역부족...최고 모델도 전문가 기준 달성률 3.4%",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218212",
-      "publishedAt": "2026-12-08T08:22:32Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 1,
-      "summary": "AI가 스스로 새로운 AI 모델을 개발하고 성능을 개선하는 능력이 주목받고 있지만, 전문가 수준의 연구개발을 자동화하기에는 여전히 역부족이라는 연구 결과가 나왔다. 일부 AI 에이전트는 언어모델을 처음부터 개발하는 데 성공했지만, 실험 결과를 분석하고 새로운 연구 방법을 탐색하는 능력은 부족한 것으로 나타났다.메타와 UC버클리, 스탠퍼드대, 프린스턴대, 워싱턴대 공동 연구진은 6일(현지시간) AI 에이전트의 연구개발 자동화 능력을 평가하는 벤치마크 \\'미니 프론티어 랩(Mini-Frontier-Lab)\\'을 공개했다.연구진은 실제 AI"
+      "title": "유비파이, 카메라 4대로 주변 360도 거리 읽는 드론 자율비행 기술 ‘xEYE’ 공개",
+      "url": "https://platum.kr/archives/300509",
+      "publishedAt": "2026-12-08T09:08:44Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 2,
+      "summary": ""
     },
     {
-      "id": "603f186e3ad14425791e94c1",
-      "feedId": "ai-times-korea",
-      "source": "AI타임스",
-      "category": "AI",
+      "id": "3eac909f2c2df2233236cf55",
+      "feedId": "platum",
+      "source": "플래텀",
+      "category": "사업",
       "language": "ko",
-      "title": "수노, AI 음악에 '인간 창작' 배지 도입...수익화 제한 대응",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218227",
-      "publishedAt": "2026-12-08T08:04:08Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 2,
-      "summary": "AI 음악 생성 플랫폼 수노(Suno)가 인간의 창작 활동이 포함된 AI 음악에 \\'인간 창작\\' 배지를 도입한다. 유튜브 등 음악 스트리밍 플랫폼이 AI 생성 음원의 수익화를 제한하자, AI 사용 여부가 아닌 인간의 창작 기여도를 기준으로 수익을 배분해야 한다고 제안했다.마이키 슐먼 수노 공동 창업자 겸 CEO는 7일(현지시간) 공식 블로그를 통해 유튜브가 완전 AI 생성 음원을 수익 배분 대상에서 제외하기로 한 결정의 취지에 동의한다고 밝혔다. 그러나 \\\"음악의 수익화 여부는 어떤 도구를 사용했는지가 아니라 인간의 노력과 의도를 기준"
+      "title": "외국인 택시 호출에서 서울 비중 줄고 부산은 두 배 넘게 증가, 서울 안에서는 성수·광장시장으로",
+      "url": "https://platum.kr/archives/300503",
+      "publishedAt": "2026-12-08T08:04:56Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 3,
+      "summary": ""
     },
     {
       "id": "a0236fe77a3e3cab10884793",
@@ -1848,85 +2161,20 @@
       "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
       "publishedAt": "2026-12-08T08:00:00Z",
       "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 0,
+      "feedPosition": 1,
       "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
     },
     {
-      "id": "4712420e397b49dba325f071",
-      "feedId": "ai-times-korea",
-      "source": "AI타임스",
-      "category": "AI",
+      "id": "460b6e1815d217fba51fee7b",
+      "feedId": "platum",
+      "source": "플래텀",
+      "category": "사업",
       "language": "ko",
-      "title": "목포 마른김거래소에 15억7400만원 투입 추진…AI로 품질 판별하고 전자경매로 거래",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218207",
-      "publishedAt": "2026-12-08T07:58:31Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 3,
-      "summary": "목포시가 마른김거래소의 AI 품질등급 판별 및 전자경매시스템 구축에 15억7400만원을 투입할 계획이다. AI로 판별한 품질등급을 경매에 반영해 품질에 따른 가격 형성을 유도한다는 구상이다.목포시는 지난 7일 나라장터에 두 사업의 사전규격을 공개했다. 목포시 긴급입찰 사유서에 따르면 AI 판별시스템 2세트에 10억2400만원, 전자경매시스템에 5억5000만원을 책정했다. 납품기한은 계약 체결일로부터 각각 90일과 60일 이내다.해양수산부는 지난 6월 업체 간 비공식 거래 중심인 마른김 유통을 개선하기 위해 AI 등급제와 거래소 도입"
-    },
-    {
-      "id": "2a7bb3928ca798948c9eec73",
-      "feedId": "ai-times-korea",
-      "source": "AI타임스",
-      "category": "AI",
-      "language": "ko",
-      "title": "GIST·서울대, AI에 매회 베팅액 결정 맡기자…모의실험 파산율 5%서 85%로",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218200",
-      "publishedAt": "2026-12-08T07:58:03Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 4,
-      "summary": "광주과학기술원(GIST)과 서울대학교 공동 연구진이 AI 모델에 슬롯머신 게임의 베팅 금액을 매회 결정하도록 맡긴 결과 처음 한 차례만 금액을 정하게 했을 때 5%였던 파산율이 85%로 높아졌다. 베팅 상한액을 동일하게 설정했지만 손실 이후에도 AI가 베팅을 반복하면서 가상자금을 소진하는 비율이 증가했다.해당 연구는 6일부터 12일까지(현지시간) 호주 시드니에서 개최되는 국제 AI 학회 \\'신경정보처리시스템학회(NeurIPS) 2026\\'에 채택됐다. 주요 학술대회는 8일부터 10일까지 진행된다. 연구진은 지난해 9월 최초 공개한 논문"
-    },
-    {
-      "id": "ffc7b3a0482e5e22016fc946",
-      "feedId": "byline-network",
-      "source": "바이라인네트워크",
-      "category": "컴퓨터 사이언스",
-      "language": "ko",
-      "title": "배환국 소프트캠프 대표 “AI로 무장해 보안의 경계 넘겠다”",
-      "url": "https://byline.network/2026/12/8-560",
-      "publishedAt": "2026-12-08T07:58:02Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
+      "title": "탐즈, 신차 리스·장기렌트 견적 비교 플랫폼 ‘차똑’ 출시",
+      "url": "https://platum.kr/archives/300499",
+      "publishedAt": "2026-12-08T07:56:24Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
       "feedPosition": 5,
-      "summary": "“인공지능(AI) 시대에는 소프트웨어 기업 간 경계가 무너질 것이다. 개발에 드는 시간과 비용이 크게 줄면서 고객사도 필요한 소프트웨어를 직접 만드는 시대가 됐다. 보안기업도 이제 고객이 직접 만들지 못할 수준의 소프트웨어를 개발해야 한다.” 국내 1세대 정보보안 기업인 소프트캠프가 사업 영역을 넓힌다. AI를 중심으로 사내 개발 체계를 개편하고 기존 보안 기술을 고도화하는 동시에 AI 에이전트 보안 사업을 확대한다. 투자기업인 자유소프트의 웹 오피스 기술을 활용해 보안 이외의 소프트웨어 영역으로도 진출할 구상이다. 제품에 AI 기능을 추가하는 데 그치지 않고…"
-    },
-    {
-      "id": "a2277ec26219fc3a646b9a56",
-      "feedId": "ai-times-korea",
-      "source": "AI타임스",
-      "category": "AI",
-      "language": "ko",
-      "title": "오픈AI 매출 부진 여파...소프트뱅크 신용 위험 17년 만에 최고",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218226",
-      "publishedAt": "2026-12-08T07:53:27Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 5,
-      "summary": "오픈AI의 매출 성장세가 둔화하면서 최대 투자자 중 하나인 일본 소프트뱅크그룹의 재무 건전성에 대한 불안이 커지고 있다. AI 사업에 대규모 자금을 투입하기 위해 차입을 늘린 상황에서 투자금 회수가 늦어질 수 있다는 전망이 채권시장에도 영향을 미치고 있다.7일(현지시간) 블룸버그가 집계한 자료에 따르면, 소프트뱅크의 5년물 신용부도스와프(CDS) 프리미엄은 지난 5일 오전 6시30분(일본 현지시간) 기준 약 585bp(5.85%포인트)를 기록했다. 이는 2009년 8월 이후 가장 높은 수준이다. 지난달 25일 500bp를 넘어선 이"
-    },
-    {
-      "id": "20975db145ea35807ae576cf",
-      "feedId": "byline-network",
-      "source": "바이라인네트워크",
-      "category": "컴퓨터 사이언스",
-      "language": "ko",
-      "title": "포트나이트 리눅스 서비스 출시의 기술적 의미",
-      "url": "https://byline.network/2026/12/8-558",
-      "publishedAt": "2026-12-08T07:30:28Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 6,
-      "summary": "에픽게임즈가 포트나이트의 리눅스 베타 버전을 출시했다. 특히 리눅스 운영체제의 내장 보안 기능을 활용해 온라인 게임의 부정행위를 방지하는 기술을 구현했는데, 별도의 커널 드라이버 설치 없이 게임 프로세스를 보호하고 운영체제의 무결성을 검증한다는 점에서 의미있다. 서버에서 신뢰하기 어려웠던 리눅스 게임 클라이언트의 보안 문제를 하드웨어와 운영체제, 애플리케이션에 걸친 다층적 보안 체계로 해결하는 접근법이다."
-    },
-    {
-      "id": "ba75f712ffc35f09ba2eb7a6",
-      "feedId": "inews24-it",
-      "source": "아이뉴스24 IT",
-      "category": "AI",
-      "language": "ko",
-      "title": "엘리스, 온라인 평가 솔루션에 AI 커닝 탐지 기능 추가",
-      "url": "https://www.inews24.com/view/2035171",
-      "publishedAt": "2026-12-08T07:20:51Z",
-      "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 8,
       "summary": ""
     },
     {
@@ -1939,7 +2187,7 @@
       "url": "https://d2.naver.com/helloworld/3643442",
       "publishedAt": "2026-12-08T07:18:05Z",
       "collectedAt": "2026-12-08T02:13:45Z",
-      "feedPosition": 0,
+      "feedPosition": 2,
       "summary": "2025년부터는 '에이전트', 2026년 들어서는 '하네스(harness)'라는 말을 저와 동료들이 일상에서 아무렇지 않게 쓰고 있습니다. 그런데 대화를 이어 가다 보면 각자 머릿속에 그리는 그림이 다르다는 것을 여러 번 느꼈습니다. 누구는 루프를, 누구는 챗봇을, 누구는 자동화 파이프라인을 떠올렸습니다. 에이전트 아키텍처 스터디를 하면서 가장 자주 부딪힌 것도 결국 용어 문제였습니다. 이 용어들이 어딘가에 공통의 개념으로 정리되어 있는지 찾아봤지만, 제가 찾은 범위에서는 없었습니다. 같은 개념을 업체나 글마다 다르게 부르기도 했습니다. 그래서 정답을 제시하기보다…"
     },
     {
@@ -1952,7 +2200,7 @@
       "url": "https://openai.com/index/millennium-expands-openai-access",
       "publishedAt": "2026-12-08T05:00:00Z",
       "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 1,
+      "feedPosition": 2,
       "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
     },
     {
@@ -1965,7 +2213,7 @@
       "url": "https://www.quantumtimes.net/news/articleView.html?idxno=57382",
       "publishedAt": "2026-12-08T04:48:37Z",
       "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 0,
+      "feedPosition": 5,
       "summary": "클라우드플레어(Cloudflare)는 모든 제품과 내부 인프라의 양자내성암호(Post-Quantum Cryptography·PQC) 전환을 2027년 말까지 마칠 계획이라고 지난 3일(현지시간) 밝혔다. 당초 목표였던 2029년보다 2년 앞당긴 일정이다. 회사는 자체 위험 분석과 미국 국가안보국(NSA) 등 3개 기관의 공동성명을 결정 배경으로 들었다.발표 당시 클라우드플레어에 유입된 사람의 인터넷 트래픽 중 73%는 양자내성 방식으로 암호화돼 있었다. 이들 연결에서 통신 상대의 신원을 확인하는 데는 기존 암호 방식의 인증서가 쓰인"
     },
     {
@@ -1978,7 +2226,7 @@
       "url": "https://www.quantumtimes.net/news/articleView.html?idxno=57381",
       "publishedAt": "2026-12-08T04:39:35Z",
       "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 1,
+      "feedPosition": 6,
       "summary": "인스피언은 지난 4일 SAP용 데이터 암호화 솔루션에 양자내성암호(Post-Quantum Cryptography·PQC) 적용을 마쳤다고 밝혔다. 내년 1월부터 신규 고객에게 ‘비즈인사이더 이엔디비 V5.0(BizInsider EnDB V5.0)’을 공급하고, 기존 고객에게는 유상 업그레이드와 암호체계 전환을 지원할 계획이다.새 버전에는 미국 국립표준기술연구소(NIST)가 2024년 8월 발표한 양자내성암호 표준 중 ML-KEM과 ML-DSA를 적용했다. ML-KEM은 키 캡슐화에, ML-DSA는 전자서명에 쓰인다.솔루션은 기존에"
     },
     {
@@ -1991,7 +2239,7 @@
       "url": "https://www.quantumtimes.net/news/articleView.html?idxno=57380",
       "publishedAt": "2026-12-08T04:27:31Z",
       "collectedAt": "2026-12-08T18:41:30Z",
-      "feedPosition": 2,
+      "feedPosition": 7,
       "summary": "메쎄뮌헨(Messe München) 한국대표부는 내년 6월 22일부터 25일까지 독일 뮌헨 전시장에서 열리는 양자기술 전시회 ‘월드 오브 퀀텀 2027(World of Quantum 2027)’에 참가할 국내 기업을 모집한다고 밝혔다.스타트업 패키지는 2022년 이후 설립된 기업 가운데 직원이 50명 미만이고 연 매출이 1000만 유로 미만인 곳이 신청할 수 있다. 참가비는 3750유로로, 4㎡ 부스와 전시장 포럼에서 15분간 기술을 발표할 기회가 주어진다. 주최 측은 내년 2월 중순부터 부스를 배정할 예정이다. 참가·참관과 공동관"
     },
     {
@@ -2004,7 +2252,7 @@
       "url": "https://yozm.wishket.com/magazine/detail/4076",
       "publishedAt": "",
       "collectedAt": "2026-12-08T02:13:45Z",
-      "feedPosition": 0,
+      "feedPosition": 3,
       "summary": "“시스템은 도입했는데 현장은 엑셀로 돌아가요.” AX를 처음 맡은 담당자들이 자주 하는 고민입니다. 이런 고민을 AI로 바로 풀고 싶지만, ERP에 바로 붙인 AI는 ERP 안의 데이터만 보고 창고 사정은 모릅니다. 처음엔 쓸 만해도 회사가 커질수록 쓸모가 줄어드는 이유입니다. 위시켓 AIDP가 여러 기업의 AX를 함께하며 정리한 「AX 가이드북」을 바탕으로, AI보다 먼저 봐야 할 것과 가이드북에 담은 내용을 소개합니다."
     },
     {
@@ -2017,7 +2265,7 @@
       "url": "https://yozm.wishket.com/magazine/detail/4075",
       "publishedAt": "",
       "collectedAt": "2026-12-08T02:13:45Z",
-      "feedPosition": 1,
+      "feedPosition": 4,
       "summary": "휴대폰으로 상품을 장바구니에 담을 때, 그 상품이 어디서 출발하는지 생각해 본 적 있으신가요? 짧은 확인 과정 뒤에서는 물류센터와 매장의 재고, 프로모션 조건, 배송 방식이 동시에 맞물려 있어야 하죠. 올리브영이 연 첫 테크 컨퍼런스 'define:OMNI' 현장을 보니, 장바구니·카탈로그·물류 세 세션 모두 온·오프라인 데이터를 하나로 모으는 유니파이드 커머스(Unified Commerce)를 향하고 있었죠. 통합 장바구니 도입 이후 가장 낮았던 픽업 전환율이 200% 뛴 배경까지, 보이지 않는 연결의 구조를 짚어봤습니다."
     },
     {
@@ -2030,7 +2278,7 @@
       "url": "https://yozm.wishket.com/magazine/detail/4074",
       "publishedAt": "",
       "collectedAt": "2026-12-08T02:13:45Z",
-      "feedPosition": 2,
+      "feedPosition": 5,
       "summary": "AI 덕분에 독자들이 너무 부지런해지자, 도널드 커누스는 어떤 결정을 내렸을까요? 50년 넘게 오류 제보를 받아온 커누스가 AI로 쏟아지는 중복 제보 때문에 접수를 멈춘 이야기와 한 학술지의 주간 투고가 112편까지 늘어난 사연, 말로 설명하며 녹화하면 AI 에이전트도 함께 보는 화면 녹화기 Clipy, 그림을 이미지 모델 대신 코드로 그리게 하라는 사이먼 윌리슨의 제안까지. 이번 주 프로덕트 메이커가 눈여겨볼 세 가지를 정리했습니다."
     },
     {
@@ -2043,7 +2291,7 @@
       "url": "https://yozm.wishket.com/magazine/detail/4073",
       "publishedAt": "",
       "collectedAt": "2026-12-08T02:13:45Z",
-      "feedPosition": 3,
+      "feedPosition": 6,
       "summary": "코딩은 AI가 다 하는데, FDE 일도 곧 AI 에이전트가 대신하게 될까요? 칭화대·상하이교통대·스탠퍼드대 등의 연구진이 실제 기업 납품 프로젝트를 바탕으로 FDE의 일을 95개 과제로 만들어 최신 AI 모델에 맡겨 봤습니다. 2026년 10월 기준, 가장 잘한 모델도 15개밖에 풀지 못했습니다. AI가 막힌 곳은 코드가 아니라 고객이 말하지 않은 규칙을 찾고, 알아낸 것을 시스템에 옮기고, 누구에게 무엇을 물을지 정하는 일이었습니다. 이번 글에서는 AI에 맡길 일과 사람이 해야 할 일을 나누는 기준을 정리해 봤습니다."
     },
     {
@@ -2056,47 +2304,8 @@
       "url": "https://yozm.wishket.com/magazine/detail/4072",
       "publishedAt": "",
       "collectedAt": "2026-12-08T02:13:45Z",
-      "feedPosition": 4,
-      "summary": "앤트로픽·AWS·OpenAI가 고객 현장에서 AI를 실제로 돌아가게 만드는 FDE를 길러 내는 데 큰돈을 쓰고 있습니다. 그런데 교육 목차를 펼쳐 보면 분량 대부분이 도구 사용법이고, 앤트로픽은 FDE 전용 강의에 '기술적인 배포는 쉬운 쪽'이라고 적었습니다. 도구가 기본이라면, 그 위에 무엇을 더 가르칠까요? 세 과정을 나란히 놓으면 무엇을 만들지 고르고, 고객 데이터에 붙이고, 효과를 증명하고, 고객 조직에 넘겨주는 네 가지 일이 보입니다. FDE를 준비하는 사람이 혼자 해 볼 수 있는 방법과, 보안 심사가 앞에 놓이는 국내 FDE와의 차이도 정리했습니다."
-    },
-    {
-      "id": "891ac64b5b2d4d646768e0b9",
-      "feedId": "yozm-it",
-      "source": "요즘IT",
-      "category": "컴퓨터 사이언스",
-      "language": "ko",
-      "title": "세컨드브레인 5개월 운용기: 잘 쌓일수록 방향을 잃다",
-      "url": "https://yozm.wishket.com/magazine/detail/4070",
-      "publishedAt": "",
-      "collectedAt": "2026-12-08T02:13:45Z",
-      "feedPosition": 6,
-      "summary": "클로드 코드(Claude Code)로 굴리던 세컨드브레인의 기록을 한꺼번에 들여다보니, 한 달 동안 SNS에 올린 글은 43편인데 같은 기간 강의 판매는 제자리였습니다. 쌓는 시스템이 잘 돌아갈수록 일이 되고 있다는 착각에 빠지기 쉬웠고, 그동안 쌓은 것을 강의나 프로덕트로 만들어 내놓고 사 달라고 말하는 일은 계속 미뤄졌습니다. 글 70개 중 7개만 다음 단계로 이어졌던 지점부터, 할 일마다 결제까지 얼마나 가까운지로 순서를 다시 세운 방법까지 다섯 달의 기록을 따라 정리했습니다."
-    },
-    {
-      "id": "e6d3030bd6549706a32e6ee5",
-      "feedId": "yozm-it",
-      "source": "요즘IT",
-      "category": "AI",
-      "language": "ko",
-      "title": "1인 사업자 AI 구독 66달러를 36달러로 줄인 기준",
-      "url": "https://yozm.wishket.com/magazine/detail/4069",
-      "publishedAt": "",
-      "collectedAt": "2026-12-08T02:13:45Z",
       "feedPosition": 7,
-      "summary": "회사를 나왔는데, 직원은 기획자인 저 한 명입니다. 혼자 일해 보니 구독료도, 한도가 차서 대기하는 시간도, 도구를 잘못 골라 다시 손보는 시간도 전부 제 몫이었습니다. 그래서 안티그래비티, 커서, 클로드 코드, 피그마, ChatGPT 다섯 가지를 6개월간 써 보며 남은 기준 세 가지와, 네 개였던 구독을 두 개로 줄여 월 66달러에서 36달러로 낮춘 과정을 정리했습니다. 도구를 고르는 기준은 성능이 아니라 무엇을 맡길 것인가입니다."
-    },
-    {
-      "id": "82b3f939859e8a87d0f3bb55",
-      "feedId": "yozm-it",
-      "source": "요즘IT",
-      "category": "AI",
-      "language": "ko",
-      "title": "업무 2주를 15분 단위로 쟀더니 AI 지분은 3.4%였다",
-      "url": "https://yozm.wishket.com/magazine/detail/4068",
-      "publishedAt": "",
-      "collectedAt": "2026-12-08T02:13:45Z",
-      "feedPosition": 8,
-      "summary": "나는 공공 IT 분야에서 15년을 일했고, 코딩은 배운 적이 없다. 그런 내가 9일간 업무 시간을 15분 단위로 적으며 “AI가 가져간 시간은 60% 이상”이라 미리 써 두었는데, 2주 뒤 기록표의 AI 칸은 3.4%였다. 기록표를 다시 들여다보니 이 표로는 셀 수 없는 시간이 있었다. 1시간 걸리던 일을 넉 달 동안 만든 도구가 5분으로 줄여 놓으면, 그 일은 15분 기록표에서 거의 사라져 버리는 것이다. 기록표에 찍힌 숫자와, 도구가 이미 지워 버려 찍히지 않은 시간을 함께 짚어본다."
+      "summary": "앤트로픽·AWS·OpenAI가 고객 현장에서 AI를 실제로 돌아가게 만드는 FDE를 길러 내는 데 큰돈을 쓰고 있습니다. 그런데 교육 목차를 펼쳐 보면 분량 대부분이 도구 사용법이고, 앤트로픽은 FDE 전용 강의에 '기술적인 배포는 쉬운 쪽'이라고 적었습니다. 도구가 기본이라면, 그 위에 무엇을 더 가르칠까요? 세 과정을 나란히 놓으면 무엇을 만들지 고르고, 고객 데이터에 붙이고, 효과를 증명하고, 고객 조직에 넘겨주는 네 가지 일이 보입니다. FDE를 준비하는 사람이 혼자 해 볼 수 있는 방법과, 보안 심사가 앞에 놓이는 국내 FDE와의 차이도 정리했습니다."
     },
     {
       "id": "3ddd29ce5b7fffdaa93f61b2",
@@ -2108,7 +2317,7 @@
       "url": "https://uppity.co.kr/%f0%9f%92%b0%ec%a4%91%eb%8c%80%ed%95%9c-%ea%b2%b0%ed%95%a8-%eb%b0%9c%ea%b2%ac%eb%8f%bc-%eb%b3%b4%ea%b3%a0%ec%84%9c-%ec%a0%9c%ec%b6%9c-%eb%af%b8%eb%a3%ac-%ec%97%94%eb%b9%84%eb%94%94",
       "publishedAt": "2026-12-08T01:12:09Z",
       "collectedAt": "2026-12-08T02:13:45Z",
-      "feedPosition": 0,
+      "feedPosition": 1,
       "summary": ""
     },
     {
@@ -2134,47 +2343,8 @@
       "url": "https://www.quantumtimes.net/news/articleView.html?idxno=57379",
       "publishedAt": "2026-12-07T23:50:00Z",
       "collectedAt": "2026-12-08T02:13:45Z",
-      "feedPosition": 3,
-      "summary": "양자 알고리즘 전문 기업 페이즈크래프트(Phasecraft)가 영국 정부의 양자컴퓨팅 기술 개발 프로그램인 프로큐어(ProQure) 1단계 사업에 선정된 양자 하드웨어 기업 6곳과 알고리즘 개발 계약을 체결했다고 지난 7일(현지시간) 발표했다.계약 대상은 인플렉션(Infleqtion), 오르카 컴퓨팅(ORCA Computing), 오큐씨(OQC), 플랜큐씨(planqc), 퀀텀 모션(Quantum Motion), 리게티(Rigetti) 등으로, 페이즈크래프트는 각 기업이 추진하는 1단계 상업 프로젝트에서 양자 알고리즘 개발을 담당한"
-    },
-    {
-      "id": "2ab587c2edacd32c15845cc1",
-      "feedId": "quantumtimes",
-      "source": "양자신문",
-      "category": "양자컴퓨터",
-      "language": "ko",
-      "title": "오르카 컴퓨팅, 영국 정부와 1180만 파운드 규모 광자 양자컴퓨터 개발 계약 체결",
-      "url": "https://www.quantumtimes.net/news/articleView.html?idxno=57378",
-      "publishedAt": "2026-12-07T23:40:00Z",
-      "collectedAt": "2026-12-08T02:13:45Z",
-      "feedPosition": 4,
-      "summary": "상용 광자 양자컴퓨터 개발 기업인 오르카 컴퓨팅(ORCA Computing)이 영국 정부의 양자컴퓨팅 조달 프로그램인 프로큐어(ProQure)를 통해 1180만 파운드 규모의 양자컴퓨터 개발 계약을 체결했다고 지난 7일(현지시간) 발표했다.영국 혁신청(Innovate UK)이 주관하는 프로큐어는 자국 내 양자컴퓨팅 기술의 연구개발과 검증을 가속화하고 향후 시스템 구축 및 상용화를 지원하기 위해 마련된 정부 조달 프로그램이다.계약 자금은 새로운 유형의 비선형 범용 광자 양자컴퓨터인 오무라(Omura) 개발에 투입된다. 해당 시스템은"
-    },
-    {
-      "id": "990020c3dcd4d761f1c56456",
-      "feedId": "quantumtimes",
-      "source": "양자신문",
-      "category": "양자컴퓨터",
-      "language": "ko",
-      "title": "인플렉션, 1400만 파운드 규모 계약 수주…1,000큐비트 양자컴퓨터 개발",
-      "url": "https://www.quantumtimes.net/news/articleView.html?idxno=57375",
-      "publishedAt": "2026-12-07T23:10:00Z",
-      "collectedAt": "2026-12-08T02:13:45Z",
-      "feedPosition": 7,
-      "summary": "중립 원자 기반 양자컴퓨팅 전문 기업 인플렉션(Infleqtion)이 영국 혁신청(Innovate UK)으로부터 1400만 파운드(약 1820만 달러) 규모의 개발 계약을 수주했다고 지난 6일(현지시간) 발표했다. 뉴욕증권거래소(NYSE)에 상장된 인플렉션은 영국의 양자컴퓨팅 조달 프로그램인 프로큐어(ProQure)의 1단계 사업을 통해 차세대 양자컴퓨터 스케일(Sqale)을 개발한다.새롭게 개발되는 스케일은 1000개의 물리적 큐비트를 운용하며 기존보다 규모가 크고 복잡한 양자 연산을 수행하도록 설계된다. 서로 다른 두 종류의 원"
-    },
-    {
-      "id": "c9be3c124fbc26fbc899d93b",
-      "feedId": "quantumtimes",
-      "source": "양자신문",
-      "category": "양자컴퓨터",
-      "language": "ko",
-      "title": "루다 테크놀로지 자회사, 500만 달러 규모 광자 양자컴퓨팅 임대 계약 체결",
-      "url": "https://www.quantumtimes.net/news/articleView.html?idxno=57374",
-      "publishedAt": "2026-12-07T23:00:00Z",
-      "collectedAt": "2026-12-08T02:13:45Z",
       "feedPosition": 8,
-      "summary": "미국 뉴욕증권거래소 아메리칸 상장 기업인 루다 테크놀로지 그룹(Luda Technology Group Limited)이 자회사를 통해 상하이 푸리에 인텔리전스(Shanghai Fourier Intelligence)와 최소 500만 달러 규모의 광자 양자컴퓨팅 시스템 임대 계약을 체결했다고 지난 7일 발표했다.계약을 체결한 중국 사이언테크 루다 양자컴퓨팅 테크놀로지 선전(China Scientech Luda Quantum Computing Technology (Shenzhen) Company Limited)은 아시아 인공지능 데이터센"
+      "summary": "양자 알고리즘 전문 기업 페이즈크래프트(Phasecraft)가 영국 정부의 양자컴퓨팅 기술 개발 프로그램인 프로큐어(ProQure) 1단계 사업에 선정된 양자 하드웨어 기업 6곳과 알고리즘 개발 계약을 체결했다고 지난 7일(현지시간) 발표했다.계약 대상은 인플렉션(Infleqtion), 오르카 컴퓨팅(ORCA Computing), 오큐씨(OQC), 플랜큐씨(planqc), 퀀텀 모션(Quantum Motion), 리게티(Rigetti) 등으로, 페이즈크래프트는 각 기업이 추진하는 1단계 상업 프로젝트에서 양자 알고리즘 개발을 담당한"
     },
     {
       "id": "bc8728772cd1ecb8db0cf54d",
@@ -2203,19 +2373,6 @@
       "summary": "지난 6월 방탄소년단(BTS) 부산 공연을 계기로 불거진 숙박업소의 ‘일방적 예약 취소’ 논란에 정부가 칼을 빼 들었다. 공정거래위원회가 최근 계약금 환급과 숙박요금의 200% 추가 배상을 골자로 한 소비자분쟁해결기준 개정안을 내놓은 것이다. 하지만 개정안을 뜯어보면 빈틈이 보인다. 무슨 얘기일까.평소 10만원이던 객실 요금이 75만원으로 둔갑했다. 6월 방탄소년단(BTS) 월드투어 ‘아리랑 IN 부산’을 앞둔 부산 숙박시장에서 실제로 벌어진 일이다. 공정거래위원회와 한국소비자원이 부산 지역 숙박업소 135곳을 조사한 결과, 공연"
     },
     {
-      "id": "546b06e0a15ff23d537924f2",
-      "feedId": "platum",
-      "source": "플래텀",
-      "category": "사업",
-      "language": "ko",
-      "title": "수출 스타트업 5곳 중 1곳이 수출액의 90% 차지…첫 수출까지 2.8년, 100만 달러까지 3.9년",
-      "url": "https://platum.kr/archives/300427",
-      "publishedAt": "2026-12-07T13:31:19Z",
-      "collectedAt": "2026-12-08T02:13:45Z",
-      "feedPosition": 0,
-      "summary": ""
-    },
-    {
       "id": "2db875e3b90e70ef34bfa48c",
       "feedId": "lennys-newsletter",
       "source": "Lenny's Newsletter",
@@ -2227,19 +2384,6 @@
       "collectedAt": "2026-12-08T02:13:45Z",
       "feedPosition": 2,
       "summary": "Watch now (41 mins) | 🎙️ Hoopsalytics co-founders Bill Dettering and Mike Murphy show how their AI assistant coach turns box scores into game summaries, lineup recommendations, and shooting reports"
-    },
-    {
-      "id": "33131054823cab5dfaa6457b",
-      "feedId": "koreanbar-law",
-      "source": "법조신문",
-      "category": "법률",
-      "language": "ko",
-      "title": "[판결] “임대인이 자료 제공 거부해도 공인중개사는 선순위 보증금 설명해야”",
-      "url": "https://news.koreanbar.or.kr/news/articleView.html?idxno=36392",
-      "publishedAt": "2026-12-07T09:38:44Z",
-      "collectedAt": "2026-12-07T08:27:54Z",
-      "feedPosition": 4,
-      "summary": "다가구주택 임대차계약을 중개하는 공인중개사는 임대인이 기존 임차인들의 보증금 관련 자료 제공을 거부하더라도 주택 규모와 주변 시세 등을 토대로 선순위 임대차보증금 규모를 조사·확인해 임차인에게 설명할 의무가 있다는 대법원 판결이 나왔다.7일 법조계에 따르면 대법원 2부(주심 오경미 대법관)는 지난달 12일 임차인 A씨가 공인중개사 B씨와 한국공인중개사협회를 상대로 낸 손해배상 청구 소송 상고심(2026다205759)에서 원고 패소 판결한 원심을 파기하고 사건을 서울중앙지법으로 돌려보냈다.A씨는 2022년 4월 B씨가 중개한 서울 금"
     },
     {
       "id": "fd96b75a9f0a0967882cc5ab",
@@ -2268,19 +2412,6 @@
       "summary": ""
     },
     {
-      "id": "26d3ce72146b1496aab03095",
-      "feedId": "platum",
-      "source": "플래텀",
-      "category": "사업",
-      "language": "ko",
-      "title": "사이오닉에이아이 AI 모델 유통 플랫폼 ‘오픈게이트웨이’, 출시 첫 달 5조 토큰 처리…고객 80%는 해외",
-      "url": "https://platum.kr/archives/300413",
-      "publishedAt": "2026-12-07T07:57:59Z",
-      "collectedAt": "2026-12-08T02:13:45Z",
-      "feedPosition": 2,
-      "summary": ""
-    },
-    {
       "id": "b829f4acf41d7a916f1f19d6",
       "feedId": "hankyung-all",
       "source": "한국경제",
@@ -2291,45 +2422,6 @@
       "publishedAt": "2026-12-07T07:47:57Z",
       "collectedAt": "2026-12-07T08:27:54Z",
       "feedPosition": 10,
-      "summary": ""
-    },
-    {
-      "id": "dfee43a60596997ccc5810c6",
-      "feedId": "platum",
-      "source": "플래텀",
-      "category": "사업",
-      "language": "ko",
-      "title": "AI 브라우저 ‘어사이드’, 와이콤비네이터·베이스벤처스 등에서 80억원 시드 투자 유치",
-      "url": "https://platum.kr/archives/300408",
-      "publishedAt": "2026-12-07T07:46:00Z",
-      "collectedAt": "2026-12-08T02:13:45Z",
-      "feedPosition": 3,
-      "summary": ""
-    },
-    {
-      "id": "6d9772e81c4d37e4aa3826fc",
-      "feedId": "platum",
-      "source": "플래텀",
-      "category": "사업",
-      "language": "ko",
-      "title": "창업자 절반 “액셀러레이터 지원 중 고객 연결이 가장 부족”…같은 곳에서 후속 투자 받은 기업은 넷 중 하나",
-      "url": "https://platum.kr/archives/300403",
-      "publishedAt": "2026-12-07T07:38:40Z",
-      "collectedAt": "2026-12-08T02:13:45Z",
-      "feedPosition": 4,
-      "summary": ""
-    },
-    {
-      "id": "c9be2dfeeca329d57781b71b",
-      "feedId": "platum",
-      "source": "플래텀",
-      "category": "사업",
-      "language": "ko",
-      "title": "로봇·공간컴퓨팅 스타트업 12곳 대구서 2차 투자설명회, 1차 때 받은 투자자 지적 반영해 사업모델 보완",
-      "url": "https://platum.kr/archives/300394",
-      "publishedAt": "2026-12-07T06:50:16Z",
-      "collectedAt": "2026-12-08T02:13:45Z",
-      "feedPosition": 5,
       "summary": ""
     },
     {
@@ -2344,19 +2436,6 @@
       "collectedAt": "2026-12-07T08:27:54Z",
       "feedPosition": 2,
       "summary": ""
-    },
-    {
-      "id": "f7780c539d54cccdf85a3a2a",
-      "feedId": "quantumtimes",
-      "source": "양자신문",
-      "category": "양자컴퓨터",
-      "language": "ko",
-      "title": "영국 정부, 퀀티넘 선정…오류 허용형 양자컴퓨터 개발 플랫폼 구축",
-      "url": "https://www.quantumtimes.net/news/articleView.html?idxno=57373",
-      "publishedAt": "2026-12-06T23:50:00Z",
-      "collectedAt": "2026-12-07T08:27:54Z",
-      "feedPosition": 9,
-      "summary": "풀스택 양자컴퓨팅 전문 기업인 퀀티넘(Quantinuum)이 영국 정부로부터 양자컴퓨팅 개발 플랫폼 구축 계약을 수주했다고 지난 6일(현지시간) 발표했다. 이번 사업은 영국 내 대규모 오류 허용형 양자컴퓨터 구축을 위한 첫 단계로, 영국 정부의 최대 20억 파운드 규모 양자 기술 지원 정책의 일환이다.개발 플랫폼은 퀀티넘의 상용 양자컴퓨터에 적용된 이온 트랩 아키텍처를 기반으로 구축된다. 퀀티넘이 세계에서 가장 높은 정확도를 갖춘 양자컴퓨터라고 소개한 헬리오스(Helios)를 비롯해 기존 상용 시스템에 적용된 기술이 활용된다.테스트"
     },
     {
       "id": "874265068b8c943f3797b18c",
@@ -2446,7 +2525,7 @@
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "publishedAt": "2026-12-05T09:00:00Z",
       "collectedAt": "2026-12-05T20:38:37Z",
-      "feedPosition": 2,
+      "feedPosition": 3,
       "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
     },
     {
@@ -2463,19 +2542,6 @@
       "summary": ""
     },
     {
-      "id": "eb5e5fac7fd65555e197abb2",
-      "feedId": "koreanbar-law",
-      "source": "법조신문",
-      "category": "법률",
-      "language": "ko",
-      "title": "제주변회, 우수법관에 박정길·이인경·강미혜 판사 선정",
-      "url": "https://news.koreanbar.or.kr/news/articleView.html?idxno=36391",
-      "publishedAt": "2026-12-04T16:21:53Z",
-      "collectedAt": "2026-12-04T07:59:51Z",
-      "feedPosition": 6,
-      "summary": "제주지방변호사회가 2026년도 법관평가에서 박정길·이인경 부장판사와 강미혜 판사를 우수법관으로 선정했다. 평가서가 15건 이상 접수된 법관 27명의 평균 점수는 100점 만점에 80.2점이었다.제주지방변호사회(회장 고영권)는 4일 제주지법과 광주고법 제주재판부 소속 법관을 대상으로 실시한 법관평가 결과를 발표했다. 박 부장판사는 제주지법 제1형사부, 이 부장판사는 민사4단독, 강 판사는 형사2단독을 맡고 있다.우수법관으로 선정된 3명은 소송지휘권과 석명권을 적절히 행사하고 재판 기일을 신속히 지정하는 등 재판을 원활하게 진행했다는"
-    },
-    {
       "id": "9968c524a1d59e97786f8a8c",
       "feedId": "openai-news",
       "source": "OpenAI News",
@@ -2485,21 +2551,21 @@
       "url": "https://openai.com/index/expanding-ai-access-california-government",
       "publishedAt": "2026-12-04T16:00:00Z",
       "collectedAt": "2026-12-04T20:57:00Z",
-      "feedPosition": 3,
+      "feedPosition": 4,
       "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
     },
     {
-      "id": "b99848030f594c18ae16e235",
-      "feedId": "koreanbar-law",
-      "source": "법조신문",
+      "id": "c4695e6fcabbbe256e41fb4b",
+      "feedId": "thescoop-series",
+      "source": "더스쿠프 視리즈",
       "category": "법률",
       "language": "ko",
-      "title": "전북변회, 연말 이웃돕기 성금 4000만 원 전달",
-      "url": "https://news.koreanbar.or.kr/news/articleView.html?idxno=36390",
-      "publishedAt": "2026-12-04T15:33:21Z",
-      "collectedAt": "2026-12-04T07:59:51Z",
-      "feedPosition": 7,
-      "summary": "전북지방변호사회(회장 김학수)가 연말을 맞아 어려운 이웃을 위한 성금 4000만 원을 전북사회복지공동모금회에 전달했다고 4일 밝혔다. 성금은 도내 소규모 사회복지기관의 복지사업과 저소득 가정의 생활 안정을 지원하는 데 쓰일 예정이다.전북변회는 한 해를 마무리하며 지역사회에 감사의 뜻을 전하고, 도움이 필요한 이웃을 지원하고자 이번 성금을 마련했다. 전북변회는 2005년부터 지역 내 저소득 가정과 복지 사각지대에 놓인 이웃을 지원해 왔다. 특히 상대적으로 지원이 부족한 소규모 사회복지기관을 중심으로 후원 활동을 이어왔다.김학수 회장은"
+      "title": "미국은 종이시험지를 없앴다 [AI 커닝과의 전쟁①]",
+      "url": "https://www.thescoop.co.kr/news/articleView.html?idxno=312513",
+      "publishedAt": "2026-12-04T12:56:41Z",
+      "collectedAt": "2026-12-09T11:37:21Z",
+      "feedPosition": 0,
+      "summary": "# 인공지능(AI)이 시험의 권위를 떨어뜨리고 있다. AI 커닝으로 아무런 노력 없이 고득점을 받는 사태가 공론화하면서다. 우리나라만의 문제는 아니다. 세계 대부분의 국가가 공히 겪고 있는 일이다. 공정성 상실의 시대, 우린 어떻게 대응해야 할까. # 더스쿠프가 종이시험지를 없앤 미국의 사례와 함께 우리나라가 도입을 검토할 만한 대안을 취재했다. 장규석 더스쿠프 워싱턴 특파원이 취재하고, 노윤호 법률사무소 사월 변호사가 제언했다. 무선신호 탐지기를 동원하고 부정행위 제보에 억대 포상금까지 내걸었다. 국가자격시험에선 수험생에게 일회용"
     },
     {
       "id": "4b91c78fb1e9b854efde5bd8",
@@ -2524,7 +2590,7 @@
       "url": "https://d2.naver.com/helloworld/9583491",
       "publishedAt": "2026-12-04T05:25:14Z",
       "collectedAt": "2026-12-04T07:59:51Z",
-      "feedPosition": 1,
+      "feedPosition": 3,
       "summary": "AI 모델을 학습하거나 서빙할 때는 가중치와 학습 데이터를 공유 파일 시스템 하나에 올려 두고, 여러 GPU 노드가 같은 데이터를 동시에 읽는 구성이 일반적입니다. JuiceFS처럼 오브젝트 스토리지를 백엔드로 쓰는 파일 시스템은 이런 구성에 잘 맞습니다. 데이터는 오브젝트 스토리지에 한 벌만 있고, 각 노드가 그것을 마운트해서 함께 읽습니다. 네이버에서 JuiceFS를 도입한 과정은 AI 플랫폼을 위한 스토리지 JuiceFS 도입기 , Hadoop 생태계와의 연동은 JuiceFS: 오브젝트 스토리지를 활용하는 HDFS 호환 분산 파일 시스템 에서 다뤘습니다. 이…"
     },
     {
@@ -2537,7 +2603,7 @@
       "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
       "publishedAt": "2026-12-04T00:00:00Z",
       "collectedAt": "2026-12-05T07:58:09Z",
-      "feedPosition": 4,
+      "feedPosition": 5,
       "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
     },
     {
@@ -2576,7 +2642,7 @@
       "url": "https://openai.com/business/customer-stories/intuit",
       "publishedAt": "2026-12-03T14:00:00Z",
       "collectedAt": "2026-12-04T07:59:51Z",
-      "feedPosition": 6,
+      "feedPosition": 7,
       "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
     },
     {
@@ -2589,7 +2655,7 @@
       "url": "https://openai.com/index/how-we-measure-alignment",
       "publishedAt": "2026-12-03T12:00:00Z",
       "collectedAt": "2026-12-04T07:59:51Z",
-      "feedPosition": 5,
+      "feedPosition": 6,
       "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
     },
     {
@@ -2606,19 +2672,6 @@
       "summary": "생성형 인공지능(AI)이 우리 삶에 큰 변화를 일으키고 있다. 텍스트만 입력하면 생각지 못했던 아이디어들이 술술 나온다. 지방자치단체의 예산 편성과 집행·결산 과정에 지역 주민들이 참여할 수 있는 길을 열어놓은 ‘주민참여예산 제도’에서도 생성형 AI는 폭넓게 활용되고 있다. 하지만 부작용도 만만찮다. 주민참여예산인지 AI참여예산인지 헛갈릴 정도다. 생성형 AI의 활용 범위나 절차를 정하는 기준점이 필요해 보인다. 주민참여예산 제도는 지방자치단체가 독점하던 예산 편성·집행·평가 과정에 주민이 직접 참여해서 지역에 필요한 사업을 제안하"
     },
     {
-      "id": "8f3c0f78bf14102675bd178f",
-      "feedId": "openai-news",
-      "source": "OpenAI News",
-      "category": "AI",
-      "language": "en",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "publishedAt": "2026-12-03T08:00:00Z",
-      "collectedAt": "2026-12-04T07:59:51Z",
-      "feedPosition": 7,
-      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
-    },
-    {
       "id": "2259927b62ea55369633a93d",
       "feedId": "uppity-moneyletter",
       "source": "어피티 머니레터",
@@ -2628,7 +2681,7 @@
       "url": "https://uppity.co.kr/%f0%9f%92%b0%ed%83%9c%ed%8f%89%ec%96%91-%ec%88%98%ec%98%a8%ec%9d%b4-%ec%98%a4%eb%a5%b4%eb%a9%b4-%ec%bb%a4%ed%94%bc%ea%b0%92%ec%9d%b4-%ec%98%a4%eb%a5%b8%eb%8b%a4",
       "publishedAt": "2026-12-03T00:05:35Z",
       "collectedAt": "2026-12-03T07:41:27Z",
-      "feedPosition": 1,
+      "feedPosition": 2,
       "summary": ""
     },
     {
@@ -2693,7 +2746,7 @@
       "url": "https://d2.naver.com/news/4996935",
       "publishedAt": "2026-12-02T05:47:55Z",
       "collectedAt": "2026-12-03T07:41:27Z",
-      "feedPosition": 2,
+      "feedPosition": 4,
       "summary": "26년 12월 소식에서는 다음과 같은 유용한 정보들을 만나보실 수 있습니다. 주요소식 ​ critical-script, 배달의민족 웹뷰 로딩 성능을 30% 개선한 인라인 스크립트 로딩 전략 이야기 서버 렌더링 없이 정적 파일로 배포하는 React 웹뷰는 번들을 받아 실행하고 렌더링한 뒤에야 API를 요청하므로, LCP가 모든 단계의 시간을 합친 만큼 길어진다. 저자는 HTML에 넣은 인라인 스크립트로 번들보다 먼저 API를 요청하고 메인 앱이 그 응답을 쓰게 해, 측정한 두 페이지의 LCP를 25.2~36.0% 줄였다. 이 방식을 담은 Vite 플러그인…"
     },
     {
@@ -2719,7 +2772,7 @@
       "url": "https://uppity.co.kr/%f0%9f%92%b8%ec%84%b1%ec%9e%a5%eb%a5%a0-4-1-%ec%99%9c-%eb%82%b4-%ec%a7%80%ea%b0%91%ec%9d%80-%ea%b7%b8%eb%8c%80%eb%a1%9c%ec%9d%bc%ea%b9%8c%ec%9a%94",
       "publishedAt": "2026-12-01T23:42:58Z",
       "collectedAt": "2026-12-02T02:53:47Z",
-      "feedPosition": 2,
+      "feedPosition": 3,
       "summary": ""
     },
     {
@@ -2784,7 +2837,7 @@
       "url": "https://uppity.co.kr/%f0%9f%92%b0%ec%bd%94%ec%8a%a4%ed%94%bc%ea%b0%80-%ec%96%bc%eb%a7%88%eb%82%98-%eb%96%a8%ec%96%b4%ec%a7%80%eb%a9%b4-%ec%a6%9d%ec%95%88%ed%8e%80%eb%93%9c%ea%b0%80-%eb%b0%9c%eb%8f%99%eb%90%98%eb%82%98",
       "publishedAt": "2026-12-01T00:54:49Z",
       "collectedAt": "2026-12-01T02:26:35Z",
-      "feedPosition": 3,
+      "feedPosition": 4,
       "summary": ""
     },
     {
@@ -2797,7 +2850,7 @@
       "url": "https://www.thescoop.co.kr/news/articleView.html?idxno=312471",
       "publishedAt": "2026-11-30T17:00:43Z",
       "collectedAt": "2026-12-02T02:53:47Z",
-      "feedPosition": 0,
+      "feedPosition": 1,
       "summary": "# 폐공장, 폐시설 등 버려진 산업시설은 어떻게 살려야 할까요? 으레 근사한 카페 혹은 전시관을 떠올릴지 모릅니다만, 정작 그 지역에 사는 주민들이 원하는 건 찜질방이나 목욕탕일 수도 있습니다. 우리가 지금껏 추구해온 ‘문화재생’의 방향은 옳았을까요? # 더스쿠프가 전문가들과 함께 문화재생 사업이 지역민의 삶을 관통하기 위해 필요한 조건을 찾아봤습니다. ‘폐공간과 산업유산: 기억의 재생학’ 마지막 편입니다.☞ 폐공간과 산업유산: 기억의 재생학1편_기억은 유산이 되고, 유산은 경제가 된다2편_예쁘기만 한 건물에 ‘기억’이 있겠는가3편"
     },
     {
@@ -2823,7 +2876,7 @@
       "url": "https://www.thescoop.co.kr/news/articleView.html?idxno=312470",
       "publishedAt": "2026-11-30T14:36:44Z",
       "collectedAt": "2026-12-02T02:53:47Z",
-      "feedPosition": 1,
+      "feedPosition": 2,
       "summary": "# 지난 10여년간 정부와 지자체가 추진해온 문화재생 사업은 우리에게 많은 가능성을 보여줬습니다. 폐공장, 낡은 창고, 폐광산 등 쓸모를 잃은 공간 중 상당수가 공공公共의 지원을 발판으로 지역을 대표하는 ‘문화자산’으로 거듭났으니까요.# 하지만 그 과정에서 미처 생각하지 못했던 문제와 의문도 드러났습니다. 국민 혈세를 들여 조성한 문화재생 시설의 지속가능성을 담보할 수 있을지, 과연 지역의 삶과 얼마나 맞닿아 있는지 등이었죠. 지역마다 처한 상황이 다른 데다, 그 속에 다양한 이해관계가 얽혀 있다는 점을 감안하면 쉽게 답을 찾을 수"
     },
     {
@@ -2849,7 +2902,7 @@
       "url": "https://uppity.co.kr/%f0%9f%92%b0100%eb%b2%88-%eb%84%98%ea%b8%b4-%ec%82%ac%ec%9d%b4%eb%93%9c%ec%b9%b4-12%ec%9b%94%ec%97%94-%ec%9e%a0%ec%9e%a0%ed%95%a0%ea%b9%8c",
       "publishedAt": "2026-11-30T01:48:43Z",
       "collectedAt": "2026-11-30T08:36:50Z",
-      "feedPosition": 4,
+      "feedPosition": 5,
       "summary": ""
     },
     {
@@ -2862,21 +2915,8 @@
       "url": "https://www.thescoop.co.kr/news/articleView.html?idxno=312445",
       "publishedAt": "2026-11-27T13:49:48Z",
       "collectedAt": "2026-11-30T08:36:50Z",
-      "feedPosition": 2,
+      "feedPosition": 3,
       "summary": "# 폐산업시설에 새 생명을 불어넣는 문화재생 사업이 전국 곳곳에서 펼쳐지고 있습니다. 한데, 이들 사업이 비단 ‘관광객’에만 초점을 맞추면 안 됩니다. 이른바 산업유산에 배어 있는 기억을 재생하고 유지하는 건 ‘지역 주민’의 몫이기 때문입니다. # 그렇다면 우린 폐시설을 산업유산으로 만드는 과정에서 주민의 삶을 얼마나 반영하고 있을까요? 더스쿠프가 문화재생 사업을 뒷받침하는 조례를 통해 이 이야기를 해봤습니다. 공익콘텐츠 ‘폐공간과 산업유산: 기억의 재생학’ 8편입니다.☞ 폐공간과 산업유산: 기억의 재생학1편_기억은 유산이 되고,"
-    },
-    {
-      "id": "33e45ab58c30d701ddd5c73a",
-      "feedId": "uppity-moneyletter",
-      "source": "어피티 머니레터",
-      "category": "사업",
-      "language": "ko",
-      "title": "💰강남은 내리고 노원은 오르는 이유",
-      "url": "https://uppity.co.kr/%f0%9f%92%b0%ea%b0%95%eb%82%a8%ec%9d%80-%eb%82%b4%eb%a6%ac%ea%b3%a0-%eb%85%b8%ec%9b%90%ec%9d%80-%ec%98%a4%eb%a5%b4%eb%8a%94-%ec%9d%b4%ec%9c%a0",
-      "publishedAt": "2026-11-27T00:39:06Z",
-      "collectedAt": "2026-11-27T08:44:24Z",
-      "feedPosition": 5,
-      "summary": ""
     },
     {
       "id": "2faacbd6ec802f36267b7a29",
@@ -2888,7 +2928,7 @@
       "url": "https://d2.naver.com/helloworld/2957037",
       "publishedAt": "2026-11-26T06:05:55Z",
       "collectedAt": "2026-11-24T10:01:08Z",
-      "feedPosition": 16,
+      "feedPosition": 18,
       "summary": "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ ​ 발표 내용 가로로 넘기는 목록을 만들 때 대부분 LazyRow부터 떠올립니다. 하지만 카드가 비스듬히 겹겹이 쌓이고, 넘길 때마다 간격과 기울기가 바뀌는 3D 카드 덱은 LazyRow로 만들 수 없었습니다. 이 발표에서는 ThingsBook 서비스 내의 카드 덱 UI를 LazyRow 없이 Jetpack Compose로 직접 만들면서 겪은 세 가지 이슈와 해결 과정을 공유합니다. ​ 매 프레임 바뀌는 값을 리컴포지션 없이 화면에 반영하는 방법…"
     },
     {
@@ -2927,7 +2967,7 @@
       "url": "https://d2.naver.com/helloworld/5073599",
       "publishedAt": "2026-11-25T07:01:41Z",
       "collectedAt": "2026-11-25T08:45:12Z",
-      "feedPosition": 4,
+      "feedPosition": 6,
       "summary": "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ 발표 내용 운영 문의가 들어오면 운영자는 로그와 메트릭, 과거 사례를 직접 살펴보고 답변해야 합니다. 업무 시간 밖에 들어온 문의는 첫 답변을 받기까지 약 13시간이 걸리기도 했습니다. 이 발표에서는 OpenSearch 운영 문의에 운영자보다 먼저 답변하는 AI 에이전트, care-ai를 만들면서 겪은 시행착오를 소개합니다. 그 과정에서 얻은 설계 원칙과 개선 효과를 실제 사례와 수치로 공유합니다. ​ < 참고> 운영자의 시간을 아끼는 AI…"
     },
     {
@@ -2940,34 +2980,8 @@
       "url": "https://d2.naver.com/helloworld/6934862",
       "publishedAt": "2026-11-25T06:35:15Z",
       "collectedAt": "2026-11-25T08:45:12Z",
-      "feedPosition": 5,
-      "summary": "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ ​ 발표 내용 운영 문의에 명확한 답변을 남겨도 이슈가 닫히면 묻히기 쉽습니다. 같은 원인으로 문의가 다시 들어오면 운영자는 처음부터 다시 조사해야 했습니다. 이 발표에서는 n3r 운영 이슈에서 LLM으로 RCA(근본 원인 분석)와 Q&A를 추출해 Neo4j 지식 그래프에 쌓고, Care AI 에이전트가 이를 찾아 답변에 활용하도록 만든 과정을 소개합니다. \"OpenSearch 업그레이드가 멈췄어요\"라는 실제 문의를 따라가며, 대화를 그래프로…"
-    },
-    {
-      "id": "c16efe79e03d9fd84c3be6b4",
-      "feedId": "naver-d2",
-      "source": "NAVER D2",
-      "category": "컴퓨터 사이언스",
-      "language": "ko",
-      "title": "AI가 만든 결과를 그대로 믿고 계신가요?",
-      "url": "https://d2.naver.com/helloworld/5512498",
-      "publishedAt": "2026-11-25T05:19:42Z",
-      "collectedAt": "2026-11-25T08:45:12Z",
-      "feedPosition": 6,
-      "summary": "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ ​ 발표 내용 테스트는 전부 통과했는데 실제로는 결함이 남아 있던 경험에서 출발해, AI의 자기 보고를 기계가 반증하게 만든 세 가지 방법(돌연변이 테스팅, 훅, 에이전트 팀)을 공유합니다. ​ 발표 대상 AI가 만든 코드와 테스트를 검증하는 방법에 관심 있는 분 여러 AI 에이전트를 활용한 개발·리뷰에 관심 있는 분 ​ 목차 AI가 만든 결과를 어떻게 확인하는가 구현이 아니라 검증이 병목이 된 이유 확인이 막히는 세 곳 1층 테스트의 문제:…"
-    },
-    {
-      "id": "41750c4567abfa3eaebca991",
-      "feedId": "naver-d2",
-      "source": "NAVER D2",
-      "category": "컴퓨터 사이언스",
-      "language": "ko",
-      "title": "OmniEvaluator: AI 모델과 에이전트를 위한 통합 평가 프레임워크",
-      "url": "https://d2.naver.com/helloworld/4331341",
-      "publishedAt": "2026-11-25T04:38:18Z",
-      "collectedAt": "2026-11-25T08:45:12Z",
       "feedPosition": 7,
-      "summary": "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ 발표 내용 AI 서비스를 만들 때 \"이 모델, 우리 서비스에 써도 될까?\"라는 질문은 도입 전(후보 모델·API·툴 조합 비교)과 도입 후(의도대로 서빙되는지, 패치·버전별 차이) 반복해서 돌아옵니다. 그런데 이 질문에 답하는 비용은 큽니다. 모달리티마다 평가 툴킷이 다르고, 같은 벤치마크라도 프롬프트·파서·메트릭 구현에 따라 점수가 수십 점씩 갈라지며, 결과는 사람 손으로 모아야 합니다. ​ OmniEvaluator는 이 문제를 구조적으로 푸는…"
+      "summary": "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ ​ 발표 내용 운영 문의에 명확한 답변을 남겨도 이슈가 닫히면 묻히기 쉽습니다. 같은 원인으로 문의가 다시 들어오면 운영자는 처음부터 다시 조사해야 했습니다. 이 발표에서는 n3r 운영 이슈에서 LLM으로 RCA(근본 원인 분석)와 Q&A를 추출해 Neo4j 지식 그래프에 쌓고, Care AI 에이전트가 이를 찾아 답변에 활용하도록 만든 과정을 소개합니다. \"OpenSearch 업그레이드가 멈췄어요\"라는 실제 문의를 따라가며, 대화를 그래프로…"
     },
     {
       "id": "1d43bd41b17d2ffb220a8a4b",
@@ -2981,19 +2995,6 @@
       "collectedAt": "2026-11-24T22:32:36Z",
       "feedPosition": 5,
       "summary": "How is AI changing the way we build software? Excerpts from three category winners of our recent essay contest, with links to 40 more by software engineers and experts"
-    },
-    {
-      "id": "a0c2a94517ab818580d7186b",
-      "feedId": "thescoop-series",
-      "source": "더스쿠프 視리즈",
-      "category": "사업",
-      "language": "ko",
-      "title": "수탈의 역사가 문화를 만났을 때… 아픈 공간도 ‘자산’이다 [기억의 재생학⑦]",
-      "url": "https://www.thescoop.co.kr/news/articleView.html?idxno=312414",
-      "publishedAt": "2026-11-24T11:48:47Z",
-      "collectedAt": "2026-11-25T08:45:12Z",
-      "feedPosition": 3,
-      "summary": "# 아무도 찾지 않던 철공소 골목에 전시와 축제가 열리고, 낡은 양곡창고에 관광객들이 찾아옵니다. 예술가들이 활동하면서 잊혔던 공간이 ‘새로운 쓰임새’를 찾은 사례들입니다. # 그렇다면 그 변화의 열매는 문화를 만들어낸 예술가들에게 잘 돌아가고 있을까요? 더스쿠프가 ‘새 문화’로 탄생한 문화재생 공간이 지속가능한 자산으로 남으려면 무엇이 필요한지 살펴봤습니다. 공익콘텐츠 ‘폐공간과 산업유산: 기억의 재생학’ 7편입니다.☞ 폐공간과 산업유산: 기억의 재생학1편_기억은 유산이 되고, 유산은 경제가 된다2편_예쁘기만 한 건물에 ‘기억’이"
     },
     {
       "id": "bbcf1724fdaecee1bbe5e4db",
