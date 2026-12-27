@@ -5,7 +5,6 @@ const sessionCookie = 'vd_admin_session';
 const stateCookie = 'vd_oauth_state';
 const returnCookie = 'vd_oauth_return';
 const sessionMaxAge = 60 * 60 * 24 * 7;
-let cachedPostSlugs = null;
 
 function jsonResponse(data, status = 200, extraHeaders = {}) {
   const headers = new Headers({
@@ -255,7 +254,7 @@ function parseDeleteSlug(pathname) {
 }
 
 function parsePostPageSlug(pathname) {
-  const match = pathname.match(/^\/posts\/([^/]+)\/(?:index\.html)?$/);
+  const match = pathname.match(/^\/(?:posts|md)\/([^/]+)\/(?:index\.html)?$/);
   if (!match) return '';
   try {
     return decodeURIComponent(match[1]);
@@ -265,27 +264,24 @@ function parsePostPageSlug(pathname) {
 }
 
 async function getPostSlugs(request, env) {
-  if (cachedPostSlugs) return cachedPostSlugs;
   const postsUrl = new URL('/posts.json', request.url);
-  const response = await env.ASSETS.fetch(new Request(postsUrl.toString()));
-  if (!response.ok) {
-    cachedPostSlugs = new Set();
-    return cachedPostSlugs;
-  }
+  const response = await env.ASSETS.fetch(new Request(postsUrl.toString(), {
+    headers: { 'cache-control': 'no-cache' }
+  }));
+  if (!response.ok) return null;
   try {
     const posts = await response.json();
-    cachedPostSlugs = new Set(posts.map((post) => post.slug).filter(Boolean));
+    return new Set(posts.map((post) => post.slug).filter(Boolean));
   } catch (error) {
-    cachedPostSlugs = new Set();
+    return null;
   }
-  return cachedPostSlugs;
 }
 
 async function guardPostPage(request, env, pathname) {
   const slug = parsePostPageSlug(pathname);
   if (!slug) return null;
   const slugs = await getPostSlugs(request, env);
-  if (slugs.has(slug)) return null;
+  if (!slugs || slugs.has(slug)) return null;
   return new Response('Not found', {
     status: 404,
     headers: {

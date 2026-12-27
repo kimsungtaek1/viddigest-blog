@@ -15,8 +15,12 @@ const publicDir = path.join(root, 'public');
 const postsJsonPath = path.join(publicDir, 'posts.json');
 const indexPath = path.join(publicDir, 'index.html');
 const sitemapPath = path.join(publicDir, 'sitemap.xml');
+const mdIndexPath = path.join(publicDir, 'md', 'index.html');
 const postDir = path.join(publicDir, 'posts', slug);
+const mdDir = path.join(publicDir, 'md', slug);
+const mdSourcePath = path.join(publicDir, 'md', 'posts', `${slug}.md`);
 const postHref = `${siteBase}/posts/${slug}/`;
+const mdHref = `${siteBase}/md/${slug}/`;
 
 function escapeRegExp(value) {
   return String(value).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -50,11 +54,20 @@ function removeAnchorByClass(html, href, className) {
   return html.replace(pattern, '');
 }
 
-function removeDeletedPostLinks(html, href) {
+function removeResourceCardByHref(html, href) {
+  const encodedHref = encodeURI(href);
+  return html.replace(/<article\s+class="resource-card"[^>]*>[\s\S]*?<\/article>/g, (card) => (
+    card.includes(`href="${href}"`) || card.includes(`href="${encodedHref}"`) ? '' : card
+  ));
+}
+
+function removeDeletedPostLinks(html, hrefs) {
   let next = html;
-  next = removeAnchorByClass(next, href, 'series-link');
-  next = removeAnchorByClass(next, href, 'series-link current');
-  next = removeAnchorByClass(next, href, 'adjacent-card');
+  for (const href of hrefs) {
+    next = removeAnchorByClass(next, href, 'series-link');
+    next = removeAnchorByClass(next, href, 'series-link current');
+    next = removeAnchorByClass(next, href, 'adjacent-card');
+  }
   return next;
 }
 
@@ -98,11 +111,25 @@ function escapeHtml(value) {
 }
 
 async function listPostHtmlFiles() {
-  const postsRoot = path.join(publicDir, 'posts');
-  const entries = await fs.readdir(postsRoot, { withFileTypes: true });
-  return entries
-    .filter((entry) => entry.isDirectory())
-    .map((entry) => path.join(postsRoot, entry.name, 'index.html'));
+  const roots = [
+    { dir: path.join(publicDir, 'posts'), skip: '' },
+    { dir: path.join(publicDir, 'md'), skip: 'posts' }
+  ];
+  const files = [];
+  for (const root of roots) {
+    let entries;
+    try {
+      entries = await fs.readdir(root.dir, { withFileTypes: true });
+    } catch (error) {
+      if (error.code === 'ENOENT') continue;
+      throw error;
+    }
+    for (const entry of entries) {
+      if (!entry.isDirectory() || entry.name === root.skip) continue;
+      files.push(path.join(root.dir, entry.name, 'index.html'));
+    }
+  }
+  return files;
 }
 
 function isMarkdownPost(post) {
@@ -164,17 +191,29 @@ async function main() {
 
   await writeTextIfChanged(postsJsonPath, formatPostsJson(remainingPosts));
   await fs.rm(postDir, { recursive: true, force: true });
+  await fs.rm(mdDir, { recursive: true, force: true });
+  await fs.rm(mdSourcePath, { force: true });
 
   let indexHtml = await readText(indexPath);
   indexHtml = removeAnchorByClass(indexHtml, postHref, 'mini-post');
   indexHtml = removeAnchorByClass(indexHtml, postHref, 'post-card');
+  indexHtml = removeResourceCardByHref(indexHtml, mdHref);
   const blogPostCount = remainingPosts.filter((post) => !isMarkdownPost(post)).length;
+  const markdownPostCount = remainingPosts.filter((post) => isMarkdownPost(post)).length;
   indexHtml = indexHtml.replace(/(<strong id="home-blog-count">)\d+(<\/strong>)/, `$1${blogPostCount}$2`);
+  indexHtml = indexHtml.replace(/(<strong id="home-md-count">)\d+(<\/strong>)/, `$1${markdownPostCount}$2`);
   for (const rewrite of titleRewrites) {
     indexHtml = replaceAllLiteral(indexHtml, rewrite.oldTitle, rewrite.nextTitle);
     indexHtml = replaceSurvivorCardExcerpt(indexHtml, rewrite.slug, rewrite.oldExcerpt, rewrite.nextExcerpt);
   }
   await writeTextIfChanged(indexPath, indexHtml);
+
+  try {
+    const mdIndexHtml = await readText(mdIndexPath);
+    await writeTextIfChanged(mdIndexPath, removeResourceCardByHref(mdIndexHtml, mdHref));
+  } catch (error) {
+    if (error.code !== 'ENOENT') throw error;
+  }
 
   await writeTextIfChanged(sitemapPath, generateSitemap(remainingPosts));
 
@@ -187,7 +226,7 @@ async function main() {
       throw error;
     }
 
-    let next = removeDeletedPostLinks(html, postHref);
+    let next = removeDeletedPostLinks(html, [postHref, mdHref]);
     for (const rewrite of titleRewrites) {
       if (htmlFile.endsWith(path.join(rewrite.slug, 'index.html'))) {
         next = stripSeriesNotice(next);
