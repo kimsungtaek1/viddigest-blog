@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="&gt; 이 글은 전체 2편 중 2편입니다. 긴 영상을 주제 흐름에 맞춰 나누어 정리했습니다.">
+    <link rel="canonical" href="https://viddigest-blog.pages.dev/posts/2026-12-30-stanford-cs153-frontier-systems-scale-agi-and-the-future-of-part-2-of-2/">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Stanford CS153 Frontier Systems | Scale, AGI, and the Future of Everything 2/2 - VidDigest">
+    <meta property="og:description" content="&gt; 이 글은 전체 2편 중 2편입니다. 긴 영상을 주제 흐름에 맞춰 나누어 정리했습니다.">
+    <meta property="og:url" content="https://viddigest-blog.pages.dev/posts/2026-12-30-stanford-cs153-frontier-systems-scale-agi-and-the-future-of-part-2-of-2/">
+    <meta property="og:image" content="https://img.youtube.com/vi/F_7M4Hc-usM/hqdefault.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Stanford CS153 Frontier Systems | Scale, AGI, and the Future of Everything 2/2 - VidDigest">
+    <meta name="twitter:description" content="&gt; 이 글은 전체 2편 중 2편입니다. 긴 영상을 주제 흐름에 맞춰 나누어 정리했습니다.">
+    <meta name="twitter:image" content="https://img.youtube.com/vi/F_7M4Hc-usM/hqdefault.jpg">
+    <meta property="article:published_time" content="2026-12-30">
+    <meta property="article:modified_time" content="2026-12-30">
+    <meta property="article:author" content="VidDigest">
+    <title>Stanford CS153 Frontier Systems | Scale, AGI, and the Future of Everything 2/2 - VidDigest</title>
+    <link rel="stylesheet" href="../../css/style.css">    <meta property="article:tag" content="개발 공부">
+    <meta property="article:tag" content="StanfordOnline">
+    <meta property="article:tag" content="핵심 내용">
+    <meta property="article:tag" content="상세 분석">
+    <meta property="article:tag" content="주요 발언과 요지">
+    <meta property="article:tag" content="결론 및 시사점">
+    <meta property="article:tag" content="Stanford">
+    <meta property="article:tag" content="CS153">
+</head>
+<body data-post-slug="2026-12-30-stanford-cs153-frontier-systems-scale-agi-and-the-future-of-part-2-of-2" data-post-url="https://viddigest-blog.pages.dev/posts/2026-12-30-stanford-cs153-frontier-systems-scale-agi-and-the-future-of-part-2-of-2/" data-post-title="Stanford CS153 Frontier Systems | Scale, AGI, and the Future of Everything 2/2">
+    <div class="header">
+        <div class="header-inner">
+            <a href="https://viddigest-blog.pages.dev/" class="site-title">VidDigest</a>
+        </div>
+        <div class="nav-links">
+            <a href="https://viddigest-blog.pages.dev/" class="nav-link">블로그</a>
+            <a href="https://viddigest-blog.pages.dev/newsletters/" class="nav-link">뉴스레터</a>
+        </div>
+        <h1>Stanford CS153 Frontier Systems | Scale, AGI, and the Future of Everything 2/2</h1>
+        <div class="meta">
+            <span class="post-category-badge">개발 공부</span>
+            <span>Stanford Online</span>
+            <span>41:10</span>
+            <span>20260615</span>
+        </div>
+        <div class="meta meta-extended">
+            <span>작성자 VidDigest</span>
+            <span>작성일 2026-12-30</span>
+            <span>수정일 2026-12-30</span>
+            <span>15분 읽기</span>
+        </div>
+        <div class="meta" style="margin-top:8px;">
+            <a href="https://www.youtube.com/watch?v=F_7M4Hc-usM" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.8);text-decoration:underline;">YouTube에서 보기</a>
+        </div>
+    </div>
+    <div class="container">        <aside class="toc">
+            <p class="toc-title">목차</p>
+            <ul>            <li class="toc-l2"><a href="#핵심-내용">핵심 내용</a></li>            <li class="toc-l2"><a href="#상세-분석">상세 분석</a></li>            <li class="toc-l3"><a href="#1-전기에서-밤의-빛-으로-유틸리티를-설명하는-언어">1. 전기에서 ‘밤의 빛’으로: 유틸리티를 설명하는 언어</a></li>            <li class="toc-l3"><a href="#2-컴퓨트와-토큰-이용자가-실제로-구매하는-단위">2. 컴퓨트와 토큰: 이용자가 실제로 구매하는 단위</a></li>            <li class="toc-l3"><a href="#3-1인-프런티어-랩-프로젝트와-추론의-병목">3. ‘1인 프런티어 랩’ 프로젝트와 추론의 병목</a></li>            <li class="toc-l3"><a href="#4-llm의-현재-능력과-스케일링-전망">4. LLM의 현재 능력과 스케일링 전망</a></li>            <li class="toc-l3"><a href="#5-믿음과-정체성-그리고-증거에-따른-수정">5. 믿음과 정체성, 그리고 증거에 따른 수정</a></li>            <li class="toc-l3"><a href="#6-교육의-변화-지연과-사고력-저하-우려">6. 교육의 변화 지연과 사고력 저하 우려</a></li>            <li class="toc-l3"><a href="#7-전공-밖의-수업이-주는-시야">7. 전공 밖의 수업이 주는 시야</a></li>            <li class="toc-l3"><a href="#8-계속되는-ai-진전과-10년-전망의-질문">8. 계속되는 AI 진전과 10년 전망의 질문</a></li>            <li class="toc-l3"><a href="#9-민주화와-집중-기술-접근의-정치적-갈림길">9. 민주화와 집중: 기술 접근의 정치적 갈림길</a></li>            <li class="toc-l3"><a href="#10-일자리-소유-구조와-컴퓨트의-공평한-배분">10. 일자리·소유 구조와 컴퓨트의 공평한 배분</a></li>            <li class="toc-l3"><a href="#11-현금-배당보다-시민의-자본-지분">11. 현금 배당보다 시민의 자본 지분</a></li>            <li class="toc-l3"><a href="#12-수요의-가격-탄력성과-부족의-지속-가능성">12. 수요의 가격 탄력성과 부족의 지속 가능성</a></li>            <li class="toc-l2"><a href="#주요-발언과-요지">주요 발언과 요지</a></li>            <li class="toc-l2"><a href="#결론-및-시사점">결론 및 시사점</a></li>            </ul>
+        </aside>        <aside class="series-notice">
+            <div class="series-kicker">시리즈 2/2</div>
+            <p>이 글은 전체 2편 중 2편입니다. 긴 영상을 흐름별로 나누어 정리했습니다.</p>        <div class="series-links">        <a href="https://viddigest-blog.pages.dev/posts/2026-12-30-stanford-cs153-frontier-systems-scale-agi-and-the-future-of-part-1-of-2/" class="series-link">
+            <span>1/2</span>
+            <strong>Stanford CS153 Frontier Systems | Scale, AGI, and the Future of Everything 1/2</strong>
+        </a>        <a href="https://viddigest-blog.pages.dev/posts/2026-12-30-stanford-cs153-frontier-systems-scale-agi-and-the-future-of-part-2-of-2/" class="series-link current" aria-current="page">
+            <span>2/2</span>
+            <strong>Stanford CS153 Frontier Systems | Scale, AGI, and the Future of Everything 2/2</strong>
+        </a>        </div>        </aside><blockquote><p>이 글은 전체 2편 중 2편입니다. 긴 영상을 주제 흐름에 맞춰 나누어 정리했습니다.</p></blockquote>
+<blockquote><p><strong>이 글은 전체 2편 중 2편입니다.</strong><br><br><strong>채널</strong>: Stanford Online | <strong>길이</strong>: 41:10 | <strong>날짜</strong>: 20260615<br><strong>이 글에서 자세히 다루는 구간</strong>: 20:09–41:09</p></blockquote>
+<h2 id="핵심-내용">핵심 내용</h2>
+<ul>
+<li><strong>지능을 ‘파는 것’보다 사람들이 체감할 혜택을 먼저 설명해야 한다.</strong> 전기는 처음부터 소비자에게 익숙한 상품이 아니었고, 집 안으로 들어와 사람을 해칠 수도 있는 낯설고 두려운 대상으로 보였다는 것이 화자의 비유다. 전력 회사가 전기 자체보다 ‘밤의 빛’을 내세워 판매했다는 사례처럼, AI도 추상적인 지능보다 구체적으로 무엇을 할 수 있게 해주는지를 설명해야 한다. 세탁 같은 다른 용도까지 한꺼번에 약속하면 사람들에게 너무 먼 도약으로 들릴 수 있다.</li>
+</ul>
+<ul>
+<li><strong>‘전기’라는 말 대신 ‘밤의 빛’을 설명한 것처럼, AI에도 익숙한 표현이 필요하다.</strong> 화자는 지능이 전기처럼 누구나 쓰는 기반 서비스가 될 가능성을 상정한다. 회사·소비자·정부가 구독형 토큰을 다양한 제품에 연결하고, 에이전트가 계속 돌아가며 일을 처리하는 모습도 그린다. 그래도 ‘우리는 지능을 판다’는 설명만으로는 사람들이 쉽게 공감하지 못할 수 있으므로, 지능을 마음대로 활용할 수 있는 기반을 어떤 구체적 효용으로 설명할지 찾아야 한다.</li>
+</ul>
+<ul>
+<li><strong>칩을 공공재처럼 조달하는 생각과 지능을 서비스로 쓰는 생각은 층위가 다르다.</strong> 진행자는 Jensen이 컴퓨트를 유틸리티로 비유하며 Stanford가 예산을 모아 캠퍼스용 컴퓨트를 조달하자고 한 사례를 꺼낸다. 화자는 개인이나 기업이 이용할 때는 칩의 종류와 위치보다 토큰이나 그보다 한 단계 위의 서비스에 가까운 단위로 생각할 것이라고 본다. 실제 사용자는 얼마나 자주 쓸 수 있는지, 비용이 얼마인지, 결과가 쓸 만한지에 더 관심을 두게 된다는 설명이다.</li>
+</ul>
+<ul>
+<li><strong>휴대전화 요금제는 컴퓨트와 지능 서비스의 차이를 보여주는 비유다.</strong> 사용자는 휴대전화 요금을 낼 때 기지국의 구체적 하드웨어보다 통화 시간과 데이터 용량, 그 연결로 사용할 수 있는 서비스에 초점을 둔다. 화자는 AI도 지금은 토큰 단위로 보이지만, 에이전트가 항상 사용자 곁에서 일하는 환경이 되면 한 단계 위의 이용 단위가 생길 수 있다고 말한다. 기반 하드웨어는 점점 추상화되고, 사용자는 전체 시스템에 접속해 무엇을 얼마나 잘 쓸 수 있는지를 따질 것이라는 전망이다.</li>
+</ul>
+<ul>
+<li><strong>‘1인 프런티어 랩’ 프로젝트에서는 추론 비용을 낮추는 일을 유망한 주제로 제안한다.</strong> 진행자는 학생들이 각자 충분한 도구를 갖춘 연구실처럼 프로젝트를 수행하며, Cloudflare에서 받은 수십만 달러 규모의 크레딧과 OpenAI 토큰, 컴퓨트를 이용할 수 있다고 설명한다. 화자는 훌륭한 학습 아이디어를 연구하는 사람이 많고 모델도 빠르게 발전할 것이라고 본다. 반면 매우 뛰어난 지능을 대규모로 싸게 전달하는 추론 계층에는 투자가 부족하다고 평가하며, 프런티어 연구소들이 상당한 수준의 추론 회사가 되어야 한다고 제안한다.</li>
+</ul>
+<ul>
+<li><strong>LLM의 한계를 지적하는 주장에 대해 화자는 능력을 영역별로 나눠 봐야 한다고 답한다.</strong> 인간 수준의 지능이라는 하나의 점수로 보면, 모델은 어떤 능력에서는 이미 인간을 크게 앞서지만 긴 시간에 걸친 작업이나 높은 판단력이 필요한 일에서는 인간보다 약하다고 설명한다. 전날 모델이 오랫동안 연구자들이 다뤄 온 에르되시 문제의 추측을 발견하거나 반증한 사례도 든다. 그 일을 두고 수학자들이 “수학은 끝난 것인가?”라고 묻게 된 만큼, 모델이 새로운 지식을 찾아내고 일부 과제에서 인간이 하지 못하는 일을 할 수 있다는 점은 분명하다는 주장이다.</li>
+</ul>
+<ul>
+<li><strong>스케일링에 대한 회의론은 경험적 결과에 따라 다시 평가해야 한다.</strong> 화자는 과거 일부 연구자들이 스케일링으로 무엇이 불가능할지를 지나치게 확신해 분야의 진전을 늦췄다고 회고한다. 반면 그래프의 추세가 계속 이어진다고 보고 연구를 지속한 사람들이 있었다고 말한다. 로봇공학 같은 영역에는 월드 모델이 중요하다고 인정하면서도, 현재 LLM 스케일링에 반대하는 베팅은 잘못된 판단에 가깝다고 본다.</li>
+</ul>
+<ul>
+<li><strong>“내가 옳았지”라는 승리감보다 중요한 것은 데이터에 맞춰 생각을 바꾸는 태도다.</strong> 진행자는 회의론자들의 주장을 여러 해 지켜본 경험을 언급하며 화자가 “내가 옳았어”라고 말하고 싶은지 묻는다. 화자는 그런 기분이 들지는 않는다고 답하고, 회사나 연구 접근을 사기라고 부르며 실패를 예언하던 사람들에 대해 이제는 데이터가 충분히 쌓였다고 말한다. 특정 전망을 자기 정체성으로 삼으면 결과가 틀렸다는 증거가 나와도 믿음을 고치기 어려워질 수 있으며, 이 경고는 낙관론자와 회의론자 모두에게 적용된다고 덧붙인다.</li>
+</ul>
+<ul>
+<li><strong>AI 시대의 교육은 수업·평가·학습 방식까지 바꿔야 한다.</strong> 화자는 ChatGPT가 출시됐을 때 학생들이 약 1년 동안 부정행위를 하고 덜 배울 수는 있어도, 교육 시스템은 AI를 써야 하는 프로젝트와 더 깊이 생각하게 하는 과제로 재설계될 것이라고 예상했다. 그러나 출시 후 3년 반이 지났는데도 교육 전반에서 눈에 띄는 체계 변화가 거의 보이지 않아 자신의 예측이 틀렸다고 인정한다. 학생을 AI 이전 시대와 같은 방식으로 가르치고 평가하면 사고하는 능력이 약해질 수 있다고 우려한다.</li>
+</ul>
+<ul>
+<li><strong>기계가 더 잘하는 일을 가르치는 경우에도 사고 훈련의 가치가 남는다.</strong> 화자는 자신이 글쓰기를 통해 생각을 정리하며, 남에게 보여주지 않을 글도 많이 쓴다고 말한다. 글쓰기나 프로그래밍은 기계가 잘하게 되더라도 생각하고 배우는 상위 능력을 익히는 데 도움이 되기 때문에 교육할 이유가 있다는 설명이다. 동시에 모든 과목을 같은 방식으로 가르칠 필요는 없으며, 무엇을 어떻게 가르치고 배우며 평가할지 상당 부분 바꿔야 한다고 주장한다.</li>
+</ul>
+<ul>
+<li><strong>폭넓은 과목 경험은 전공 지식과 별개로 관점을 만들어 준다.</strong> 화자는 신입생 시절 한 분기에 입문 세미나를 세 개씩 들었고, 과목마다 성격이 달라 모두 좋아했다고 회고한다. 컴퓨터과학과 물리학만 들었어도 좋았겠지만, 지금 하는 일과 직접 관련이 없는 과목들이 시야를 넓혀 준 점을 더 크게 평가한다. 재학 기간은 2년뿐이라 듣고 싶었지만 못 들은 과목이 많았으며, 당시에는 컴퓨터과학을 배우는 일이 중심이라고 생각했지만 나중에 돌아보니 무관해 보이는 수업들이 관점을 형성했다는 것이다.</li>
+</ul>
+<ul>
+<li><strong>화자의 ‘매운 전망’은 AI 진전이 계속된다는 것이다.</strong> 그는 이 전망이 아직 널리 받아들여지지 않았으며, 사람들이 정말로 믿었다면 사회 곳곳에 훨씬 큰 파장이 나타났을 것이라고 말한다. 현재와 같은 궤적이 앞으로 3년 반 더 이어지기만 해도 사회가 할 수 있는 일과 잠재력이 크게 달라질 수 있다는 뜻이다. 이어 진행자는 화자를 프런티어 모델처럼 다뤄, OpenAI의 지속적인 강화학습과 세상의 성공·실패 피드백을 받은 예측 엔진이라고 가정하고 향후 10년의 주요 갈림길과 확률을 묻는다.</li>
+</ul>
+<ul>
+<li><strong>첫 번째 갈림길은 AI의 광범위한 민주화와 소수 기업으로의 집중이다.</strong> 화자는 기술이 소수 기업에 집중되면 그 기업들이 지구 부의 상당 부분을 차지하는 상황도 가능하다고 본다. 그런 집중은 불안정하고 불공정하게 느껴질 수 있으며, 모든 사람의 가치와 행위 주체성을 반영하기 어렵다는 이유로 유틸리티 모델을 지지한다. 반대편에는 안전과 안정성을 위해 접근을 제한해야 한다는 주장, 그리고 권력을 집중하려는 세력이 있다고 본다. 그는 세계가 민주화 경로를 원할 이유가 강하다는 점을 들어 그 결과에 약 80%의 가능성을 두면서도, 예측을 한 뒤에는 사람들이 그 결과에 영향을 줄 수 있다고 강조한다.</li>
+</ul>
+<ul>
+<li><strong>경제적 분배 논의에서는 일자리 전망과 컴퓨트 분배를 함께 봐야 한다.</strong> 진행자는 기본소득, 모두의 기업 지분 보유, 현 체제 유지, 완전한 공산주의 같은 선택지를 열거하고 노르웨이 국부펀드와 미국 정부의 재분배 역할도 기존 제도의 사례로 든다. 화자는 단기 일자리 감소에 대한 비관이 이전보다 줄었다고 말하며, 새로운 할 일이 생기고 단기 혼란도 처음 생각만큼 크지 않을 수 있다고 본다. 다만 컴퓨트 부족은 더 심해질 수 있고, 컴퓨트가 가장 중요한 유틸리티가 되면 가격이 공급과 수요의 균형을 벗어날 때 공평한 배분 방식이 중요한 갈림길이 될 것이라고 본다.</li>
+</ul>
+<ul>
+<li><strong>고정 현금 지급보다 자본 소유권을 나누는 방식에 더 기대를 건다.</strong> 화자는 이런 분배 문제에 반드시 완전히 새로운 이론이 필요한 것은 아니라고 말한다. 하지만 매달 정해진 현금을 주는 기본소득보다 사람들이 실제 자산의 지분을 갖는 방식을 더 선호한다고 밝힌다. 과거에 큰 기본소득 연구를 지원했고 스타트업 투자 경험도 관찰했는데, 사람의 심리에는 소유권 모델이 더 잘 맞는다고 판단했다는 설명이다. 노동보다 자본의 영향력이 커지는 흐름에 대응해 국가나 세계 차원의 시민 자산 펀드가 기업 지분을 나눠 갖는 구상을 제안한다.</li>
+</ul>
+<ul>
+<li><strong>컴퓨트 부족은 현재의 가격 문제이자 분배 문제로 제시된다.</strong> 진행자는 H100과 자막에 ‘black belt’로 적힌 GPU를 언급하며 장기 예약과 현물 가격 간 격차가 5배쯤 된다는 자료를 소개한다. 이 수치가 지금도 그대로인지 진행자는 확신하지 못하고, H100은 그해 물량을 구하기 어려운 상황이라고 덧붙인다. 화자는 막대한 컴퓨터 부족이 있다는 데 동의하고, 진행자는 이를 코로나 시기의 화장지 부족처럼 공급이 모자라는 상황에 비유한다.</li>
+</ul>
+<ul>
+<li><strong>공급이 늘어도 AI 수요가 더 빨리 커지면 부족이 계속될 수 있다.</strong> 사람들이 즉시 크게 걱정하지 않는 이유로는 기존 하드웨어에서 추론 효율을 높일 수 있다는 기대와 대규모 신규 하드웨어 공급 전망이 제시된다. 화자는 하드웨어 공급의 쓰나미가 오더라도 수요의 쓰나미가 더 클 가능성을 들어 사람들이 어느 정도는 걱정해야 한다고 말한다. 전력 수요가 가격에 따라 크게 달라지듯 AI도 모델이 충분히 똑똑하고 이용 비용이 낮아지면 수요가 사실상 제한 없이 커질 수 있다. 개인용 에이전트 10개, 나아가 100개를 늘 켜 두고 쓰려는 사람들을 상정하면 더 나은 공급이 생겨도 컴퓨트가 계속 경합될 수 있다는 전망으로 대담이 끝난다.</li>
+</ul>
+<h2 id="상세-분석">상세 분석</h2>
+<h3 id="1-전기에서-밤의-빛-으로-유틸리티를-설명하는-언어">1. 전기에서 ‘밤의 빛’으로: 유틸리티를 설명하는 언어</h3>
+<p><strong>(20:09–21:35)</strong> 화자는 세상에 새 기반 기술을 설명할 때 참고할 만한 사례가 많지 않다고 말하며, 물과 전기 같은 유틸리티를 떠올린다. 전기의 역사는 지능을 상품으로 말하는 일이 왜 어려운지 보여주는 불완전하지만 유용한 비유다. 당시 소비자는 전기가 무엇인지, 왜 필요한지 몰랐고, 보이지 않는 힘이 집 안으로 들어와 사람을 해칠 수 있다는 두려움도 가졌을 것이라고 화자는 추정한다.</p>
+<p>전기 회사들이 처음에는 전기 자체를 팔려고 했을 수도 있지만, 화자의 설명에서 전환점은 전기 대신 <strong>밤에 켜지는 빛</strong>을 판매하기 시작한 것이었다. 전기를 통해 언젠가 빨래도 할 수 있다고 설명해도, 소비자에게는 너무 먼 미래의 약속으로 들렸을 수 있다. 따라서 새 기술의 잠재적 활용을 전부 한꺼번에 나열하기보다, 당장 이해할 수 있는 결과를 먼저 제시해야 한다는 논리다.</p>
+<p>화자는 지능이 모든 회사·고객·정부가 접근하고 온갖 방식으로 활용하는 새로운 유틸리티가 될 수 있다고 본다. OpenAI 토큰 구독을 여러 곳에 연결하고 에이전트를 늘 실행해 일을 맡기는 환경까지 상정하지만, “지능을 판다”는 설명만으로는 사람들이 공감하지 않을 수 있다고 말한다. 핵심 과제는 누구나 쓸 수 있는 ‘지능 파이프’가 무엇을 가능하게 하는지, 그에 해당하는 ‘밤의 빛’을 찾아 설명하는 것이다.</p>
+<div class="screenshot-container"><img src="images/segment_014.jpg" alt="전기 비유" loading="lazy"><div class="caption">전기 비유</div></div>
+<h3 id="2-컴퓨트와-토큰-이용자가-실제로-구매하는-단위">2. 컴퓨트와 토큰: 이용자가 실제로 구매하는 단위</h3>
+<p><strong>(21:35–23:00)</strong> 진행자는 앞서 Jensen이 컴퓨트를 유틸리티로 비유하고 Stanford가 캠퍼스 예산을 모아 컴퓨트를 공동 조달할 수 있다고 말한 것과, 화자가 지능 자체를 유틸리티로 본 것을 비교한다. 어느 쪽이 맞는지, 칩과 토큰을 구별해 생각해야 하는지 묻는다. 화자의 답은 둘 중 하나를 고르는 방식보다 사용자 관점의 층위를 구별하는 쪽에 가깝다.</p>
+<p>개인과 기업은 어떤 칩이 어느 장소에서 돌아가는지보다 시스템을 얼마나 이용할 수 있는지, 비용이 얼마나 드는지, 결과가 얼마나 좋은지를 중요하게 볼 것이라고 화자는 말한다. 그래서 지금은 토큰이 이용 단위처럼 보이지만, 상시 작동하는 에이전트가 일반화되면 토큰보다 한 단계 위의 서비스 단위를 생각할 수 있다. 이용자는 기지국의 세부 하드웨어를 구매한다기보다 연결과 그 연결로 가능한 일을 구매한다고 느낄 것이라는 설명이다.</p>
+<p>휴대전화 요금제의 통화 시간과 데이터 용량은 이 구별을 구체화한다. 사람은 요금을 내면서 기지국의 칩이 무엇인지보다 전체 연결로 어떤 앱과 기능을 쓸 수 있는지를 생각한다. 이 대화는 AI 인프라 논의에서 하드웨어의 조달 단위와 사용자가 체감하는 서비스 단위를 혼동하지 말아야 한다는 관점을 제시한다.</p>
+<div class="screenshot-container"><img src="images/segment_015.jpg" alt="토큰 문답" loading="lazy"><div class="caption">토큰 문답</div></div>
+<div class="screenshot-container"><img src="images/segment_016.jpg" alt="서비스 단위" loading="lazy"><div class="caption">서비스 단위</div></div>
+<h3 id="3-1인-프런티어-랩-프로젝트와-추론의-병목">3. ‘1인 프런티어 랩’ 프로젝트와 추론의 병목</h3>
+<p><strong>(23:00–25:51)</strong> 진행자는 수업의 최종 프로젝트, 즉 ‘1인 프런티어 랩’을 소개한다. 학생들은 각자 연구실을 운영하는 것처럼 적절한 도구를 갖고 실험하며, Cloudflare에서 받은 수십만 달러 상당의 크레딧과 OpenAI 토큰, 상당량의 컴퓨트를 사용할 수 있다고 설명한다. 그 환경에서 무엇을 연구할지 묻자 화자는 추론 계층을 개선하는 일을 선택하겠다고 답한다.</p>
+<p>그 이유는 모델 학습 아이디어를 연구하는 똑똑한 사람들이 많고, 머지않아 매우 뛰어난 모델이 나올 것이라고 보기 때문이다. 화자는 학생 프로젝트가 무엇이든 모델 자체는 빠르게 발전할 것이라고 말하면서, 그 지능을 대규모로 싸고 풍부하게 전달하는 방법에는 투자가 충분하지 않다고 진단한다. 그래서 프런티어 연구소들도 추론 회사의 성격을 상당히 강하게 띠게 될 것이라고 전망한다.</p>
+<p>진행자는 이미 프로젝트를 바꾸기엔 늦었을 수 있다고 농담하면서도, 늦었더라도 원하면 바꾸라고 하고, 화자도 학생들에게 원하는 주제를 계속하라고 말한다. 이 장면에서 핵심은 특정 프로젝트를 반드시 따라야 한다는 지시가 아니라, 모델 성능 경쟁과 별도로 추론 비용·처리량·전달 효율이 독립적인 연구 주제가 될 수 있다는 제안이다.</p>
+<div class="screenshot-container"><img src="images/segment_017.jpg" alt="추론 프로젝트" loading="lazy"><div class="caption">추론 프로젝트</div></div>
+<h3 id="4-llm의-현재-능력과-스케일링-전망">4. LLM의 현재 능력과 스케일링 전망</h3>
+<p><strong>(25:53–28:38)</strong> 질의응답은 Yann LeCun이 LLM을 막다른 길이라고 본다는 주장에 대한 질문으로 시작한다. 화자는 ‘인간 수준 지능’이라는 표현만으로 모델의 능력을 한 줄에 세우기 어렵다고 답한다. 어떤 능력에서는 모델이 인간을 크게 앞서지만, 긴 시간에 걸쳐 과제를 수행하는 능력이나 높은 수준의 판단이 필요한 일에서는 사람보다 훨씬 약할 수 있기 때문이다.</p>
+<p>화자는 전날 한 모델이 오랫동안 유능한 사람들이 연구한 에르되시 문제의 추측을 발견하거나 반증한 사례를 제시한다. 최근까지 그런 일이 일어날 것이라고 보지 않은 똑똑한 과학자들이 있었고, 이제 수학자들 사이에서 “수학은 끝난 것인가?”라는 질문도 나온다고 설명한다. 화자는 그 사례를 근거로 모델이 새로운 지식을 알아내고, 일부 지능 과제에서는 인간이 하지 못하는 일을 할 수 있다는 점은 분명하다고 본다.</p>
+<p>앞으로 얼마나 더 좋아질지, 인간보다 잘할 수 있는 과제가 어떤 분포로 늘어날지는 지켜봐야 한다고 덧붙인다. 그래도 모델이 더 크게 스케일할 것이라는 기대를 갖고 있으며, 월드 모델은 로봇공학 같은 영역에 분명 필요하다고 인정한다. 그럼에도 현재 LLM의 스케일링이 더 나아질 가능성을 부정하는 것은 잘못된 판단에 가깝다는 것이 화자의 결론이다.</p>
+<div class="screenshot-container"><img src="images/segment_018.jpg" alt="LLM 질의응답" loading="lazy"><div class="caption">LLM 질의응답</div></div>
+<div class="screenshot-container"><img src="images/segment_019.jpg" alt="스케일링 논쟁" loading="lazy"><div class="caption">스케일링 논쟁</div></div>
+<h3 id="5-믿음과-정체성-그리고-증거에-따른-수정">5. 믿음과 정체성, 그리고 증거에 따른 수정</h3>
+<p><strong>(27:16–30:00)</strong> 진행자는 오랫동안 LLM을 비판해 온 사람들에게 “내가 맞았지”라고 말하고 싶은지 묻는다. 화자는 그런 승리감이 즐겁지는 않다고 답한다. 오랜 기간 “작동하지 않을 것”, “사기”, “회사가 실패할 것”이라고 말해 온 사람들의 주장에 대해 이제 데이터가 강하게 축적됐지만, 상대를 이겼다고 말하는 일이 중요한 것은 아니라는 태도다.</p>
+<p>화자가 더 우려하는 것은 어떤 기술 전망을 자기 정체성의 일부로 만드는 일이다. 실험 결과가 그 믿음과 충돌해도 자아가 너무 강하게 걸려 있으면 증거를 받아들이지 못하고 현실을 보지 못할 수 있다는 것이다. 그는 같은 일을 계속 반복하면서 잘못된 결과가 나오는데도 고치지 않는 상태를 두고 흔히 ‘광기’라고 부르는 표현을 떠올린다. 이 경고는 LLM 회의론자만이 아니라 AI의 지속적 진전을 믿는 사람에게도 적용될 수 있다.</p>
+<div class="screenshot-container"><img src="images/segment_020.jpg" alt="증거와 믿음" loading="lazy"><div class="caption">증거와 믿음</div></div>
+<h3 id="6-교육의-변화-지연과-사고력-저하-우려">6. 교육의 변화 지연과 사고력 저하 우려</h3>
+<p><strong>(28:38–31:27)</strong> 진행자가 교육의 미래를 묻자, 화자는 교육이 크게 적응해야 한다고 답한다. AI 이전 시대처럼 가르치고 평가하면 제대로 작동하지 않을 수 있고, 학생이 스스로 생각하는 법을 익히지 못해 사고 능력이 약해질 수 있다고 우려한다. ChatGPT가 처음 나왔을 때 화자는 부정행위와 학습 감소가 약 1년간 나타난 뒤 교육이 재설계될 것이라 예상했다.</p>
+<p>당시에는 학생들이 AI를 써야 완성할 수 있지만 여전히 머리를 더 써야 하는 프로젝트를 받고, 더 많은 것을 배우게 될 것이라고 기대했다. 그러나 ChatGPT 출시 후 3년 반 동안 교육 시스템 전반에서 유의미한 구조적 변화의 사례를 지목하기 어렵다고 말하며, 이 예상은 자신의 예측 오류였다고 인정한다. 즉, 기술이 수업에 들어온 것과 교육 제도가 실제로 바뀐 것은 다른 문제라는 진단이다.</p>
+<p>그렇다고 모든 인간의 학습 기술이 기계보다 뛰어나야 하는 것은 아니다. 화자는 글쓰기를 통해 생각하는 사람이며, 남에게 보여주지 않을 글을 쓰는 일도 문제를 이해하는 데 중요하다고 말한다. 프로그래밍도 비슷한 사례로 들며, 기계가 더 잘하는 기술이라도 사고·학습이라는 상위 능력을 익히는 도구라면 교육할 이유가 있다고 설명한다. 동시에 다른 많은 영역의 교육 내용·학습 과정·평가 방식은 바뀌어야 하며, 그러지 않으면 비판적 사고력이 상당히 약해질 수 있다고 경고한다.</p>
+<div class="screenshot-container"><img src="images/segment_021.jpg" alt="교육의 적응" loading="lazy"><div class="caption">교육의 적응</div></div>
+<h3 id="7-전공-밖의-수업이-주는-시야">7. 전공 밖의 수업이 주는 시야</h3>
+<p><strong>(31:27–32:50)</strong> 진행자는 좋아했던 수업과 Stanford에서 더 듣고 싶었던 수업, 입문 세미나가 아직 있는지 질문한다. 화자는 신입생 시절 한 분기에 입문 세미나를 세 개씩 들었고, 각 수업이 매우 달라서 모두 좋아했다고 답한다. 제공된 자막 구간에서는 Stanford가 지금도 그 수업을 운영하는지에 대한 답은 나오지 않는다.</p>
+<p>돌아보면 폭넓은 분야를 얕게라도 접한 경험이 중요한 관점을 줬다고 말한다. 그런 경험이 없었다면 컴퓨터과학과 물리학 수업을 중심으로 들었어도 좋았겠지만, 지금 하는 일과 무관해 보이는 수업들이 특별한 시각을 제공했다고 평가한다. 프로그래밍은 어떤 경로로든 배웠을 테지만, 다른 분야를 접한 경험은 같은 방식으로 대체하기 어렵다는 뜻이다. 화자는 학교를 2년만 다녔기 때문에 듣지 못한 수업이 많았고, 당시에는 그저 재미있는 수업이라고 생각했지만 나중에야 그 넓은 노출의 가치를 더 크게 보게 됐다고 회고한다.</p>
+<div class="screenshot-container"><img src="images/segment_022.jpg" alt="폭넓은 수업" loading="lazy"><div class="caption">폭넓은 수업</div></div>
+<h3 id="8-계속되는-ai-진전과-10년-전망의-질문">8. 계속되는 AI 진전과 10년 전망의 질문</h3>
+<p><strong>(32:50–34:16)</strong> 진행자는 화자에게 가장 논쟁적인 전망을 묻고, 화자는 AI가 계속 발전할 것이라는 생각을 든다. 이 생각이 널리 받아들여졌다면 사회에서 지금보다 훨씬 큰 파장이 이미 나타났을 것이라고 말한다. 같은 궤적이 앞으로 3년 반 더 지속되는 경우만 상정해도, 사회가 할 수 있는 일과 전체 잠재력이 크게 달라질 수 있다는 주장이다.</p>
+<p>이어서 진행자는 화자를 프런티어 모델처럼 취급해 예측을 끌어내는 질문을 던진다. OpenAI에서 받은 지속적 강화학습과, 세상이 무엇이 되고 무엇이 되지 않는지를 알려주는 외부 피드백을 거친 예측 엔진이라고 가정해 보자는 것이다. 질문은 앞으로 10년 동안 가능한 우주의 세 가지 주요 갈림길과 각각의 확률을 제시해 달라는 형태로 구성된다. 이후 답변은 기술 접근의 민주화와 집중, 경제적 소유 구조, 컴퓨트 배분 문제를 중심으로 전개된다.</p>
+<div class="screenshot-container"><img src="images/segment_023.jpg" alt="미래 전망 질문" loading="lazy"><div class="caption">미래 전망 질문</div></div>
+<h3 id="9-민주화와-집중-기술-접근의-정치적-갈림길">9. 민주화와 집중: 기술 접근의 정치적 갈림길</h3>
+<p><strong>(34:16–35:40)</strong> 화자가 먼저 다루는 갈림길은 기술이 널리 민주화될지, 몇몇 회사에 머물지다. 기본 경로로는 소수 기업이 기술을 장악하고 지구의 부에서 큰 몫을 차지하는 상황도 상상할 수 있다고 말한다. 화자는 그런 결과를 나쁘다고 평가하고, 그 방향을 막기 위해 적극적으로 노력해야 한다고 본다.</p>
+<p>기술을 유틸리티처럼 널리 확산시키는 이유는 단지 가격이나 편의 때문만은 아니다. 소수 기업에 권력이 집중된 세계는 불안정하고 불공정하게 느껴질 수 있으며, 사람들의 가치와 행위 주체성을 폭넓게 반영하기도 어렵다는 논리다. 화자는 모두가 이익을 얻고 자기 가치를 반영할 수 있는 미래를 위해 기술을 세계에 퍼뜨려야 한다고 본다.</p>
+<p>다만 확산에는 안전성과 안정성을 이유로 반대하는 주장이 강할 것이라고 예상한다. 권력을 집중하고 싶어 하는 사람들도 있을 것이며, 이 세력이 반대 방향의 힘을 만든다. 화자는 세계가 민주화 경로를 선택할 이해관계가 매우 크다고 보아 확률을 약 80%로 제시하지만, 예측은 행동을 통해 영향을 줄 수 있으므로 자신들이 어느 방향으로 힘을 쓰려는지 분명하다고 말한다.</p>
+<div class="screenshot-container"><img src="images/segment_024.jpg" alt="민주화의 갈림길" loading="lazy"><div class="caption">민주화의 갈림길</div></div>
+<h3 id="10-일자리-소유-구조와-컴퓨트의-공평한-배분">10. 일자리·소유 구조와 컴퓨트의 공평한 배분</h3>
+<p><strong>(35:40–37:07)</strong> 진행자는 기술 변화에 따른 경제 모델로 보편적 기본소득, 모두가 기업 지분을 소유하는 방식, 자본주의의 큰 변화가 없는 경우, 완전한 공산주의 등을 열거한다. 화자는 과거보다 단기 일자리 감소에 대한 비관이 줄었다고 말한다. 새로운 할 일이 생긴다는 점을 계속 낙관해 왔고, 단기적으로도 원래 예상한 것만큼 큰 혼란이 아닐 수 있다고 본다.</p>
+<p>하지만 경제 제도의 논의에서 구체적으로 컴퓨트를 어떻게 배분할지는 상대적으로 덜 다뤄졌다고 지적한다. 이미 컴퓨트 부족을 겪고 있으며, 앞으로 부족이 더 커질 수도 있다고 본다. 컴퓨트가 사람들이 반드시 필요로 하는 가장 중요한 유틸리티가 되면, 가격이 수요와 공급 관계상 적정하다고 생각하는 수준에서 크게 벗어날 때 무엇이 공정한 배분인지가 새 갈림길이 될 수 있다는 것이다.</p>
+<p>진행자는 노르웨이 국부펀드의 사례를 들어 기존 제도를 다시 쓰는 것으로 충분한지 묻는다. 자막에 따르면 이 펀드는 전 세계 상장 기업의 1.5%를 소유하고 있으며, 진행자는 이를 사실상 보편적 기본소득과 연결해 설명한다. 미국 정부가 최대 고용주라는 점과 정부 지출이 납세자에게서 거둔 소득을 재분배하는 기능을 한다고 볼 수 있다는 점도 제시하며, 완전히 새로운 제도를 발명해야 하는지 질문한다.</p>
+<div class="screenshot-container"><img src="images/segment_025.jpg" alt="분배와 컴퓨트" loading="lazy"><div class="caption">분배와 컴퓨트</div></div>
+<h3 id="11-현금-배당보다-시민의-자본-지분">11. 현금 배당보다 시민의 자본 지분</h3>
+<p><strong>(37:07–39:59)</strong> 화자는 경제적 분배 문제에 반드시 근본적으로 새로운 발상이 필요한 것은 아니라고 답한다. 다만 매달 고정액을 나눠주는 방식보다 사람들이 어떤 형태로든 소유권을 갖는 방식을 더 선호한다고 분명히 말한다. 과거에 대규모 기본소득 연구를 지원한 경험이 있고, 사람들이 스타트업에 투자하는 모습을 관찰하면서 어느 모델이 사람의 심리에 더 잘 맞는지 판단했다고 설명한다.</p>
+<p>노동에 비해 자본의 영향력이 커지는 흐름이 지속된다면 시민 자산 펀드 같은 제도가 한 대안이 될 수 있다. 국가 또는 궁극적으로는 세계 차원에서 시민이 자본주의의 일부, 즉 여러 기업의 지분을 소유하는 구상이다. 이는 고정 현금 지급을 받을 권리와 달리 기업 가치와 자산 자체에 참여하는 방식으로 제시된다.</p>
+<p>이후 대화는 소유 모델에서 다시 컴퓨트 부족으로 이동한다. 진행자는 H100과 자막에 ‘black belt’로 적힌 GPU의 장기 예약·현물 가격 간 차이가 5배 정도라는 자료를 소개하지만, 그 격차가 현재도 같은지는 확실하지 않다고 덧붙인다. H100 물량을 그해 안에 구하기 어렵다는 설명에 화자는 이견 없이 엄청난 컴퓨터 부족이 있다고 동의한다.</p>
+<div class="screenshot-container"><img src="images/segment_026.jpg" alt="시민 소유 구상" loading="lazy"><div class="caption">시민 소유 구상</div></div>
+<div class="screenshot-container"><img src="images/segment_027.jpg" alt="GPU 부족" loading="lazy"><div class="caption">GPU 부족</div></div>
+<h3 id="12-수요의-가격-탄력성과-부족의-지속-가능성">12. 수요의 가격 탄력성과 부족의 지속 가능성</h3>
+<p><strong>(39:59–41:09)</strong> 진행자는 현재의 컴퓨트 부족을 코로나 때 화장지가 동난 일에 빗대며 왜 사람들이 더 크게 반응하지 않는지 묻는다. 화자는 기존 하드웨어에서 큰 추론 효율 향상이 가능할 것이라는 기대와 대규모 하드웨어 공급이 다가오고 있다는 전망이 이유일 수 있다고 답한다. 그러나 수요의 증가 폭이 하드웨어 공급 증가 폭보다 클 수도 있으므로, 사람들이 어느 정도는 걱정할 필요가 있다고 말한다.</p>
+<p>부족이 얼마나 오래 갈지 묻는 질문에는 전력 수요의 가격 사례를 가져온다. 전력 가격이 10분의 1이 되거나 10배가 되면 필요한 에너지 수요가 매우 달라질 수 있듯, AI도 비용이 크게 낮아지면 이용 수요가 크게 확대될 수 있다는 설명이다. 충분히 똑똑한 모델을 충분히 낮은 비용에 쓸 수 있다면, 필요한 AI의 양에는 사실상 상한이 없을 수 있다고 본다.</p>
+<p>따라서 공급이 늘고 모델이 더 좋아져도 부족이 계속될 수 있다는 것이 화자의 전망이다. 개인용 에이전트가 유용해지면 한 사람이 10개를 계속 실행하고, 더 나아가 100개를 원할 수도 있다고 말한다. 더 많은 추론을 사용할 수 있게 될수록 총수요가 함께 커지고, 사람들은 지불할 가치가 있다고 생각하는 가격보다 높은 수준에서 자원을 두고 경쟁할 가능성이 있다는 논리로 대화가 마무리된다. 마지막에는 진행자가 수업 기념품을 전달하고 화자와 참석자들이 감사 인사를 나눈다.</p>
+<div class="screenshot-container"><img src="images/segment_028.jpg" alt="수요와 부족" loading="lazy"><div class="caption">수요와 부족</div></div>
+<h2 id="주요-발언과-요지">주요 발언과 요지</h2>
+<blockquote><p>“전기를 파는 대신 밤의 빛을 설명했다.”<br>— 추상적인 기술을 사람들이 체감할 혜택으로 전달해야 한다는 유틸리티 비유의 요지</p></blockquote>
+<blockquote><p>“사용자는 기반 시설의 부품보다 접속과 그 위에서 가능한 일을 생각한다.”<br>— 칩·컴퓨트와 토큰·서비스 단위를 구분하는 설명의 요지</p></blockquote>
+<blockquote><p>“충분히 똑똑하고 비용이 충분히 낮다면 수요에는 사실상 상한이 없다.”<br>— 추론 비용 감소가 컴퓨트 부족을 지속시킬 수 있다는 전망의 요지</p></blockquote>
+<blockquote><p>“예측을 내놓은 뒤에는 그 결과에 영향을 줄 주체가 된다.”<br>— 기술의 민주화 여부는 전망 대상인 동시에 사람들이 행동으로 바꿀 수 있는 갈림길이라는 발언의 요지</p></blockquote>
+<h2 id="결론-및-시사점">결론 및 시사점</h2>
+<p>이 구간을 관통하는 메시지는 AI의 발전을 모델 성능만으로 설명할 수 없다는 것이다. 기술이 유틸리티가 되려면 사용자가 이해할 수 있는 효용을 제시해야 하고, 그 효용을 낮은 비용으로 안정적으로 제공할 추론 인프라도 필요하다. 화자는 현재 LLM의 한계를 인정하면서도 스케일링이 계속될 가능성에 무게를 두며, 교육·경제·컴퓨트 분배 제도가 그 변화에 맞춰야 한다고 본다.</p>
+<p>미래의 갈림길로는 기술 접근의 집중과 민주화, 자본 소유권의 분배, 컴퓨트 부족 상황에서의 공정한 배분이 제시된다. 특히 비용이 낮아져 사용이 늘수록 수요가 더 빠르게 커질 수 있다는 관점은 “효율이 개선되면 부족이 사라진다”는 단순한 기대를 경계하게 한다. 그래서 이 대담은 AI의 가능성과 위험을 함께 다루면서, 기술이 누구에게 돌아가고 사람들이 어떤 방식으로 그 혜택을 소유할지를 인프라·교육·정책의 문제로 연결한다.</p>
+        <div class="adjacent-posts">        <a href="https://viddigest-blog.pages.dev/posts/2026-12-30-stanford-cs153-frontier-systems-scale-agi-and-the-future-of-part-1-of-2/" class="adjacent-card">
+            <div class="adjacent-label">이전 글</div>
+            <div class="adjacent-title">Stanford CS153 Frontier Systems | Scale, AGI, and the Future of Everything 1/2</div>
+        </a>        </div>        <div class="share-section">
+            <span class="share-label">공유하기</span>
+            <a href="https://twitter.com/intent/tweet?text=Stanford%20CS153%20Frontier%20Systems%20%7C%20Scale,%20AGI,%20and%20the%20Future%20of%20Everything%202/2&url=https://viddigest-blog.pages.dev/posts/2026-12-30-stanford-cs153-frontier-systems-scale-agi-and-the-future-of-part-2-of-2/" target="_blank" rel="noopener" class="share-btn">X</a>
+            <a href="https://www.facebook.com/sharer/sharer.php?u=https://viddigest-blog.pages.dev/posts/2026-12-30-stanford-cs153-frontier-systems-scale-agi-and-the-future-of-part-2-of-2/" target="_blank" rel="noopener" class="share-btn">Facebook</a>
+            <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://viddigest-blog.pages.dev/posts/2026-12-30-stanford-cs153-frontier-systems-scale-agi-and-the-future-of-part-2-of-2/" target="_blank" rel="noopener" class="share-btn">LinkedIn</a>
+            <button type="button" class="share-btn" id="share-copy-link">링크 복사</button>
+            <button type="button" class="share-btn" id="share-native">공유</button>
+        </div>        <div class="comments-section">
+            <h3>댓글</h3>
+            <script src="https://utteranc.es/client.js"
+                    repo="kimsungtaek1/viddigest-blog"
+                    issue-term="pathname"
+                    theme="preferred-color-scheme"
+                    crossorigin="anonymous"
+                    async>
+            </script>
+            <p class="comments-help">GitHub 이슈 기반 댓글 시스템입니다.</p>
+        </div>        <div class="post-navigation">
+            <button type="button" class="nav-btn" id="back-button">← 뒤로가기</button>
+            <a href="https://viddigest-blog.pages.dev/" class="nav-btn">목록으로 가기</a>
+        </div>
+        <div class="footer">
+            Generated by VidDigest
+        </div>
+    </div>
+    <div class="lightbox" id="lightbox" onclick="this.classList.remove('active')">
+        <img id="lightbox-img" src="" alt="">
+    </div>
+    <script src="../../js/main.js"></script>    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      "name": "Stanford CS153 Frontier Systems | Scale, AGI, and the Future of Everything 2/2",
+      "description": "For more information about Stanford's online Artificial Intelligence programs, visit: https://stanford.io/ai\n\nFollow along with the course schedule and syllabus, visit: https://cs153.stanford.edu/\n\nIn",
+      "duration": "PT41M10S",
+      "uploadDate": "20260615",
+      "contentUrl": "https://www.youtube.com/watch?v=F_7M4Hc-usM",
+      "embedUrl": "https://www.youtube.com/embed/F_7M4Hc-usM"
+    }
+    </script>
+</body>
+</html>
